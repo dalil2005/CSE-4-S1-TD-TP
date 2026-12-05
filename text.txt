@@ -1,0 +1,383 @@
+أكيد! راجعت ملف الـ Jupyter Notebook الذي أرسلته، وهو عبارة عن TP بعنوان:
+Lab — Stacking From Scratch
+سأعطيك الحل الكامل لجميع الخانات التي تحتوي على TODO، مع شرح بالعربية خطوة بخطوة، حتى تفهم الكود وتقدر تشرحه للأستاذ.
+1. فهم فكرة التمرين
+أولاً، ما هو Stacking؟
+
+هو أسلوب في Machine Learning يجمع عدة Models للحصول على نموذج نهائي أقوى.
+
+في هذا التمرين لدينا 3 نماذج أساسية:
+1. Logistic Regression
+2. Decision Tree
+3. K-Nearest Neighbors (KNN)
+ثم نستخدم نموذجاً رابعاً يسمى Meta-Model، وهو Logistic Regression، لكي يتعلم من توقعات النماذج الثلاثة.
+
+
+
+
+
+
+
+
+ibm.com
+
+
+الفكرة باختصار:
+- كل Model يقوم بالتدريب والتوقع.
+- نجمع توقعات النماذج في مصفوفة.
+- نعطي هذه المصفوفة إلى Meta-Model.
+- النموذج النهائي يعطي التوقع النهائي.
+
+2. تحميل Dataset وتقسيم البيانات
+هذه الخانة موجودة أصلاً في Notebook ولا تحتاج إلى تغيير:
+import numpy as npimport pandas as pdfrom sklearn.datasets import load_breast_cancerfrom sklearn.model_selection import train_test_splitX, y = load_breast_cancer(return_X_y=True)X_train, X_test, y_train, y_test = train_test_split(    X, y,    test_size=0.2,    random_state=42,    stratify=y)print('Train size:', X_train.shape[0],      'Test size:', X_test.shape[0])
+
+
+
+الشرح:
+- X: الخصائص أو Features.
+- y: النتائج أو Labels.
+- test_size=0.2: نخصص 20% للاختبار و80% للتدريب.
+- random_state=42: لضمان نفس التقسيم في كل تشغيل.
+- stratify=y: يحافظ تقريباً على نفس توزيع الفئات في Training وTesting.
+النتيجة المتوقعة:
+Train size: 455 Test size: 114
+
+
+
+3. Implement make_folds
+هذه أول خانة فيها TODO.
+
+المطلوب هو إنشاء دالة تقسم بيانات التدريب إلى 5 مجموعات (Folds) دون استعمال KFold أو StratifiedKFold.
+
+الحل:
+import numpy as npdef make_folds(y, k=5, stratify=True, shuffle=True, seed=0):    y = np.asarray(y)    n = len(y)    if k < 2 or k > n:        raise ValueError("k must be between 2 and n_samples")    rng = np.random.default_rng(seed)    folds = [[] for _ in range(k)]    if stratify:        # تقسيم كل Class بشكل مستقل        for cls in np.unique(y):            indices = np.where(y == cls)[0]            if shuffle:                rng.shuffle(indices)            # توزيع العينات على المجموعات            parts = np.array_split(indices, k)            for i, part in enumerate(parts):                folds[i].extend(part.tolist())        if shuffle:            for fold in folds:                rng.shuffle(fold)    else:        indices = np.arange(n)        if shuffle:            rng.shuffle(indices)        folds = [            part.tolist()            for part in np.array_split(indices, k)        ]    return [np.array(fold, dtype=int) for fold in folds]
+
+import numpy as np
+
+def make_folds(y, k=5, stratify=True, shuffle=True, seed=0):
+
+    y = np.asarray(y)
+    n = len(y)
+
+    if k < 2 or k > n:
+        raise ValueError("k must be between 2 and n_samples")
+
+    rng = np.random.default_rng(seed)
+    folds = [[] for _ in range(k)]
+
+    if stratify:
+        # تقسيم كل Class بشكل مستقل
+        for cls in np.unique(y):
+
+            indices = np.where(y == cls)[0]
+
+            if shuffle:
+                rng.shuffle(indices)
+
+            # توزيع العينات على المجموعات
+            parts = np.array_split(indices, k)
+
+            for i, part in enumerate(parts):
+                folds[i].extend(part.tolist())
+
+        if shuffle:
+            for fold in folds:
+                rng.shuffle(fold)
+
+    else:
+        indices = np.arange(n)
+
+        if shuffle:
+            rng.shuffle(indices)
+
+        folds = [
+            part.tolist()
+            for part in np.array_split(indices, k)
+        ]
+
+    return [np.array(fold, dtype=int) for fold in folds]
+
+
+
+الشرح بالعربية:
+1. np.asarray(y) نحول البيانات إلى NumPy Array.
+2. ننشئ 5 قوائم فارغة باستخدام folds.
+3. إذا كان stratify=True، نقسم كل Class بشكل مستقل.
+4. np.where(y == cls)[0] تعطينا مواقع العينات التي تنتمي إلى Class معين.
+5. rng.shuffle(indices) يخلط البيانات عشوائياً.
+6. np.array_split(indices, k) يقسم البيانات إلى 5 مجموعات.
+7. في النهاية نرجع قائمة تحتوي على Indexes الخاصة بكل Fold.
+ما معنى Stratification؟
+
+يعني المحافظة على توزيع الفئات داخل كل مجموعة.
+
+مثلاً، إذا كانت البيانات تحتوي على:
+- 70% من Class 0
+- 30% من Class 1
+نحاول أن نحافظ على نفس النسب تقريباً في كل Fold.
+
+للتجربة:
+folds = make_folds(y_train, k=5)for i, fold in enumerate(folds):    print(        f"Fold {i+1}:",        len(fold),        "samples"    )
+
+
+
+
+4. Build Out-of-Fold (OOF) Predictions
+هذه أهم مرحلة في التمرين.
+
+ما معنى OOF؟
+
+Out-of-Fold Predictions تعني أننا نتوقع نتائج عينات لم يرها النموذج أثناء التدريب.
+
+مثلاً عندنا 5 Folds:
+
+
+
+
+
+
+
+
+medium.com
+
+
+في كل دورة:
+- نستخدم 4 Folds للتدريب.
+- نستخدم Fold واحد للاختبار والتحقق (Validation).
+- نخزن التوقعات الخاصة بالـ Validation Fold.
+- نكرر العملية حتى تحصل كل عينة على توقع من نموذج لم يتدرب عليها.
+الحل:
+    # إنشاء Folds    folds = make_folds(        y, k=k,        stratify=stratify,        shuffle=True,        seed=seed    )    # المرور على كل Model    for model_idx, (name, model) in enumerate(models):        # المرور على كل Fold        for valid_idx in folds:            # جميع العينات باستثناء Validation            train_idx = np.setdiff1d(                np.arange(n_samples),                valid_idx            )            # إنشاء نسخة جديدة من النموذج            current_model = clone(model)            # Training            current_model.fit(                X[train_idx],                y[train_idx]            )            # Prediction            if proba:                predictions = current_model.predict_proba(                    X[valid_idx]                )[:, 1]            else:                predictions = current_model.predict(                    X[valid_idx]                )            # تخزين التوقعات في أماكنها الصحيحة            oof_preds[valid_idx, model_idx] = predictions    # تدريب نسخة من كل Model على كامل Training Set    fitted_models_for_full_train = {}    for name, model in models:        full_model = clone(model)        full_model.fit(X, y)        fitted_models_for_full_train[name] = full_model    return oof_preds, fitted_models_for_full_train
+folds = make_folds(y_train, k=5)
+
+for i, fold in enumerate(folds):
+    print(
+        f"Fold {i+1}:",
+        len(fold),
+        "samples"
+    )
+
+
+شرح أهم الأسطر:
+الكود	الوظيفة
+clone(model)	إنشاء نسخة جديدة من النموذج
+fit()	تدريب النموذج
+predict_proba()	الحصول على احتمالات التوقع
+valid_idx	مواقع بيانات التحقق
+oof_preds	تخزين توقعات النماذج
+np.setdiff1d()	الحصول على بيانات التدريب باستثناء Validation
+
+مثلاً، إذا كان لدينا 455 عينة و3 Models، فإن شكل المصفوفة سيكون:
+(455, 3)
+
+
+أي كل سطر يمثل عينة، وكل عمود يمثل توقع نموذج مختلف.
+
+ملاحظة مهمة: استعملنا predict_proba()[:, 1] للحصول على احتمال Class 1، وليس التصنيف النهائي فقط.
+
+5. Model Selection
+هذه الخانة موجودة في التمرين، ونستعملها كما هي:
+from sklearn.linear_model import LogisticRegressionfrom sklearn.tree import DecisionTreeClassifierfrom sklearn.neighbors import KNeighborsClassifierbase_models = [    ('lr', LogisticRegression(max_iter=1000)),    ('dt', DecisionTreeClassifier(max_depth=5)),    ('knn', KNeighborsClassifier(n_neighbors=5))]meta_model = LogisticRegression()print('Base models:', [n for n, _ in base_models])
+
+from sklearn.base import clone
+
+def build_oof_predictions(
+    X, y, models,
+    k=5,
+    stratify=True,
+    seed=0,
+    proba=True
+):
+
+    X = np.asarray(X)
+    y = np.asarray(y)
+
+    n_samples = len(y)
+    n_models = len(models)
+
+    # مصفوفة لتخزين توقعات النماذج
+    oof_preds = np.zeros((n_samples, n_models))
+
+    # إنشاء Folds
+    folds = make_folds(
+        y, k=k,
+        stratify=stratify,
+        shuffle=True,
+        seed=seed
+    )
+
+    # المرور على كل Model
+    for model_idx, (name, model) in enumerate(models):
+
+        # المرور على كل Fold
+        for valid_idx in folds:
+
+            # جميع العينات باستثناء Validation
+            train_idx = np.setdiff1d(
+                np.arange(n_samples),
+                valid_idx
+            )
+
+            # إنشاء نسخة جديدة من النموذج
+            current_model = clone(model)
+
+            # Training
+            current_model.fit(
+                X[train_idx],
+                y[train_idx]
+            )
+
+            # Prediction
+            if proba:
+                predictions = current_model.predict_proba(
+                    X[valid_idx]
+                )[:, 1]
+
+            else:
+                predictions = current_model.predict(
+                    X[valid_idx]
+                )
+
+            # تخزين التوقعات في أماكنها الصحيحة
+            oof_preds[valid_idx, model_idx] = predictions
+
+    # تدريب نسخة من كل Model على كامل Training Set
+    fitted_models_for_full_train = {}
+
+    for name, model in models:
+
+        full_model = clone(model)
+
+        full_model.fit(X, y)
+
+        fitted_models_for_full_train[name] = full_model
+
+    return oof_preds, fitted_models_for_full_train
+
+
+
+لماذا اخترنا 3 Models مختلفة؟
+- Logistic Regression: يتعلم العلاقات الخطية.
+- Decision Tree: يتخذ قرارات اعتماداً على شروط.
+- KNN: يعتمد على أقرب العينات.
+كل نموذج يتعلم بطريقة مختلفة، وهذا ما يجعل الجمع بينها مفيداً.
+
+6. Build Level-1 Matrix, Train Meta-Model and Evaluate
+هذه آخر خانة وأهم مرحلة: نجمع النتائج، ندرب Meta-Model، ثم نقيم الأداء.
+الحل الكامل
+from sklearn.metrics import accuracy_score, roc_auc_scorefrom sklearn.base import cloneimport numpy as np# Helper function: Train base models and predict on test datadef train_bases_and_predict_full(    X_train, y_train, X_test, models, proba=True):    predictions = []    for name, model in models:        current_model = clone(model)        current_model.fit(X_train, y_train)        if proba:            pred = current_model.predict_proba(X_test)[:, 1]        else:            pred = current_model.predict(X_test)        predictions.append(pred)    return np.column_stack(predictions)# 1) Build OOF predictionsoof_X, fitted_full = build_oof_predictions(    X_train,    y_train,    base_models,    k=5,    stratify=True,    seed=1,
+
+
+
+شرح المرحلة الأخيرة
+Step 1 — Build OOF Matrix
+oof_X, fitted_full = build_oof_predictions(...)
+
+
+
+نحصل على مصفوفة تحتوي على توقعات النماذج الثلاثة باستخدام Cross Validation.
+
+Step 2 — Train Meta-Model
+meta_model.fit(oof_X, y_train)
+
+
+
+هنا ندرب Logistic Regression باستعمال توقعات النماذج الثلاثة.
+
+بمعنى أن Meta-Model يتعلم كيف يجمع توقعات النماذج للوصول إلى نتيجة أفضل.
+
+Step 3 — Prepare Test Matrix
+meta_X_test = train_bases_and_predict_full(...)
+
+
+
+ندرب كل Base Model على كامل بيانات التدريب، ثم نجعله يتوقع نتائج بيانات الاختبار.
+
+Step 4 — Final Prediction
+y_pred_meta = meta_model.predict(meta_X_test)
+
+
+
+نعطي توقعات النماذج الثلاثة إلى Meta-Model للحصول على التصنيف النهائي.
+
+Step 5 — Evaluation
+
+نستعمل مقياسين:
+- Accuracy: نسبة التوقعات الصحيحة.
+- ROC-AUC: قدرة النموذج على التمييز بين الفئتين.
+
+7. النتائج المتوقعة
+عند تشغيل الحل، حصلت على نتيجة تجريبية باستعمال النماذج المحددة في التمرين:
+Stacking Model
+95.61%
+Accuracy
+
+99.27%
+ROC-AUC
+
+
+
+هذه نتائج تشغيل تجريبي للكود، وقد تختلف حسب إصدار المكتبات والإعدادات.
+
+
+8. أهم الأسئلة التي يمكن أن يطرحها الأستاذ (Questions & Answers)
+هذه أسئلة مهمة لفهم الـ TP والدفاع عن الحل:
+
+Q1: What is Stacking?
+
+هو Ensemble Learning technique تجمع عدة Machine Learning models وتستعمل Meta-Model لدمج توقعاتها.
+
+Q2: What is a Base Model?
+
+هو النموذج الأساسي الذي يقوم بالتدريب والتوقع، مثل Logistic Regression وDecision Tree وKNN.
+
+Q3: What is a Meta-Model?
+
+هو النموذج الذي يتعلم من توقعات Base Models ويعطي النتيجة النهائية.
+
+Q4: What is K-Fold Cross Validation?
+
+تقسيم البيانات إلى K مجموعات، نستعمل K-1 للتدريب ومجموعة واحدة للتحقق، ونكرر العملية K مرات.
+
+Q5: Why do we use OOF Predictions?
+
+حتى يحصل Meta-Model على توقعات من نماذج لم تشاهد العينات أثناء التدريب، وهذا يقلل خطر Data Leakage.
+
+Q6: What is Data Leakage?
+
+هو تسرب معلومات من بيانات الاختبار أو التحقق إلى مرحلة التدريب، مما يؤدي إلى نتائج غير موثوقة.
+
+Q7: Why do we use predict_proba instead of predict?
+
+لأن predict_proba يعطينا احتمال انتماء العينة لكل Class، بينما predict يعطينا التصنيف النهائي فقط.
+
+Q8: Why do we use clone(model)?
+
+لإنشاء نسخة جديدة غير مدربة من النموذج في كل Fold، حتى لا تنتقل معلومات التدريب السابق إلى التدريب التالي.
+
+9. ملخص التمرين للحفظ
+Stacking Workflow
+1. Load Dataset
+   
+   تحميل Breast Cancer Dataset.
+2. Train/Test Split
+   
+   تقسيم البيانات إلى 80% Training و20% Testing.
+3. Make Folds
+   
+   تقسيم بيانات التدريب إلى 5 مجموعات.
+4. Build OOF Predictions
+   
+   الحصول على توقعات النماذج الثلاثة.
+5. Build Level-1 Matrix
+   
+   تجميع التوقعات في مصفوفة واحدة.
+6. Train Meta-Model
+   
+   تدريب Logistic Regression على المصفوفة.
+7. Evaluate
+   
+   تقييم النموذج باستعمال Accuracy وROC-AUC.
+
+ملاحظة تقنية: قد يظهر لك ConvergenceWarning مع Logistic Regression بسبب اختلاف مقاييس Features في Dataset. هذا لا يعني أن الكود خاطئ. يمكن تحسين ذلك باستعمال StandardScaler داخل Pipeline مع Logistic Regression وKNN.

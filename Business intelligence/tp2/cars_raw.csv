@@ -1,0 +1,1213 @@
+car_name,brand,vehicle_age,km_driven,seller_type,fuel_type,transmission_type,mileage,engine,price
+Hyundai Santro,Hyundai,2,7000,Dealer,Petrol,Manual,20.3,1086,510000
+Mercedes-Benz S-Class,Mercedes-Benz,10,82000,Dealer,Diesel,Automatic,13.5,2987,2450000
+BMW X1,BMW,9,65000,Dealer,Diesel,Automatic,15.06,1995,850000
+Maruti Baleno,Maruti,4,51000,Dealer,Petrol,Manual,21.4,1197,565000
+Honda City,Honda,8,7979,Dealer,Petrol,Manual,16.8,1497,525000
+Ford Ecosport,Ford,8,50000,Dealer,Petrol,Automatic,16.5,1499,535000
+Toyota Innova,Toyota,8,120000,Individual,Diesel,Manual,12.99,2494,955000
+Hyundai Verna,Hyundai,3,26000,Dealer,Petrol,Automatic,17.0,1591,1040000
+Mercedes-Benz C-Class,Mercedes-Benz,10,45000,Dealer,Diesel,Automatic,14.94,2143,775000
+Hyundai Verna,Hyundai,9,58000,Dealer,Diesel,Manual,22.32,1582,625000
+Tata Tigor,Tata,3,25000,Individual,Petrol,Manual,20.3,1199,599000
+Hyundai i10,Hyundai,12,34402,Dealer,Petrol,Manual,19.81,1086,240000
+Audi A4,Audi,10,61000,Individual,Diesel,Automatic,15.2,1968,1000000
+Hyundai i10,Hyundai,11,50000,Individual,Petrol,Manual,20.36,1197,210000
+Hyundai i20,Hyundai,6,78000,Dealer,Diesel,Manual,22.54,1396,650000
+Maruti Swift Dzire,Maruti,5,40000,Individual,Petrol,Manual,20.85,1197,575000
+Honda Jazz,Honda,6,60000,Dealer,Petrol,Manual,18.7,1199,495000
+Maruti Swift Dzire,Maruti,10,90000,Individual,Diesel,Manual,19.3,1248,250000
+Maruti Celerio,Maruti,6,57000,Dealer,Petrol,Automatic,23.1,998,495000
+Maruti Alto,Maruti,11,20000,Individual,Petrol,Manual,19.7,796,150000
+Skoda Rapid,Skoda,6,54000,Dealer,Diesel,Automatic,21.66,1498,650000
+Maruti Ignis,Maruti,3,30000,Dealer,Petrol,Manual,20.89,1197,570000
+BMW X1,BMW,3,18000,Dealer,Diesel,Automatic,19.62,1998,3350000
+Hyundai Creta,Hyundai,2,51000,Dealer,Diesel,Manual,21.38,1396,1150000
+BMW 5,BMW,12,-70000,Dealer,Diesel,Automatic,11.5,2993,695000
+Honda City,Honda,6,95000,Individual,Diesel,Manual,25.1,1498,600000
+Hyundai Grand,Hyundai,7,20587,Dealer,Petrol,Manual,18.9,1197,415000
+Maruti Wagon R,Maruti,9,50000,Individual,Petrol,Manual,18.9,998,265000
+Ford Ecosport,Ford,6,36490,Dealer,Diesel,Manual,21.7,1498,525000
+Toyota Innova,Toyota,3,27000,Dealer,Diesel,Automatic,11.36,2755,1849000
+Maruti Alto,Maruti,7,62488,Trustmark Dealer,Petrol,Manual,20.92,998,235000
+Honda Jazz,Honda,6,50000,Dealer,Petrol,Automatic,19.0,1199,575000
+Maruti Alto,Maruti,12,110000,Individual,Petrol,Manual,19.7,796,110000
+Tata Nexon,Tata,3,80000,Individual,Diesel,Manual,21.5,1497,785000
+Hyundai Verna,Hyundai,6,31500,Individual,Petrol,Manual,17.01,1591,600000
+Maruti Swift Dzire,Maruti,10,44070,Dealer,Petrol,Manual,17.5,1197,345000
+Skoda Rapid,Skoda,8,149028,Dealer,Diesel,Manual,20.5,1598,273000
+Maruti Wagon R,Maruti,3,30000,Individual,Petrol,Manual,20.51,998,440000
+Tata Nexon,Tata,3,87000,Dealer,Diesel,Manual,21.5,1497,735000
+Hyundai i20,Hyundai,7,70000,Individual,Diesel,Manual,22.54,1396,695000
+Maruti Wagon R,Maruti,5,25000,Individual,Petrol,Manual,20.51,998,380000
+Honda Amaze,Honda,6,73000,Dealer,Petrol,Manual,18.0,1198,450000
+Hyundai Verna,Hyundai,9,85000,Dealer,Diesel,Manual,22.32,1582,450000
+Maruti Alto,Maruti,6,50000,Individual,CNG,Manual,30.46,796,240000
+Toyota Innova,Toyota,12,250000,Individual,Diesel,Manual,12.8,2494,600000
+Porsche Cayenne,Porsche,4,24000,Dealer,Petrol,Automatic,12.5,3604,11100000
+Maruti Swift Dzire,Maruti,8,78619,Dealer,Petrol,Manual,19.1,1197,385000
+Maruti Wagon R,Maruti,6,62400,Dealer,Petrol,Manual,18.9,998,370000
+Maruti Vitara,Maruti,4,78000,Individual,diesel,Manual,24.3,1248,725000
+Hyundai i20,Hyundai,6,79000,Individual,Petrol,Manual,18.6,1197,515000
+Hyundai Tucson,Hyundai,4,52600,Dealer,Diesel,Automatic,16.38,1995,1790000
+Maruti Swift Dzire,Maruti,3,50000,Individual,Diesel,Manual,28.4,1248,690000
+Maruti Vitara,Maruti,3,20000,Individual,Diesel,Manual,24.3,1248,950000
+Tata Tigor,Tata,4,35000,Individual,Petrol,Manual,20.3,1199,570000
+Mahindra Thar,Mahindra,6,74000,Dealer,Diesel,Manual,18.06,2523,551000
+Maruti Celerio,Maruti,5,50000,Individual,Petrol,Manual,23.1,998,400000
+Mahindra XUV500,Mahindra,3,21000,Dealer,Diesel,Manual,15.1,2179,1325000
+Maruti Swift,Maruti,8,50000,Dealer,Petrol,Manual,18.6,1197,475000
+Maruti Swift Dzire,Maruti,5,80000,Individual,Diesel,Manual,19.3,1248,600000
+Hyundai Verna,Hyundai,8,60000,Dealer,Diesel,Manual,22.32,1582,460000
+Skoda Superb,Skoda,11,82000,Dealer,Petrol,Automatic,13.7,1798,375000
+Maruti Dzire VXI,Maruti,4,30500,Dealer,Petrol,Automatic,24.12,1197,675000
+Honda Amaze,Honda,7,58000,Dealer,Diesel,Manual,25.8,1498,350000
+Hyundai i20,Hyundai,5,63669,Trustmark Dealer,Petrol,Manual,18.6,1197,645000
+Toyota Innova,Toyota,8,120000,Individual,Diesel,Manual,12.99,2494,1000000
+Maruti Baleno,Maruti,2,12705,Dealer,Petrol,Manual,21.01,1197,775000
+Mahindra XUV500,Mahindra,4,30000,Dealer,Diesel,Manual,16.0,2179,1475000
+Mahindra XUV500,Mahindra,3,10000,Individual,Diesel,Automatic,16.0,2179,1400000
+Tata Tiago,Tata,4,39871,Dealer,Petrol,Manual,23.84,1199,460000
+Hyundai i20,Hyundai,3,38000,Dealer,Diesel,Manual,22.54,1396,875000
+Hyundai Grand,Hyundai,2,5000,Individual,Diesel,Manual,24.0,1186,590000
+Maruti Wagon R,Maruti,4,28500,Dealer,Petrol,Automatic,20.51,998,525000
+Hyundai i10,Hyundai,5,44633,Dealer,Petrol,Manual,19.81,1086,450000
+Maruti Alto,Maruti,8,76000,Dealer,Petrol,Manual,20.92,998,211000
+Maruti Swift Dzire,Maruti,3,40000,Dealer,Diesel,Automatic,28.4,1248,825000
+Maruti Wagon R,Maruti,1,9000,Dealer,CNG,Manual,26.6,998,545000
+Honda City,Honda,4,19000,Individual,Petrol,Manual,17.8,1497,850000
+Hyundai Verna,Hyundai,7,43000,Individual,Petrol,Manual,17.43,1396,600000
+Honda Amaze,Honda,2,25000,Dealer,Petrol,Manual,18.6,1199,640000
+Maruti Wagon R,Maruti,1,7640,Trustmark Dealer,PETROL,Manual,21.79,998,460000
+Hyundai i20,Hyundai,4,31000,Dealer,Petrol,Manual,18.6,1197,650000
+Hyundai i10,Hyundai,9,47000,Dealer,Petrol,Automatic,16.95,1197,300000
+Ford Ecosport,Ford,6,31700,Dealer,Diesel,Manual,22.7,1498,640000
+Hyundai Elantra,Hyundai,3,32000,Dealer,Petrol,Automatic,14.62,1999,1199000
+Maruti Ertiga,Maruti,5,56000,Individual,Diesel,Manual,24.52,1248,975000
+Hyundai i20,Hyundai,3,29000,Individual,Petrol,Manual,18.6,1197,530000
+Renault KWID,Renault,4,25000,Individual,Petrol,Manual,23.01,999,250000
+Maruti Alto,Maruti,6,70000,Individual,Petrol,Manual,22.74,796,300000
+Maruti Swift Dzire,Maruti,7,90000,Individual,Diesel,Manual,23.4,1248,480000
+Maruti Swift Dzire,Maruti,6,60000,Individual,Diesel,Manual,26.59,1248,500000
+Datsun GO,Datsun,6,20000,Individual,Petrol,Manual,20.63,1198,250000
+Honda WR-V,Honda,2,13500,Individual,Petrol,Manual,17.5,1199,775000
+Tata Safari,Tata,9,100000,Individual,Diesel,Manual,11.57,2179,280000
+Maruti Celerio,Maruti,3,30700,Dealer,Petrol,Manual,21.63,998,521000
+Jaguar XF,Jaguar,7,46000,Dealer,Diesel,Automatic,14.74,2993,2250000
+Renault Duster,Renault,9,50000,Individual,Diesel,Manual,19.01,1461,375000
+Volkswagen Polo,Volkswagen,6,54000,Dealer,Diesel,Manual,20.14,1498,575000
+Maruti Wagon R,Maruti,5,32000,Dealer,Petrol,Manual,21.79,998,365000
+Maruti Ciaz,Maruti,3,-23167,Dealer,Petrol,Manual,21.56,1462,725000
+Maruti Ertiga,Maruti,2,15439,Dealer,Petrol,Manual,19.01,1462,980000
+Mahindra Scorpio,Mahindra,10,60000,Individual,Diesel,Manual,13.5,2179,400000
+Maruti Eeco,Maruti,7,50000,Individual,Petrol,Manual,15.37,1196,250000
+Renault Duster,Renault,5,80000,Individual,Diesel,Manual,19.6,1461,640000
+Hyundai Grand,Hyundai,7,49000,Dealer,Petrol,Automatic,18.9,1197,475000
+Mercedes-Benz E-Class,Mercedes-Benz,14,92000,Dealer,Diesel,Automatic,11.0,2987,525000
+Hyundai i20,Hyundai,8,14258,Dealer,Petrol,Manual,18.6,1197,445000
+Toyota Innova,Toyota,8,387000,Individual,Diesel,Manual,12.99,2494,700000
+Ford Figo,Ford,6,60217,Dealer,Diesel,Manual,25.83,1498,540000
+Honda Amaze,Honda,2,19000,Dealer,Petrol,Manual,19.5,1199,578000
+Maruti Swift,Maruti,9,49000,Dealer,Petrol,Manual,21.21,1197,325000
+Hyundai Santro,Hyundai,2,30000,Individual,Petrol,Manual,20.3,1086,550000
+Volkswagen Vento,Volkswagen,6,27000,Dealer,Petrol,Automatic,16.93,1197,665000
+Maruti Swift,Maruti,9,73000,Dealer,Diesel,Manual,22.9,1248,-
+Ford Ecosport,Ford,3,74000,Dealer,Diesel,Manual,23.0,1498,795000
+Maruti Alto,Maruti,10,25000,Individual,Petrol,Manual,19.7,796,160000
+Hyundai Creta,Hyundai,5,-71000,Dealer,Diesel,Automatic,17.01,1582,1080000
+Honda City,Honda,5,19000,Dealer,Petrol,Automatic,18.0,1497,820000
+Volkswagen Polo,Volkswagen,6,75000,Dealer,Petrol,Automatic,17.21,1197,525000
+Maruti Swift,Maruti,8,70000,Individual,Diesel,Manual,22.9,1248,530000
+Ford Ecosport,Ford,5,78247,Dealer,Diesel,Manual,21.7,1498,545000
+Volkswagen Polo,Volkswagen,2,30126,Dealer,Diesel,Manual,20.14,1498,721000
+Honda City,Honda,6,48000,Dealer,Diesel,Manual,26.0,1498,650000
+Maruti Swift,Maruti,4,60000,Dealer,Petrol,Manual,22.0,1197,480000
+Toyota Fortuner,Toyota,11,64000,Dealer,Diesel,Manual,11.5,2982,1085000
+Maruti Wagon R,Maruti,13,84915,Dealer,LPG,Manual,17.3,1061,175000
+Mahindra Scorpio,Mahindra,10,105000,Individual,Diesel,Manual,12.05,2179,460000
+Mahindra XUV500,Mahindra,8,58000,Dealer,Diesel,Manual,15.1,2179,550000
+Toyota Innova,Toyota,4,67000,Dealer,Diesel,Manual,13.68,2393,1550000
+Renault Duster,Renault,7,120000,Individual,Petrol,Manual,13.24,1598,545000
+Maruti Swift Dzire,Maruti,6,16500,Individual,Petrol,Manual,20.85,1197,600000
+Maruti Swift Dzire,Maruti,8,90000,Individual,Diesel,Manual,23.4,1248,370000
+Honda Amaze,Honda,3,50000,Individual,Diesel,Manual,25.8,1498,720000
+Maruti Swift,Maruti,3,13300,Individual,Petrol,Manual,22.0,1197,650000
+Hyundai i20,Hyundai,3,20000,Dealer,Petrol,Automatic,17.4,1197,795000
+Hyundai Grand,Hyundai,6,48728,Dealer,Diesel,Manual,24.0,1120,480000
+Tata Tiago,Tata,3,18000,Dealer,Petrol,Automatic,23.84,1199,520000
+Hyundai Grand,Hyundai,6,50000,Individual,Petrol,Manual,18.9,1197,310000
+Mercedes-Benz E-Class,Mercedes-Benz,7,40000,Dealer,Diesel,Automatic,13.0,2143,1790000
+Volkswagen Vento,Volkswagen,9,37000,Dealer,Petrol,Manual,15.04,1598,670000
+Renault KWID,Renault,4,19200,Dealer,Petrol,Automatic,24.04,999,349000
+Mercedes-Benz E-Class,Mercedes-Benz,7,54000,Dealer,Diesel,Automatic,10.0,2148,1475000
+Mahindra KUV,Mahindra,5,38000,Dealer,Petrol,Manual,18.15,1198,555000
+Maruti Swift,Maruti,11,110000,Individual,Diesel,Manual,17.8,1248,300000
+Maruti Swift Dzire,Maruti,6,90000,Individual,Diesel,Manual,26.59,1248,370000
+Honda City,Honda,7,51000,Individual,Diesel,Manual,25.1,1498,610000
+Volkswagen Polo,Volkswagen,8,33000,Dealer,Petrol,Manual,16.47,1198,395000
+Honda City,Honda,11,57000,Dealer,Petrol,Manual,17.0,1497,295000
+Kia Carnival,Kia,1,14000,Dealer,Diesel,Automatic,14.11,2199,3525000
+Audi A4,Audi,8,55500,Dealer,Diesel,Automatic,15.2,1968,1500000
+Hyundai i20,Hyundai,4,8500,Dealer,Petrol,Manual,18.6,1197,550000
+Maruti Swift,Maruti,9,80000,Dealer,Diesel,Manual,28.4,1248,425000
+BMW 6,BMW,2,7500,Dealer,Petrol,Automatic,,1998,5700000
+Ford Figo,Ford,9,60000,Individual,Diesel,Manual,20.0,1399,265000
+Maruti Alto,Maruti,3,30112,Dealer,CNG,Manual,33.44,796,360000
+Jaguar XF,Jaguar,8,45000,Dealer,Diesel,Automatic,14.74,2993,1450000
+Hyundai Grand,Hyundai,7,44500,Dealer,Petrol,Manual,18.9,1197,375000
+BMW X1,BMW,2,40000,Dealer,Diesel,Automatic,19.62,1998,3450000
+Maruti Ertiga,Maruti,2,25000,Individual,Diesel,Manual,25.47,1248,950000
+Hyundai i20,Hyundai,4,11577,Dealer,Petrol,Manual,18.6,1197,685000
+Toyota Innova,Toyota,2,38000,Individual,Diesel,Manual,13.68,2393,1700000
+Maruti Wagon R,Maruti,8,120000,Individual,Petrol,Manual,20.51,998,220000
+Renault KWID,Renault,3,34000,Dealer,Petrol,Manual,23.01,999,460000
+Hyundai Creta,Hyundai,4,38425,Dealer,Diesel,Manual,19.67,1582,960000
+Honda City,Honda,2,20410,Dealer,Petrol,Manual,17.0,1497,1140000
+Toyota Innova,Toyota,14,150000,Individual,Diesel,Manual,12.8,2494,600000
+Hyundai i10,Hyundai,11,57726,Dealer,Petrol,Manual,20.36,1197,235000
+Toyota Innova,Toyota,4,130000,Dealer,Diesel,Manual,13.68,2393,1645000
+Maruti Ciaz,Maruti,3,24099,Dealer,Diesel,Manual,28.09,1248,800000
+Mercedes-Benz C-Class,Mercedes-Benz,10,22800,Dealer,Petrol,Automatic,11.74,1796,1350000
+Toyota Innova,Toyota,6,82000,Dealer,Diesel,Manual,12.99,2494,1299000
+Mercedes-Benz C-Class,Mercedes-Benz,9,64212,Dealer,Diesel,Automatic,14.94,2143,1000000
+Hyundai Verna,Hyundai,9,57140,Dealer,Diesel,Automatic,19.08,1582,575000
+Maruti Ertiga,Maruti,7,35000,Individual,Petrol,Manual,17.5,1373,585000
+Mercedes-Benz C-Class,Mercedes-Benz,10,40000,Dealer,Petrol,Automatic,11.74,1796,850000
+Maruti Swift Dzire,Maruti,5,82253,Dealer,Diesel,Manual,19.3,1248,680000
+Maruti Swift Dzire,Maruti,6,26500,Individual,Petrol,Manual,20.85,1197,450000
+Tata Nexon,Tata,3,24000,Dealer,Petrol,Manual,17.0,1198,750000
+Volkswagen Vento,Volkswagen,6,72504,Dealer,Diesel,Automatic,21.21,1498,625000
+Maruti Wagon R,Maruti,3,6000,Dealer,Petrol,Manual,21.79,998,400000
+Skoda Superb,Skoda,7,79000,Dealer,Diesel,Automatic,17.2,1968,975000
+Volkswagen Vento,Volkswagen,10,110000,Individual,Petrol,Manual,15.8,1598,250000
+Maruti Swift,Maruti,5,46852,Dealer,Diesel,Manual,22.9,1248,620000
+Hyundai i10,Hyundai,12,59740,Dealer,Petrol,Manual,20.36,1197,230000
+Datsun GO,Datsun,5,60000,Individual,Petrol,Manual,19.44,1198,350000
+Maruti Alto,Maruti,14,100000,Individual,Petrol,Manual,19.7,796,145000
+Audi Q7,Audi,10,65000,Dealer,Diesel,Automatic,11.33,4134,1890000
+Jeep Compass,Jeep,2,32280,Dealer,Diesel,Manual,17.1,1956,1875000
+Honda Amaze,Honda,4,32650,Trustmark Dealer,Petrol,Manual,17.8,1198,510000
+Datsun GO,Datsun,5,29823,Dealer,Petrol,Manual,20.63,1198,295000
+BMW 5,BMW,3,55000,Dealer,Diesel,Automatic,22.48,1995,3990000
+Honda City,Honda,5,70000,Dealer,Petrol,Manual,17.8,1497,700000
+Hyundai Grand,Hyundai,5,29250,Trustmark Dealer,Petrol,Manual,18.9,1197,445000
+Maruti Ertiga,Maruti,4,60000,Dealer,Diesel,Manual,25.47,1248,855000
+Hyundai i20,Hyundai,4,45000,Dealer,Petrol,Manual,18.6,1197,625000
+Volkswagen Polo,Volkswagen,5,49000,Dealer,Petrol,Automatic,17.21,1197,650000
+Hyundai i10,Hyundai,10,94000,Individual,Petrol,Manual,19.81,1086,222000
+Mercedes-Benz E-Class,Mercedes-Benz,7,30000,Dealer,Diesel,Automatic,13.0,2143,2950000
+Maruti Swift,Maruti,8,77831,Dealer,Diesel,Manual,22.9,1248,450000
+Toyota Innova,Toyota,14,95000,Dealer,Diesel,Manual,12.8,2494,474000
+Maruti Wagon R,Maruti,7,37000,Individual,Petrol,Manual,20.51,998,350000
+Hyundai Creta,Hyundai,5,24000,Individual,Petrol,Manual,15.29,1591,835000
+Hyundai Verna,Hyundai,2,12000,Individual,Petrol,Manual,17.0,1591,1150000
+BMW X1,BMW,8,50000,Dealer,Diesel,Automatic,19.62,1998,1650000
+Maruti Swift Dzire,Maruti,2,10450,Dealer,Diesel ,Automatic,28.4,1248,850000
+Ford Aspire,Ford,4,90000,Individual,Diesel,Manual,25.83,1498,530000
+Ford Ecosport,Ford,8,80150,Dealer,Petrol,Manual,15.8,1499,500000
+Maruti Ciaz,Maruti,4,34834,Dealer,Petrol,Manual,20.73,1373,750000
+Hyundai i20,Hyundai,6,50000,Dealer,Petrol,Manual,18.5,1197,550000
+Toyota Fortuner,Toyota,6,80000,Individual,Diesel,Manual,12.55,2982,1755000
+Hyundai Venue,Hyundai,2,15000,Individual,Petrol,Manual,18.27,998,958000
+Honda City,Honda,9,57000,Dealer,Petrol,Manual,16.8,1497,415000
+Hyundai i20,Hyundai,1,72800,Dealer,Diesel,Manual,25.2,1493,500000
+Skoda Superb,Skoda,9,67544,Dealer,Diesel,Automatic,17.2,1968,525000
+Maruti Ciaz,Maruti,3,9000,Individual,Diesel,Manual,26.82,1498,950000
+Maruti Alto,Maruti,5,30000,Individual,Petrol,Manual,24.7,796,228000
+Tata Nexon,Tata,2,6507,Dealer,Petrol,Automatic,17.0,1198,875000
+Hyundai Grand,Hyundai,7,56000,Dealer,Petrol,Manual,18.9,1197,495000
+Hyundai i10,Hyundai,5,70038,Dealer,Petrol,Manual,19.81,1086,420000
+Mercedes-Benz E-Class,Mercedes-Benz,12,107591,Dealer,Diesel,Automatic,11.0,2987,1200000
+Porsche Cayenne,Porsche,9,87000,Dealer,Diesel,Automatic,15.15,2967,4200000
+Hyundai i10,Hyundai,8,59654,Dealer,Petrol,Manual,19.81,1086,268000
+Hyundai Verna,Hyundai,12,66000,Dealer,Diesel,Manual,25.0,1493,375000
+Maruti Eeco,Maruti,4,27000,Dealer,Petrol,Manual,15.37,1196,410000
+Ford Figo,Ford,6,67362,Dealer,Diesel,Manual,20.0,1399,445000
+Hyundai i10,Hyundai,7,73000,Dealer,Petrol,Manual,20.36,1197,345000
+Maruti Vitara,Maruti,5,51000,Dealer,Diesel,Manual,24.3,1248,825000
+Toyota Fortuner,Toyota,9,86000,Individual,Diesel,Manual,12.55,2982,1250000
+Maruti Wagon R,Maruti,9,35000,Individual,Petrol,Manual,18.9,998,300000
+Honda City,Honda,2,16000,Dealer,Petrol,Manual,17.4,1497,1075000
+Tata Nexon,Tata,4,41000,Dealer,Diesel,Manual,21.5,1497,825000
+Ford Freestyle,Ford,2,17000,Individual,Petrol,Manual,19.0,1194,630000
+Hyundai Creta,Hyundai,4,75130,Dealer,Diesel,Manual,19.67,1582,1150000
+Hyundai i10,Hyundai,11,90000,Individual,Petrol,Manual,20.36,1197,150000
+Maruti Vitara,Maruti,4,67000,Dealer,Diesel,Manual,24.3,1248,800000
+Volkswagen Vento,Volkswagen,6,56000,Dealer,Petrol,Automatic,18.19,1197,615000
+Honda City,Honda,6,57530,Dealer,Petrol,Automatic,18.0,1497,725000
+Hyundai Creta,Hyundai,5,70000,Individual,Petrol,Manual,15.29,1591,815000
+Hyundai Grand,Hyundai,2,8000,Dealer,Petrol,Manual,18.9,1197,635000
+Maruti Baleno,Maruti,2,9500,Dealer,Petrol,Manual,21.01,1197,585000
+Renault KWID,Renault,2,12123,Individual,Petrol,Manual,23.01,999,375000
+Maruti Alto,Maruti,10,72000,Dealer,Petrol,Manual,20.92,998,260000
+Ford Ecosport,Ford,1,6000,Dealer,Diesel,Manual,23.0,1498,1095000
+Toyota Innova,Toyota,4,33000,Dealer,Diesel,Manual,13.68,2393,1725000
+Tata Safari,Tata,11,60893,Dealer,Diesel,Manual,11.57,2179,350000
+Mahindra Marazzo,Mahindra,2,30000,Individual,Diesel,Manual,17.3,1497,1460000
+Hyundai i10,Hyundai,5,25166,Dealer,Petrol,Manual,19.81,1086,375000
+Maruti Alto,Maruti,12,86240,Dealer,Petrol,Manual,19.7,796,210000
+Mahindra KUV,Mahindra,4,100000,Individual,Diesel,Manual,25.32,1198,450000
+Maruti Ertiga,Maruti,5,46000,Dealer,Diesel,Manual,24.52,1248,640000
+Hyundai i20,Hyundai,7,75000,Dealer,Diesel,Manual,22.54,1396,499000
+Ford Figo,Ford,7,58187,Dealer,Diesel,Manual,20.0,1399,265000
+Tata Tiago,Tata,4,32000,Dealer,Petrol,Manual,23.84,1199,480000
+Honda Amaze,Honda,4,58900,Individual,Petrol,Manual,17.8,1198,470000
+Maruti Swift,Maruti,4,58000,Dealer,Diesel,Manual,25.2,1248,625000
+Audi A4,Audi,8,43000,Dealer,Diesel,Automatic,17.11,1968,1251000
+Maruti Swift,Maruti,6,90000,Dealer,Diesel,Manual,28.4,1248,435000
+Maruti Ertiga,Maruti,4,63000,Individual,Diesel,Manual,24.52,1248,750000
+Volkswagen Vento,Volkswagen,11,88254,Dealer,Petrol,Manual,15.04,1598,310000
+Maruti Swift,Maruti,9,110000,Individual,Diesel,Manual,22.9,1248,320000
+Mahindra Scorpio,Mahindra,11,120000,Individual,Diesel,Automatic,11.79,2179,515000
+Renault Duster,Renault,7,157000,Individual,Diesel,Manual,20.45,1461,550000
+Volkswagen Vento,Volkswagen,8,66000,Dealer,Diesel,Manual,22.27,1498,390000
+Hyundai Grand,Hyundai,6,29000,Dealer,Petrol,Manual,,1197,385000
+Volkswagen Polo,Volkswagen,10,70250,Dealer,Diesel,Manual,22.07,1199,299000
+Jeep Compass,Jeep,4,23450,Individual,Diesel,Manual,16.3,1956,1500000
+Toyota Innova,Toyota,9,99099,Dealer,Diesel,Manual,12.8,2494,700000
+Maruti Alto,Maruti,2,10000,Individual,Petrol,Manual,23.95,998,360000
+Hyundai Verna,Hyundai,8,62485,Dealer,Petrol,Manual,17.1,1591,445000
+Hyundai Grand,Hyundai,4,17500,Individual,Petrol,Manual,18.9,1197,500000
+BMW X1,BMW,3,22000,Dealer,Diesel,Automatic,17.05,1995,3000000
+Maruti Wagon R,Maruti,4,90000,Individual,Petrol,Manual,20.51,998,320000
+Hyundai i10,Hyundai,7,60000,Dealer,Petrol,Manual,19.81,1086,298000
+Maruti Ertiga,Maruti,3,37000,Dealer,Petrol,Manual,19.34,1462,825000
+Maruti Swift Dzire,Maruti,7,90000,Individual,Diesel,Manual,23.4,1248,360000
+Mahindra Scorpio,Mahindra,4,11000,Dealer,Diesel,Manual,15.4,1997,1351000
+Datsun redi-GO,Datsun,4,34000,Dealer,Petrol,Manual,21.7,999,249000
+Maruti Swift Dzire,Maruti,5,73000,Individual,Petrol,Manual,20.85,1197,530000
+Honda City,Honda,10,85000,Individual,Petrol,Manual,17.0,1497,530000
+Hyundai Grand,Hyundai,3,18000,Dealer,Diesel,Manual,24.0,1120,685000
+Maruti Wagon R,Maruti,12,77000,Individual,Petrol,Manual,18.9,1061,150000
+Maruti Wagon R,Maruti,1,10000,Individual,Petrol,Manual,20.52,1197,450000
+Maruti Alto,Maruti,4,22000,Individual,Petrol,Manual,23.95,998,335000
+Maruti Baleno,Maruti,4,4414,Dealer,Petrol,Manual,21.4,1197,640000
+Maruti Baleno,Maruti,3,50000,Individual,Petrol,Manual,21.4,1197,580000
+Hyundai Santro,Hyundai,14,40000,Individual,Petrol,Manual,17.92,1086,95000
+Hyundai i10,Hyundai,11,44400,Dealer,Petrol,Manual,20.36,1197,325000
+Honda City,Honda,11,84768,Dealer,Petrol,Manual,17.0,1497,275000
+Maruti Swift Dzire,Maruti,3,100000,Individual,Diesel,Automatic,28.4,1248,730000
+Maruti Swift,Maruti,4,100000,Individual,Diesel,Manual,28.4,1248,580000
+Mahindra Bolero,Mahindra,10,75000,Dealer,Diesel,Manual,13.6,2523,350000
+Maruti Wagon R,Maruti,6,37564,Dealer,Petrol,Manual,18.9,998,330000
+Hyundai i10,Hyundai,9,70000,Individual,Petrol,Manual,19.81,1086,290000
+Volkswagen Polo,Volkswagen,8,61000,Dealer,Diesel,Manual,22.07,1199,278000
+Maruti Ciaz,Maruti,4,25000,Dealer,Petrol,Automatic,19.12,1373,795000
+Mahindra Scorpio,Mahindra,9,212000,Individual,Diesel,Automatic,11.79,2179,450000
+Mahindra XUV500,Mahindra,6,55000,Dealer,Diesel,Manual,16.0,2179,925000
+Maruti Eeco,Maruti,10,62000,Dealer,Petrol,Manual,15.37,1196,350000
+Hyundai Creta,Hyundai,4,51050,Dealer,Diesel,Manual,19.67,1582,1050000
+Honda City,Honda,11,48000,Dealer,Petrol,Manual,17.0,1497,500000
+BMW 7,BMW,6,24501,Dealer,Diesel,Automatic,16.46,2993,4990000
+Maruti Swift Dzire,Maruti,2,35000,Individual,Diesel,Manual,28.4,1248,750000
+Hyundai i10,Hyundai,13,70000,Dealer,Petrol,Manual,19.81,1086,239000
+Hyundai Creta,Hyundai,2,65972,Individual,Diesel,Manual,20.5,1582,1360000
+Maruti Ertiga,Maruti,8,68000,Dealer,Petrol,Manual,16.02,1373,495000
+BMW 3,BMW,4,18000,Dealer,Diesel,Automatic,22.69,1995,2800000
+Hyundai Grand,Hyundai,3,48000,Dealer,Diesel,Manual,24.0,1186,625000
+Volkswagen Vento,Volkswagen,9,79349,Dealer,Diesel,Manual,20.54,1598,530000
+Land Rover Rover,Land Rover,9,70000,Dealer,Diesel,Automatic,12.7,2179,2100000
+Hyundai Verna,Hyundai,5,61000,Dealer,Diesel,Automatic,19.08,1582,760000
+Honda City,Honda,7,110000,Individual,Diesel,Manual,25.1,1498,550000
+Ford Aspire,Ford,4,27000,Individual,Petrol,Manual,18.16,1196,540000
+Hyundai Grand,Hyundai,5,91288,Dealer,Diesel,Manual,24.0,1120,583000
+Maruti Baleno,Maruti,4,60000,Individual,Diesel,Manual,27.39,1248,700000
+Maruti Alto,Maruti,13,20000,Individual,Petrol,Manual,19.7,796,150000
+Honda Amaze,Honda,3,43772,Dealer,Diesel,Manual,25.8,1498,860000
+Volkswagen Polo,Volkswagen,8,23000,Dealer,Petrol,Manual,16.47,1198,350000
+Hyundai Verna,Hyundai,8,80000,Individual,Diesel,Manual,22.32,1582,540000
+Maruti Swift Dzire,Maruti,4,90000,Individual,Diesel,Manual,28.4,1248,700000
+Maruti Alto,Maruti,6,19074,Individual,Petrol,Manual,22.74,796,275000
+Maruti Swift,Maruti,3,69785,Dealer,Petrol,Automatic,22.0,1197,590000
+Maruti Wagon R,Maruti,2,30000,Individual,Petrol,Manual,,1197,500000
+Tata Tiago,Tata,4,15000,Individual,Petrol,Manual,23.84,1199,425000
+Hyundai i20,Hyundai,6,98000,Dealer,Diesel,Manual,23.0,1396,625000
+Ford Aspire,Ford,4,58000,Dealer,Petrol,Manual,18.16,1196,500000
+Hyundai i10,Hyundai,8,72000,Dealer,Petrol,Manual,20.36,1197,275000
+Hyundai Grand,Hyundai,6,50000,Individual,Diesel,Manual,24.0,1120,470000
+Maruti Swift,Maruti,3,20000,Dealer,Petrol,Manual,22.0,1197,645000
+Ford Ecosport,Ford,6,29500,Dealer,Petrol,Automatic,15.63,1499,655000
+Maruti Eeco,Maruti,6,60000,Individual,CNG,Manual,20.0,1196,250000
+Datsun RediGO,Datsun,4,21918,Dealer,Petrol,Manual,22.7,799,269000
+Mahindra Marazzo,Mahindra,3,40000,Dealer,Diesel,Manual,17.3,1497,1055000
+Honda City,Honda,6,70000,Individual,Diesel,Manual,26.0,1498,655000
+Mercedes-Benz C-Class,Mercedes-Benz,7,75000,Dealer,Diesel,Automatic,11.78,2143,1450000
+Honda Amaze,Honda,7,61000,Dealer,Diesel,Manual,25.8,1498,425000
+Toyota Innova,Toyota,4,14000,Dealer,Diesel,Automatic,13.68,2393,2200000
+Maruti Vitara,Maruti,4,30000,Individual,Diesel,Manual,24.3,1248,850000
+Maruti Wagon R,Maruti,5,60000,Individual,Petrol,Manual,20.51,998,324000
+Volkswagen Polo,Volkswagen,6,96000,Individual,Diesel,Manual,20.14,1498,525000
+Jaguar XF,Jaguar,6,52353,Individual,Diesel,Automatic,16.36,2179,2400000
+Maruti Baleno,Maruti,3,25000,Individual,Petrol,Manual,21.4,1197,575000
+Maruti Alto,Maruti,5,10000,Individual,Petrol,Manual,23.95,998,315000
+Audi A6,Audi,8,45000,Dealer,Diesel,Automatic,17.68,1968,1390000
+Toyota Innova,Toyota,5,56000,Dealer,Diesel,Manual,13.68,2393,1625000
+Maruti Swift Dzire,Maruti,4,75000,Dealer,Diesel,Manual,28.4,1248,395000
+Maruti Swift Dzire,Maruti,6,52000,Dealer,Diesel,Manual,26.59,1248,449000
+Maruti Wagon R,Maruti,7,61000,Dealer,Petrol,Manual,20.51,998,350000
+Tata Tigor,Tata,3,70000,Individual,Petrol,Manual,20.3,1199,450000
+Maruti Swift,Maruti,3,31000,Dealer,Petrol,Manual,22.0,1197,565000
+Maruti Ertiga,Maruti,2,34000,Dealer,CNG,Manual,26.8,1462,925000
+Hyundai Verna,Hyundai,3,12000,Dealer,Petrol,Automatic,15.92,1591,1200000
+Mahindra XUV500,Mahindra,4,36000,Dealer,Diesel,Automatic,16.0,1997,1400000
+Hyundai i20,Hyundai,9,69000,Dealer,Diesel,Manual,21.9,1396,460000
+Maruti Ciaz,Maruti,5,35701,Trustmark Dealer,Petrol,Manual,20.73,1373,645000
+BMW 3,BMW,2,2000,Dealer,Diesel,Automatic,19.59,1995,4300000
+Maruti Ciaz,Maruti,4,69999,Dealer,Diesel,Manual,28.09,1248,650000
+Volkswagen Polo,Volkswagen,4,100000,Individual,Diesel,Manual,20.14,1498,615000
+Hyundai i20,Hyundai,8,26000,Individual,Petrol,Manual,18.5,1197,355000
+Toyota Innova,Toyota,4,87000,Dealer,Diesel,Manual,13.68,2393,1835000
+Maruti Swift Dzire,Maruti,7,60000,Individual,Diesel,Manual,23.4,1248,500000
+Maruti Alto,Maruti,5,25000,Individual,Petrol,Manual,22.74,796,220000
+Ford Ecosport,Ford,4,50000,Individual,Diesel,Manual,,1498,650000
+Toyota Innova,Toyota,3,69000,Dealer,Diesel,Manual,13.68,2393,2090000
+Volkswagen Polo,Volkswagen,9,104233,Dealer,Diesel,Manual,22.07,1199,380000
+Mahindra XUV500,Mahindra,3,54200,Individual,Diesel,Manual,15.1,2179,1010000
+Honda Jazz,Honda,6,35380,Dealer,Diesel,Manual,27.3,1498,660000
+Volkswagen Vento,Volkswagen,9,62000,Dealer,Petrol,Manual,16.09,1598,370000
+Maruti Ciaz,Maruti,5,55000,Individual,Petrol,Manual,20.73,1373,650000
+Ford Ecosport,Ford,8,60000,Dealer,Diesel,Manual,22.7,1498,430000
+Renault KWID,Renault,2,2500,Individual,Petrol,Manual,23.01,999,400000
+Maruti Swift Dzire,Maruti,4,11437,Dealer,Petrol,Automatic,18.5,1197,699000
+Toyota Fortuner,Toyota,7,61000,Dealer,Diesel,Automatic,12.55,2982,1690000
+Tata Safari,Tata,10,120000,Individual,Diesel,Manual,11.57,2179,400000
+Toyota Fortuner,Toyota,4,76000,Dealer,Diesel,Manual,14.24,2755,2750000
+Maruti Baleno,Maruti,2,5800,Dealer,Petrol,Manual,21.01,1197,685000
+Mahindra Scorpio,Mahindra,4,50000,Individual,Diesel,Manual,15.4,2179,970000
+Hyundai Grand,Hyundai,3,35000,Individual,Petrol,Manual,18.9,1197,500000
+Maruti Vitara,Maruti,4,45000,Dealer,Diesel,Manual,24.3,1248,790000
+Maruti Swift,Maruti,2,18800,Dealer,Petrol,Manual,20.4,1197,515000
+Maruti Swift Dzire,Maruti,6,120000,Individual,Petrol,Manual,20.85,1197,385000
+Maruti Swift Dzire,Maruti,4,28221,Dealer,Petrol,Manual,22.0,1197,680000
+Maruti Ertiga,Maruti,3,67000,Dealer,Diesel,Manual,24.2,1498,890000
+Maruti Vitara,Maruti,4,53892,Dealer,Diesel,Manual,24.3,1248,780000
+Maruti Ertiga,Maruti,3,42000,Dealer,CNG,Manual,17.5,1373,875000
+Volkswagen Polo,Volkswagen,4,44000,Dealer,Diesel,Manual,20.14,1498,675000
+Maruti Swift Dzire,Maruti,5,61000,Dealer,Diesel,Manual,26.59,1248,550000
+Maruti Baleno,Maruti,6,70000,Dealer,Diesel,Manual,27.39,1248,550000
+Skoda Rapid,Skoda,3,31000,Dealer,Petrol,Automatic,14.3,1598,760000
+Maruti Alto,Maruti,3,20000,Individual,Petrol,Manual,23.95,998,340000
+Maruti Swift Dzire,Maruti,3,100000,Individual,petrol,Manual,19.0,1197,375000
+Skoda Octavia,Skoda,7,86900,Dealer,Diesel,Automatic,19.3,1968,985000
+Hyundai Grand,Hyundai,6,36000,Dealer,Petrol,Manual,18.9,1197,405000
+BMW X1,BMW,4,40800,Dealer,Diesel,Automatic,17.05,1995,2700000
+Maruti Swift,Maruti,9,92000,Dealer,Diesel,Manual,22.9,1248,525000
+Volkswagen Polo,Volkswagen,9,58200,Dealer,Petrol,Manual,16.47,1198,325000
+Hyundai i20,Hyundai,4,35000,Dealer,Petrol,Manual,18.5,1197,545000
+Hyundai i20,Hyundai,7,50000,Individual,Petrol,Manual,18.6,1197,400000
+Maruti Baleno,Maruti,3,31000,Dealer,Petrol,Manual,21.4,1197,630000
+Hyundai i10,Hyundai,11,65000,Dealer,Petrol,Manual,19.81,1086,175000
+Maruti Swift Dzire,Maruti,4,60500,Individual,Diesel,Manual,19.3,1248,620000
+Maruti Ertiga,Maruti,5,76000,Dealer,Diesel,Manual,24.52,1248,825000
+Hyundai i20,Hyundai,6,45000,Dealer,Diesel,Manual,22.54,1396,550000
+Maruti Wagon R,Maruti,6,128000,Individual,CNG,Manual,26.6,998,283000
+Maruti Swift,Maruti,8,50000,Individual,Diesel,Manual,22.9,1248,420000
+Maruti Ciaz,Maruti,6,49570,Dealer,Diesel,Manual,26.21,1248,600000
+Maruti Ertiga,Maruti,2,9001,Dealer,Petrol,Automatic,18.69,1462,1059000
+Ford Figo,Ford,9,74000,Dealer,Diesel,Manual,20.0,1399,190000
+Maruti Swift Dzire,Maruti,3,80000,Individual,Diesel,Manual,28.4,1248,750000
+Maruti Celerio,Maruti,7,76000,Individual,Petrol,Manual,23.1,998,315000
+Mahindra Bolero,Mahindra,14,120000,Individual,Diesel,Manual,13.6,2523,250000
+Audi Q7,Audi,5,40182,Dealer,Diesel,Automatic,14.75,2967,4800000
+Volkswagen Vento,Volkswagen,6,38000,Dealer,Petrol,Automatic,16.93,1197,545000
+Hyundai i10,Hyundai,12,81000,Dealer,Petrol,Manual,19.81,1086,190000
+Maruti Swift Dzire,Maruti,9,100000,Individual,Petrol,Manual,19.1,1197,300000
+Audi A6,Audi,10,55000,Dealer,Petrol,Automatic,10.4,2773,1340000
+Mercedes-Benz C-Class,Mercedes-Benz,9,60000,Dealer,Diesel,Automatic,15.8,2143,1125000
+MG Hector,MG,1,1001,Dealer,Diesel,Manual,17.41,1956,2000000
+Honda Amaze,Honda,4,25000,Dealer,Petrol,Automatic,18.1,1199,620000
+Honda City,Honda,3,28000,Dealer,Diesel,Manual,26.0,1498,899000
+Hyundai i20,Hyundai,5,19000,Dealer,Petrol,Manual,18.6,1197,499000
+Honda City,Honda,2,21000,Dealer,Petrol,Manual,17.8,1497,1025000
+Hyundai Venue,Hyundai,2,14500,Dealer,Petrol,Manual,18.27,998,1025000
+Toyota Innova,Toyota,5,70000,Individual,Diesel,Automatic,11.36,2755,1800000
+Mercedes-Benz C-Class,Mercedes-Benz,3,25000,Dealer,Diesel,Automatic,19.27,2143,3350000
+Toyota Innova,Toyota,10,70000,Individual,Diesel,Manual,12.8,2494,550000
+Tata Tiago,Tata,4,33000,Dealer,Diesel,Manual,27.28,1047,495000
+Volkswagen Polo,Volkswagen,9,110000,Individual,Diesel,Manual,22.07,1199,320000
+Maruti Swift Dzire,Maruti,4,79874,Dealer,Diesel,Automatic,28.4,1248,650000
+Maruti Alto,Maruti,4,100000,Individual,Petrol,Manual,24.7,796,310000
+Renault Duster,Renault,8,88000,Dealer,Diesel,Manual,20.45,1461,450000
+Renault Duster,Renault,8,110000,Individual,Diesel,Manual,20.45,1461,355000
+Honda City,Honda,12,57720,Dealer,Petrol,Manual,17.0,1497,280000
+Toyota Camry,Toyota,5,86000,Dealer,Petrol,Automatic,19.16,2494,1995000
+Ford Ecosport,Ford,7,65238,Dealer,Diesel,Manual,22.7,1498,600000
+Maruti Wagon R,Maruti,4,55271,Dealer,CNG,Manual,26.2,998,365000
+Volkswagen Polo,Volkswagen,7,60000,Individual,Petrol,Manual,16.47,1198,312000
+Volkswagen Polo,Volkswagen,8,83703,Dealer,Diesel,Manual,,1199,236000
+Hyundai Grand,Hyundai,6,35372,Dealer,Petrol,Manual,18.9,1197,425000
+Hyundai i10,Hyundai,4,9000,Individual,Petrol,Manual,19.81,1086,375000
+Tata Nexon,Tata,3,80000,Individual,Diesel,Manual,21.5,1497,785000
+Maruti Ciaz,Maruti,4,26000,Dealer,Petrol,Manual,20.73,1373,775000
+Toyota Fortuner,Toyota,6,110000,Individual,Diesel,Automatic,12.55,2982,2200000
+Hyundai Creta,Hyundai,6,56836,Dealer,Petrol,Manual,15.29,1591,790000
+Tata Nexon,Tata,3,27000,Dealer,Diesel,Manual,21.5,1497,751000
+Maruti Baleno,Maruti,4,26251,Dealer,Petrol,Manual,21.4,1197,662000
+Honda City,Honda,6,20000,Individual,Petrol,Automatic,18.0,1497,800000
+Toyota Innova,Toyota,13,200000,Individual,Diesel,Manual,12.8,2494,600000
+Maruti Alto,Maruti,17,80000,Individual,Petrol,Manual,19.7,796,80000
+Maruti Swift Dzire,Maruti,4,35000,Individual,Diesel,Manual,28.4,1248,615000
+Honda City,Honda,4,62000,Dealer,Petrol,Manual,17.4,1497,760000
+Maruti Wagon R,Maruti,9,80000,Individual,Petrol,Manual,18.9,998,-
+Maruti Wagon R,Maruti,3,45455,Dealer,Petrol,Manual,18.9,998,on request
+Mahindra KUV,Mahindra,5,15000,Individual,Petrol,Manual,18.15,1198,400000
+Hyundai i20,Hyundai,12,46025,Dealer,Petrol,Manual,17.0,1197,325000
+Tata Hexa,Tata,4,41723,Dealer,Diesel,Manual,17.6,2179,1350000
+Maruti Baleno,Maruti,5,43000,Dealer,Petrol,Manual,21.01,1197,650000
+Hyundai i20,Hyundai,6,25000,Dealer,Petrol,Manual,18.6,1197,571000
+Renault Duster,Renault,7,64000,Dealer,Diesel,Manual,19.87,1461,395000
+Maruti Ertiga,Maruti,4,23000,Dealer,Diesel,Manual,25.47,1248,899000
+Maruti Swift Dzire,Maruti,3,32000,Dealer,Diesel,Manual,19.3,1248,675000
+Tata Tiago,Tata,2,3000,Individual,Petrol,Manual,23.84,1199,550000
+Maruti Wagon R,Maruti,9,54000,Dealer,Petrol,Manual,,998,290000
+Mahindra Bolero,Mahindra,4,65000,Dealer,Diesel,Manual,21.0,1498,675000
+Honda City,Honda,6,54000,Dealer,Petrol,Automatic,18.0,1497,795000
+Mahindra XUV500,Mahindra,5,70000,Individual,Diesel,Automatic,16.0,2179,1030000
+Maruti Alto,Maruti,4,70000,Individual,Petrol,Manual,24.7,796,270000
+Maruti Ertiga,Maruti,6,50000,Individual,Diesel,Manual,20.77,1248,707000
+Volkswagen Polo,Volkswagen,9,92000,Dealer,Diesel,Manual,22.07,1199,385000
+Toyota Fortuner,Toyota,4,43200,Individual,Diesel,Manual,14.24,2755,2450000
+Maruti Alto,Maruti,11,100000,Individual,Petrol,Manual,19.7,796,180000
+Hyundai i20,Hyundai,5,30000,Individual,Petrol,Manual,17.19,1197,525000
+Datsun redi-GO,Datsun,4,50500,Dealer,Petrol,Manual,20.71,799,250000
+Maruti Alto,Maruti,10,70000,Individual,Petrol,Manual,20.92,998,150000
+BMW 3,BMW,3,70000,Dealer,Petrol,Automatic,15.34,1998,3400000
+Maruti Swift Dzire,Maruti,7,55000,Dealer,Petrol,Manual,20.85,1197,511000
+Hyundai Grand,Hyundai,3,60000,Individual,Diesel,Manual,24.0,1186,536000
+Renault Duster,Renault,9,68000,Dealer,Diesel,Manual,19.87,1461,370000
+Maruti Alto,Maruti,10,40000,Individual,Petrol,Manual,20.92,998,240000
+Maruti Ignis,Maruti,4,32000,Dealer,Diesel,Manual,26.8,1248,545000
+Honda City,Honda,5,46000,Dealer,Diesel,Manual,26.0,1498,650000
+Maruti Celerio,Maruti,4,50000,Individual,Petrol,Manual,23.1,998,350000
+Maruti Swift,Maruti,7,70000,Individual,Diesel,Manual,25.2,1248,365000
+Mahindra Scorpio,Mahindra,5,48000,Dealer,Diesel,Manual,15.4,1997,990000
+Hyundai Santro,Hyundai,11,70000,Individual,Petrol,Manual,17.92,1086,225000
+Honda Amaze,Honda,7,39337,Trustmark Dealer,Petrol,Manual,18.0,1198,410000
+Mahindra Bolero,Mahindra,5,100000,Individual,Diesel,Manual,15.96,2523,600000
+Maruti Celerio,Maruti,7,33231,Dealer,Petrol,Automatic,23.1,998,375000
+Hyundai Grand,Hyundai,5,14000,Individual,Petrol,Manual,18.9,1197,495000
+Maruti Wagon R,Maruti,11,65000,Dealer,Petrol,Manual,18.9,998,110000
+Hyundai Grand,Hyundai,5,60000,Individual,petrol,Manual,18.9,1197,460000
+Ford Ecosport,Ford,7,61000,Dealer,Petrol,Manual,15.8,1499,530000
+Honda City,Honda,4,15000,Dealer,Petrol,Manual,16.8,1497,835000
+BMW 3,BMW,4,52000,Dealer,Diesel,Automatic,19.59,1995,3300000
+Hyundai Grand,Hyundai,4,29945,Dealer,Petrol,Automatic,18.9,1197,625000
+Maruti Swift Dzire,Maruti,8,56000,Dealer,Diesel,Manual,23.4,1248,359000
+Tata Tiago,Tata,4,31000,Individual,petrol,Manual,23.84,1199,350000
+Maruti Wagon R,Maruti,12,60000,Individual,Petrol,Manual,18.9,1061,150000
+Hyundai i20,Hyundai,6,87000,Individual,Petrol,Manual,18.6,1197,475000
+Mahindra Scorpio,Mahindra,5,48500,Dealer,Diesel,Manual,15.4,2179,851000
+Maruti Eeco,Maruti,2,13000,Individual,Petrol,Manual,15.37,1196,340000
+Maruti Ertiga,Maruti,4,65000,Dealer,Diesel,Manual,24.52,1248,1000000
+Toyota Innova,Toyota,2,32400,Dealer,Diesel,Manual,13.68,2393,1751000
+Maruti Eeco,Maruti,2,34197,Dealer,Petrol,Manual,16.11,1196,465000
+Audi A4,Audi,8,43000,Dealer,Diesel,Automatic,17.11,1968,1251000
+Maruti Wagon R,Maruti,5,24000,Dealer,Petrol,Manual,21.79,998,450000
+Hyundai i10,Hyundai,12,79497,Dealer,Petrol,Manual,20.36,1197,275000
+Renault Duster,Renault,9,68000,Dealer,Diesel,Manual,19.01,1461,375000
+Hyundai i10,Hyundai,11,75000,Dealer,Petrol,Manual,19.81,1086,270000
+Maruti Swift,Maruti,4,47000,Dealer,Diesel,Manual,28.4,1248,535000
+Maruti Alto,Maruti,3,31243,Trustmark Dealer,CNG,Manual,33.44,796,299000
+Mercedes-Benz GL-Class,Mercedes-Benz,3,12000,Dealer,Diesel,Automatic,,2143,4590000
+Hyundai i20,Hyundai,8,52891,Dealer,Petrol,Manual,18.6,1197,450000
+Mahindra Scorpio,Mahindra,5,57000,Individual,Diesel,Manual,15.4,2179,890000
+Honda Jazz,Honda,11,56161,Dealer,Petrol,Manual,16.0,1198,319000
+Maruti Ciaz,Maruti,4,26000,Dealer,Petrol,Manual,20.73,1373,740000
+Maruti Eeco,Maruti,7,41600,Dealer,Petrol,Manual,15.37,1196,321000
+Maruti Ignis,Maruti,3,11000,Dealer,Petrol,Automatic,20.89,1197,550000
+Hyundai Verna,Hyundai,9,80000,Individual,Diesel,Manual,22.32,1582,490000
+BMW 5,BMW,6,113000,Dealer,Diesel,Automatic,18.48,1995,2500000
+Hyundai Creta,Hyundai,4,70000,Individual,Diesel,Manual,21.38,1396,830000
+Hyundai Elantra,Hyundai,5,32000,Dealer,Diesel,Automatic,18.23,1582,1375000
+Toyota Glanza,Toyota,2,10000,Dealer,Petrol,Manual,21.01,1197,835000
+Renault Duster,Renault,8,47000,Dealer,Diesel,Manual,20.46,1461,625000
+Maruti Celerio,Maruti,6,57226,Dealer,Petrol,Automatic,23.1,998,450000
+Volkswagen Vento,Volkswagen,9,52120,Dealer,Petrol,Manual,15.04,1598,249000
+Volkswagen Polo,Volkswagen,6,58111,Dealer,Diesel,Manual,20.14,1498,635000
+Tata Tigor,Tata,2,60000,Individual,Diesel,Manual,24.7,1047,700000
+Maruti Eeco,Maruti,5,38640,Dealer,CNG,Manual,15.1,1196,285000
+Maruti Swift Dzire,Maruti,6,45782,Dealer,Diesel,Manual,19.3,1248,410000
+Maruti Vitara,Maruti,4,39100,Dealer,Diesel,Manual,24.3,1248,790000
+Audi A4,Audi,7,52100,Dealer,Diesel,Automatic,16.55,1968,1650000
+Volkswagen Polo,Volkswagen,6,30000,Individual,Petrol,Automatic,17.21,1197,699000
+Toyota Innova,Toyota,4,7000,Dealer,Diesel,Manual,13.68,2393,1895000
+Maruti Ciaz,Maruti,4,43000,Dealer,Diesel,Manual,28.09,1248,850000
+Maruti Alto,Maruti,4,28239,Trustmark Dealer,CNG,Manual,33.44,796,315000
+Renault Duster,Renault,7,49000,Individual,Diesel,Manual,19.01,1461,550000
+Toyota Innova,Toyota,6,51452,Dealer,Diesel,Manual,12.99,2494,1095000
+Maruti Alto,Maruti,3,32875,Trustmark Dealer,Petrol,Manual,23.95,998,360000
+Hyundai Santro,Hyundai,11,60000,Individual,Petrol,Manual,17.92,1086,160000
+Maruti Ciaz,Maruti,7,45498,Dealer,Diesel,Manual,26.21,1248,685000
+Tata Tiago,Tata,3,25656,Trustmark Dealer,Petrol,Manual,23.84,1199,450000
+Maruti Swift Dzire,Maruti,4,70000,Individual,Diesel,Manual,28.4,1248,600000
+Datsun GO,Datsun,5,30000,Individual,Petrol,Manual,20.63,1198,320000
+Honda CR-V,Honda,9,49049,Dealer,Petrol,Automatic,13.1,2354,750000
+Mahindra Bolero,Mahindra,1,40000,Individual,Diesel,Manual,21.0,1498,850000
+Ford Figo,Ford,5,61706,Dealer,Diesel,Manual,25.83,1498,595000
+Toyota Innova,Toyota,4,52000,Dealer,Diesel ,Manual,13.68,2393,1450000
+Maruti Swift Dzire,Maruti,7,100000,Individual,Diesel,Manual,23.4,1248,400000
+Tata Tigor,Tata,3,30000,Individual,Diesel,Manual,24.7,1047,700000
+Maruti Swift Dzire,Maruti,6,50000,Individual,Diesel,Manual,26.59,1248,475000
+Maruti Ertiga,Maruti,4,70000,Dealer,Diesel,Manual,24.52,1248,690000
+Honda City,Honda,2,20000,Dealer,Petrol,Manual,17.4,1497,1075000
+Maruti Swift Dzire,Maruti,4,10000,Individual,Petrol,Automatic,22.0,1197,630000
+Maruti Alto,Maruti,12,110000,Individual,Petrol,Manual,24.7,796,150000
+Hyundai i20,Hyundai,5,85000,Individual,Diesel,Manual,22.54,1396,550000
+Hyundai Grand,Hyundai,7,34400,Dealer,Petrol,Automatic,18.9,1197,515000
+Skoda Rapid,Skoda,9,77000,Dealer,Diesel,Manual,20.5,1598,370000
+Maruti Alto,Maruti,2,13413,Dealer,Petrol,Automatic,23.95,998,485000
+Mercedes-Benz C-Class,Mercedes-Benz,7,35000,Dealer,Diesel,Automatic,11.78,2143,1795000
+Hyundai i10,Hyundai,12,70000,Individual,Petrol,Manual,20.36,1197,230000
+Skoda Superb,Skoda,7,84000,Dealer,Diesel,Automatic,17.2,1968,1040000
+Toyota Innova,Toyota,9,500000,Individual,Diesel,Manual,12.99,2494,650000
+Hyundai i20,Hyundai,8,35858,Dealer,Petrol,Manual,18.5,1197,350000
+Hyundai Creta,Hyundai,5,62000,Dealer,Diesel,Automatic,17.01,1582,1275000
+BMW 5,BMW,8,35000,Dealer,Diesel,Automatic,18.12,1995,1750000
+Toyota Innova,Toyota,10,146781,Dealer,Diesel,Manual,12.8,2494,610000
+Mercedes-Benz E-Class,Mercedes-Benz,9,48000,Dealer,Diesel,Automatic,10.0,2148,1075000
+Maruti Vitara,Maruti,5,52000,Individual,Diesel,Manual,24.3,1248,900000
+Maruti Swift,Maruti,6,68297,Dealer,Diesel,Manual,25.2,1248,650000
+Mahindra Bolero,Mahindra,3,20000,Individual,Diesel,Manual,16.5,1493,750000
+Maruti Celerio,Maruti,5,35887,Dealer,Petrol,Automatic,23.1,998,390000
+Maruti Baleno,Maruti,3,50000,Individual,Petrol,Manual,21.4,1197,560000
+Maruti Swift Dzire,Maruti,3,35000,Individual,Diesel,Manual,28.4,1248,800000
+Honda CR-V,Honda,3,13868,Dealer,Petrol,Automatic,13.1,1997,3200000
+Hyundai i10,Hyundai,13,67000,Dealer,Petrol,Manual,20.36,1197,180000
+Hyundai i20,Hyundai,6,34000,Dealer,Petrol,Manual,18.5,1197,495000
+Maruti Ciaz,Maruti,6,102000,Individual,Petrol,Manual,20.73,1373,551000
+Ford Ecosport,Ford,4,39601,Dealer,Petrol,Manual,15.9,1496,650000
+Ford Figo,Ford,4,40000,Individual,Diesel,Manual,24.29,1498,580000
+Maruti Swift,Maruti,7,77000,Dealer,Diesel,Manual,25.2,1248,525000
+Ford Ecosport,Ford,3,32387,Dealer,Diesel,Manual,22.77,1498,965000
+Honda City,Honda,7,62000,Dealer,Diesel,Manual,26.0,1498,640000
+Mahindra XUV500,Mahindra,4,62000,Dealer,Diesel,Manual,16.0,1997,1375000
+Mahindra Scorpio,Mahindra,6,80000,Individual,Diesel,Manual,15.4,1997,900000
+Hyundai Creta,Hyundai,4,15000,Dealer,Petrol,Automatic,13.0,1591,1200000
+Hyundai Grand,Hyundai,4,56169,Dealer,Petrol,Manual,18.9,1197,550000
+Hyundai Grand,Hyundai,5,40000,Individual,Petrol,Manual,18.9,1197,400000
+Mahindra Scorpio,Mahindra,7,90000,Individual,Diesel,Manual,12.05,2179,480000
+Maruti Ertiga,Maruti,4,35000,Individual,Diesel,Manual,24.52,1248,950000
+Volkswagen Polo,Volkswagen,5,78000,Dealer,Petrol,Manual,18.78,1198,450000
+Renault Duster,Renault,8,62000,Dealer,Diesel,Manual,19.87,1461,395000
+Maruti Wagon R,Maruti,7,27000,Dealer,Petrol,Manual,21.5,1197,370000
+Skoda Superb,Skoda,6,39000,Dealer,Petrol,Manual,13.14,1798,799000
+Honda Jazz,Honda,6,82000,Dealer,Diesel,Manual,27.3,1498,475000
+Maruti Vitara,Maruti,5,95500,Dealer,Diesel,Manual,24.3,1248,725000
+Ford Ecosport,Ford,6,52000,Dealer,Diesel,Manual,22.77,1498,795000
+Hyundai Grand,Hyundai,2,35166,Dealer,Petrol,Manual,18.9,1197,669000
+Hyundai Grand,Hyundai,7,100000,Individual,Petrol,Manual,18.9,1197,350000
+Kia Seltos,Kia,2,5000,Individual,Petrol,Manual,16.1,1353,1560000
+Hyundai Santro,Hyundai,9,52000,Dealer,Petrol,Manual,17.92,1086,200000
+Hyundai i20,Hyundai,1,7120,Individual,Petrol,Manual,18.6,1197,690000
+Hyundai Creta,Hyundai,4,34500,Individual,Diesel,Automatic,17.6,1582,1155000
+Maruti Swift,Maruti,6,76400,Dealer,Diesel,,25.2,1248,575000
+Maruti Eeco,Maruti,7,39000,Dealer,CNG,Manual,21.94,1196,365000
+Maruti Vitara,Maruti,2,20000,Individual,Diesel,Manual,24.3,1248,750000
+Hyundai Grand,Hyundai,5,28000,Dealer,Petrol,Automatic,18.9,1197,511000
+Hyundai i20,Hyundai,6,66032,Dealer,Petrol,Manual,17.0,1197,550000
+Maruti Swift Dzire,Maruti,8,112000,Individual,Diesel,Manual,23.4,1248,345000
+Ford Figo,Ford,7,42000,Dealer,Diesel,Manual,20.0,1399,460000
+Mahindra XUV500,Mahindra,2,5000,Individual,Diesel,Manual,15.1,2179,1550000
+Hyundai i20,Hyundai,6,60000,Dealer,Diesel,Manual,22.54,1396,on request
+Hyundai i20,Hyundai,5,35000,Individual,Petrol,Manual,18.6,1197,580000
+Mahindra Scorpio,Mahindra,6,80000,Dealer,Diesel,Manual,15.4,1997,825000
+Maruti Ciaz,Maruti,3,20000,Dealer,Diesel,Manual,28.09,1248,875000
+Ford Endeavour,Ford,5,80000,Individual,Diesel,Automatic,10.91,3198,2200000
+Hyundai i20,Hyundai,5,30000,Individual,Diesel,Manual,22.54,1396,820000
+Skoda Superb,Skoda,10,80000,Individual,Petrol,Automatic,9.3,2771,470000
+Skoda Rapid,Skoda,7,62000,Dealer,Diesel,Manual,20.5,1598,345000
+Toyota Innova,Toyota,6,60200,Individual,Diesel,Manual,12.99,2494,820000
+Honda Jazz,Honda,5,66000,Dealer,Diesel,Manual,27.3,1498,625000
+Maruti Wagon R,Maruti,8,50287,Dealer,Petrol,Manual,20.51,998,360000
+Maruti Swift Dzire,Maruti,2,27000,Individual,Petrol,Manual,22.0,1197,550000
+Maruti Baleno,Maruti,4,80000,Individual,Diesel,Manual,27.39,1248,520000
+Maruti Alto,Maruti,15,70000,Individual,Petrol,Manual,19.7,796,70000
+Maruti Swift Dzire,Maruti,4,38000,Dealer,Diesel,Manual,26.59,1248,585000
+Maruti Baleno,Maruti,4,26000,Dealer,Petrol,Manual,21.4,1197,725000
+Maruti Celerio,Maruti,6,15000,Dealer,Petrol,Manual,23.1,998,475000
+Datsun RediGO,Datsun,4,80000,Individual,Petrol,Manual,22.7,799,259000
+Hyundai i20,Hyundai,3,104000,Individual,Diesel,Manual,22.54,1396,750000
+Ford Ecosport,Ford,6,46215,Dealer,Petrol,Manual,15.8,1499,690000
+Jaguar XF,Jaguar,9,110000,Dealer,Diesel,Automatic,14.74,2993,2250000
+Maruti Swift,Maruti,5,38765,Dealer,Petrol,Manual,22.0,1197,525000
+Toyota Innova,Toyota,5,120000,Individual,Diesel,Manual,12.99,2494,950000
+Mahindra KUV,Mahindra,4,19838,Dealer,Petrol,Manual,18.15,1198,475000
+Maruti Wagon R,Maruti,8,69000,Dealer,CNG,Manual,26.2,998,290000
+Maruti Wagon R,Maruti,8,35000,Individual,Petrol,Manual,18.9,998,250000
+Hyundai i20,Hyundai,11,102000,Individual,Diesel,Manual,21.9,1396,300000
+Hyundai Grand,Hyundai,2,9000,Individual,Diesel,Manual,24.0,1186,650000
+Honda City,Honda,7,53000,Dealer,Petrol,Manual,17.8,1497,625000
+Maruti Wagon R,Maruti,9,40000,Individual,Petrol,Manual,18.9,998,350000
+Toyota Fortuner,Toyota,3,28000,Dealer,Diesel,Automatic,12.9,2755,3200000
+Hyundai Santro,Hyundai,1,8268,Dealer,Petrol,Manual,20.3,1086,445000
+Hyundai i10,Hyundai,4,32000,Individual,Petrol,Manual,19.81,1086,410000
+Maruti Eeco,Maruti,3,34500,Dealer,CNG,Manual,21.94,1196,360000
+Renault Duster,Renault,8,58000,Dealer,Diesel,Manual,19.01,1461,415000
+Toyota Fortuner,Toyota,4,29000,Dealer,Diesel,Manual,14.24,2755,2550000
+Tata Tiago,Tata,3,36500,Individual,Petrol,Manual,23.84,1199,420000
+Hyundai Creta,Hyundai,4,54000,Dealer,Diesel,Automatic,17.01,1582,1195000
+Toyota Innova,Toyota,11,195000,Individual,Diesel,Manual,12.8,2494,480000
+Maruti Swift,Maruti,9,85517,Dealer,Petrol,Manual,18.6,1197,425000
+Honda Amaze,Honda,5,50000,Dealer,Petrol,Manual,18.0,1198,500000
+Maruti Wagon R,Maruti,2,15000,Individual,Petrol,Manual,20.52,1197,-
+Maruti Swift Dzire,Maruti,13,100000,Individual,Diesel,Manual,19.3,1248,225000
+Maruti Vitara,Maruti,5,60000,Individual,Diesel,Manual,24.3,1248,615000
+Hyundai i20,Hyundai,4,52896,Trustmark Dealer,Petrol,Manual,18.6,1197,555000
+Maruti Baleno,Maruti,6,59769,Dealer,Petrol,Automatic,19.56,1197,575000
+Maruti Ciaz,Maruti,6,60000,Individual,Diesel,Manual,28.09,1248,650000
+Maruti Swift Dzire,Maruti,6,20000,Individual,Petrol,Manual,20.85,1197,520000
+Renault Duster,Renault,8,56000,Dealer,Diesel,Manual,19.01,1461,450000
+Maruti Vitara,Maruti,2,21400,Dealer,Diesel,Manual,24.3,1248,950000
+Maruti Alto,Maruti,5,29289,Dealer,Petrol,Manual,22.74,796,239000
+Maruti Swift,Maruti,7,74100,Dealer,Diesel,Manual,25.2,1248,451000
+Hyundai Creta,Hyundai,6,110000,Individual,Diesel,Manual,19.67,1582,1100000
+Hyundai i20,Hyundai,9,79330,Dealer,Petrol,Manual,17.0,1197,375000
+Ford Ecosport,Ford,6,73000,Dealer,Diesel,Manual,22.77,1498,650000
+Hyundai Creta,Hyundai,6,51000,Dealer,Diesel,Manual,21.38,1396,910000
+Hyundai Venue,Hyundai,2,9500,Dealer,Diesel,Manual,23.7,1396,1075000
+Renault Duster,Renault,3,18500,Individual,Petrol,Manual,14.19,1498,730000
+Maruti Ertiga,Maruti,4,49000,Dealer,Diesel,Manual,24.52,1248,925000
+Maruti Swift,Maruti,10,97000,Individual,Diesel,Manual,22.9,1248,350000
+Volkswagen Vento,Volkswagen,5,61000,Dealer,Petrol,Manual,15.04,1598,640000
+Maruti Alto,Maruti,11,-98499,Dealer,Petrol,Manual,19.7,796,185000
+MG Hector,MG,2,8500,Dealer,Petrol,Automatic,13.96,1451,1855000
+Maruti Wagon R,Maruti,15,64000,Dealer,Petrol,Manual,21.79,998,120000
+Mercedes-Benz E-Class,Mercedes-Benz,11,94000,Dealer,Diesel,Automatic,14.21,2143,1350000
+Mahindra Thar,Mahindra,2,23000,Individual,Diesel,Manual,16.55,2498,1000000
+Datsun GO,Datsun,6,35000,Individual,Petrol,Manual,19.44,1198,350000
+Maruti Wagon R,Maruti,2,19022,Dealer,CNG,Manual,33.54,998,470000
+BMW X1,BMW,9,70000,Dealer,Diesel,Automatic,17.05,1995,1350000
+BMW 3,BMW,7,88000,Dealer,Diesel,Automatic,18.88,1995,2250000
+Renault KWID,Renault,5,37000,Individual,Petrol,Manual,25.17,799,350000
+Honda City,Honda,6,31180,Dealer, Petrol,Automatic,18.0,1497,700000
+Hyundai Grand,Hyundai,5,63821,Dealer,Diesel,Manual,24.0,1186,445000
+Maruti Ciaz,Maruti,5,35000,Individual,Diesel,Manual,28.09,1248,680000
+Honda City,Honda,10,30000,Individual,Petrol,Manual,17.0,1497,400000
+Mercedes-Benz C-Class,Mercedes-Benz,10,10948,Dealer,Diesel,Automatic,14.84,2143,1350000
+Ford Endeavour,Ford,2,18000,Dealer,Diesel,Automatic,10.91,3198,2725000
+Toyota Innova,Toyota,5,70000,Dealer,Diesel,Manual,13.68,2393,1640000
+Maruti Swift Dzire,Maruti,5,52000,Dealer,Diesel,Manual,19.3,1248,680000
+Maruti Swift,Maruti,9,68000,Dealer,Diesel,Manual,22.9,1248,390000
+Volkswagen Vento,Volkswagen,9,45000,Dealer,Petrol,Manual,15.04,1598,355000
+Renault KWID,Renault,5,95518,Dealer,Petrol,Manual,23.01,999,295000
+Hyundai i20,Hyundai,4,32000,Dealer,Petrol,Manual,18.6,1197,600000
+Mahindra Thar,Mahindra,6,58376,Dealer,Diesel,Manual,16.55,2498,700000
+Ford Ecosport,Ford,6,78000,Dealer,Petrol,Manual,18.88,999,635000
+Honda Jazz,Honda,5,15000,Individual,Petrol,Manual,18.7,1199,500000
+Hyundai Verna,Hyundai,3,9000,Dealer,Petrol,Manual,17.0,1591,1195000
+Maruti Baleno,Maruti,5,92000,Dealer,Petrol,Manual,21.4,1197,570000
+Renault Duster,Renault,9,68000,Dealer,Diesel,Manual,19.87,1461,370000
+Maruti Wagon R,Maruti,7,64000,Dealer,Petrol,Manual,18.9,998,265000
+Maruti Wagon R,Maruti,7,76000,Dealer,Petrol,Manual,21.79,998,325000
+Honda City,Honda,6,56210,Dealer,Diesel,Manual,26.0,1498,875000
+Maruti Ertiga,Maruti,8,101000,Individual,Diesel ,Manual,20.77,1248,500000
+Hyundai Creta,Hyundai,4,36000,Dealer,Petrol,Automatic,13.0,1591,1125000
+Maruti Swift,Maruti,11,82000,Dealer,Petrol,Manual,22.0,1197,311000
+Maruti Baleno,Maruti,4,58000,Individual,Diesel,Manual,27.39,1248,600000
+Maruti Vitara,Maruti,2,7980,Dealer,Diesel,Manual,24.3,1248,850000
+Volkswagen Polo,Volkswagen,6,41953,Dealer,Petrol,Automatic,17.21,1197,670000
+Renault Duster,Renault,5,130000,Individual,Diesel,Manual,19.87,1461,595000
+Hyundai i20,Hyundai,3,16000,Dealer,Petrol,Manual,17.19,1197,750000
+Renault KWID,Renault,5,12000,Dealer,Petrol,Manual,25.17,799,275000
+Hyundai Creta,Hyundai,5,37000,Dealer,Petrol,Automatic,13.0,1591,1095000
+Hyundai Verna,Hyundai,2,24500,Individual,Diesel,Manual,24.0,1396,1000000
+BMW 5,BMW,4,12500,Dealer,Diesel,Automatic,22.48,1995,on request
+Maruti Celerio,Maruti,7,86000,Dealer,Petrol,Automatic,23.1,998,385000
+Honda CR-V,Honda,5,55000,Dealer,Petrol,Automatic,12.0,2354,1575000
+Hyundai Grand,Hyundai,1,15000,Individual,Petrol,Automatic,20.7,1197,650000
+Honda City,Honda,4,54000,Dealer,Petrol,Automatic,18.0,1497,845000
+Hyundai i20,Hyundai,7,75000,Dealer,Diesel,Manual,22.54,1396,530000
+Hyundai Creta,Hyundai,6,47000,Dealer,Petrol,Manual,15.8,1591,840000
+BMW 5,BMW,6,55121,Dealer,Diesel,Automatic,18.48,1995,2111000
+Honda Jazz,Honda,4,27826,Dealer,Petrol,Automatic,19.0,1199,725000
+Skoda Superb,Skoda,11,42000,Dealer,Petrol,Manual,13.1,1798,400000
+Maruti Ciaz,Maruti,6,46000,Dealer,Petrol,Manual,20.73,1373,525000
+Toyota Innova,Toyota,4,109000,Dealer,Diesel,Manual,13.68,2393,1575000
+Skoda Octavia,Skoda,3,17000,Dealer,Petrol,Automatic,15.1,1798,1949000
+Maruti Swift Dzire,Maruti,4,49000,Dealer,Diesel,Manual,19.3,1248,715000
+Maruti Wagon R,Maruti,13,90000,Individual,LPG,Manual,17.3,1061,190000
+Mahindra Thar,Mahindra,3,21219,Dealer,Diesel,Manual,16.55,2498,995000
+BMW X3,BMW,8,39000,Dealer,Diesel,Automatic,16.09,1995,2375000
+Maruti Swift,Maruti,7,60000,Dealer,Diesel,Manual,28.4,1248,475000
+Hyundai i20,Hyundai,5,20000,Individual,Diesel,Manual,22.54,1396,650000
+Toyota Innova,Toyota,4,7000,Dealer,Diesel,Manual,13.68,2393,1895000
+Volkswagen Vento,Volkswagen,9,120000,Individual,Diesel,Manual,20.54,1598,300000
+Honda City,Honda,9,69000,Dealer,Petrol,Manual,16.8,1497,390000
+Maruti Swift Dzire,Maruti,6,32524,Dealer,Petrol,Manual,19.0,1197,560000
+Hyundai i20,Hyundai,2,25000,Individual,Petrol,Manual,18.6,1197,660000
+Maruti Swift,Maruti,3,32400,Dealer,Petrol,Manual,22.0,1197,575000
+Hyundai Verna,Hyundai,9,72000,Dealer,Diesel,Automatic,22.32,1582,521000
+Honda Amaze,Honda,6,92707,Dealer,Diesel,Manual,25.8,1498,395000
+Maruti Swift,Maruti,6,-18056,Dealer,Petrol,Manual,20.4,1197,460000
+Toyota Camry,Toyota,5,65300,Dealer,Petrol,Automatic,12.98,2494,1471000
+Honda Civic,Honda,9,80000,Individual,Petrol,Automatic,13.9,1799,600000
+Mahindra KUV,Mahindra,5,57589,Dealer,Diesel,Manual,25.32,1198,551000
+Hyundai i20,Hyundai,3,30000,Dealer,Petrol,Manual,17.19,1197,550000
+Mahindra XUV500,Mahindra,4,20000,Individual,Diesel,Automatic,16.0,1997,1350000
+Ford Endeavour,Ford,9,85000,Dealer,Diesel,Automatic,12.8,2953,645000
+Mahindra Scorpio,Mahindra,6,35000,Individual,Diesel,Manual,15.4,1997,850000
+Mahindra KUV,Mahindra,4,35000,Individual,Petrol,Manual,18.15,1198,350000
+Hyundai Santro,Hyundai,10,64000,Dealer,Petrol,Manual,17.92,1086,210000
+Ford Ecosport,Ford,7,80000,Dealer,Diesel,Manual,22.7,1498,590000
+Renault KWID,Renault,4,36628,Dealer,Petrol,Manual,23.01,999,420000
+Hyundai Tucson,Hyundai,4,64000,Dealer,Diesel,Automatic,16.38,1995,1650000
+BMW X3,BMW,7,65000,Dealer,Diesel,Automatic,18.56,1995,1725000
+Maruti Swift Dzire,Maruti,6,32900,Dealer,Petrol,Manual,20.85,1197,560000
+Maruti Wagon R,Maruti,3,7000,Dealer,Petrol,Manual,20.51,998,410000
+Maruti Alto,Maruti,3,25000,Individual,Petrol,Manual,23.95,998,385000
+Honda Amaze,Honda,7,60000,Individual,Diesel,Manual,25.8,1498,342000
+BMW 5,BMW,3,16000,Dealer,Diesel,Automatic,18.59,2993,5800000
+Renault Duster,Renault,6,70000,Individual,Diesel,Manual,19.01,1461,690000
+Maruti Swift Dzire,Maruti,9,80000,Dealer,Diesel,Manual,19.3,1248,465000
+Maruti Ciaz,Maruti,3,40000,Individual,Diesel,Manual,28.09,1248,800000
+Honda City,Honda,14,58641,Dealer,Petrol,Manual,17.7,1497,195000
+Honda City,Honda,18,177000,Dealer,Petrol,Manual,11.7,1343,100000
+Audi A6,Audi,8,56787,Dealer,Diesel,Automatic,17.68,1968,1650000
+Maruti Wagon R,Maruti,6,20000,Dealer,Petrol,Automatic,20.51,998,430000
+Toyota Innova,Toyota,3,65000,Dealer,Diesel,Manual,13.68,2393,1950000
+Maruti Swift Dzire,Maruti,3,100000,Individual,Diesel,Manual,23.4,1248,531000
+Mahindra Bolero,Mahindra,8,280000,Individual,Diesel,Manual,15.96,2523,500000
+Honda City,Honda,10,93292,Dealer,Petrol,Manual,17.0,1497,400000
+Mercedes-Benz C-Class,Mercedes-Benz,3,8000,Dealer,Petrol,Automatic,14.74,1991,3650000
+Mahindra KUV100,Mahindra,3,16000,Individual,Petrol,Manual,18.15,1198,480000
+Mahindra Bolero,Mahindra,5,60240,Dealer,Diesel,Manual,15.96,2523,665000
+Hyundai Santro,Hyundai,2,7395,Dealer,Petrol,Manual,20.3,1086,480000
+Toyota Innova,Toyota,7,115000,Dealer,Diesel,Manual,12.8,2494,996000
+Hyundai Creta,Hyundai,4,54000,Dealer,Petrol,Manual,15.8,1591,1050000
+Mahindra Bolero,Mahindra,6,150000,Individual,Diesel,Manual,15.96,2523,650000
+Hyundai Creta,Hyundai,4,40000,Dealer,Petrol,Manual,15.29,1591,970000
+Ford Ecosport,Ford,6,61087,Dealer,Petrol,Automatic,15.63,1499,785000
+Ford Freestyle,Ford,3,25000,Individual,Diesel,Manual,24.4,1498,771000
+Mercedes-Benz C-Class,Mercedes-Benz,13,57000,Dealer,Petrol,Manual,11.7,1796,425000
+Ford Figo,Ford,9,69000,Dealer,Diesel,Manual,20.0,1399,235000
+Honda City,Honda,10,65962,Dealer,Petrol,Manual,16.8,1497,301000
+Maruti Vitara,Maruti,4,72312,Dealer,Diesel,Manual,24.3,1248,930000
+Hyundai Verna,Hyundai,3,16500,Dealer,Petrol,Manual,17.43,1396,771000
+Volkswagen Vento,Volkswagen,10,160000,Individual,Petrol,Manual,15.8,1598,225000
+Maruti Vitara,Maruti,4,70000,Individual,Diesel,Manual,24.3,1248,750000
+Ford Ecosport,Ford,2,10000,Individual,Petrol,Automatic,14.8,1497,950000
+Maruti Swift Dzire,Maruti,3,50000,Individual,Diesel,Manual,28.4,1248,600000
+BMW 3,BMW,8,105000,Dealer,Diesel,Automatic,18.88,1995,1465000
+Maruti Baleno,Maruti,5,30000,Individual,Diesel,Manual,27.39,1248,585000
+Hyundai i20,Hyundai,9,49000,Dealer,Diesel,Manual,21.9,1396,390000
+Land Rover Rover,Land Rover,6,56000,Dealer,Diesel,Automatic,12.7,2179,3700000
+Honda City,Honda,5,50000,Dealer,Diesel,Manual,26.0,1498,660000
+Hyundai Grand,Hyundai,3,11300,Dealer,Petrol,Manual,18.9,1197,525000
+Kia Seltos,Kia,2,5400,Dealer,Petrol,Automatic,16.8,1353,1790000
+Renault Duster,Renault,7,63000,Dealer,Diesel,Manual,19.01,1461,591000
+Audi A4,Audi,8,45000,Dealer,Diesel,Automatic,17.11,1968,1725000
+Maruti Eeco,Maruti,11,22000,Individual,Petrol,Manual,15.37,1196,130000
+Maruti Swift Dzire,Maruti,3,27000,Dealer,Diesel,Automatic,28.4,1248,725000
+Hyundai i10,Hyundai,13,78000,Dealer,Petrol,Manual,19.81,1086,260000
+Hyundai i20,Hyundai,11,20000,Individual,Petrol,Manual,18.5,1197,350000
+BMW 3,BMW,8,60000,Dealer,Diesel,Automatic,16.07,1995,1300000
+Ford Figo,Ford,9,25000,Individual,Petrol,Manual,15.6,1196,295000
+Hyundai Venue,Hyundai,2,5400,Dealer,Petrol,Manual,18.27,998,985000
+Maruti Swift,Maruti,5,100000,Individual,Diesel,Manual,25.2,1248,600000
+Maruti Wagon R,Maruti,7,42290,Dealer,Petrol,Manual,20.51,998,310000
+Honda City,Honda,5,56000,Dealer,Petrol,Manual,17.8,1497,660000
+Maruti Swift Dzire,Maruti,3,12400,Dealer,Petrol,Manual,21.21,1197,690000
+Jaguar XF,Jaguar,6,52111,Dealer,Diesel,Automatic,16.36,2179,2150000
+Maruti Wagon R,Maruti,6,52606,Dealer,Petrol,Manual,18.9,998,370000
+Maruti Ertiga,Maruti,7,68880,Dealer,Diesel,Manual,20.77,1248,645000
+Mercedes-Benz C-Class,Mercedes-Benz,9,67000,Dealer,Petrol,Automatic,11.74,1796,780000
+Maruti Swift Dzire,Maruti,4,120000,Individual,Diesel,Manual,28.4,1248,on request
+Hyundai Grand,Hyundai,2,80000,Individual,Petrol,Automatic,18.9,1197,510000
+Toyota Yaris,Toyota,3,21000,Individual,Petrol,Automatic,17.8,1496,1150000
+Volkswagen Polo,Volkswagen,6,38000,Dealer,Petrol,Manual,16.47,1198,475000
+Maruti Swift Dzire,Maruti,5,60000,Individual,Diesel,Manual,26.59,1248,555000
+Maruti Baleno,Maruti,3,21000,Individual,Diesel,Manual,27.39,1248,625000
+Ford Ecosport,Ford,6,61000,Dealer,Petrol,Manual,,1499,525000
+Ford Ecosport,Ford,6,57000,Dealer,Diesel,Manual,22.7,1498,735000
+Hyundai i20,Hyundai,3,26830,Dealer,Diesel,Manual,23.0,1396,785000
+Maruti Swift Dzire,Maruti,4,58000,Dealer,Petrol,Manual,20.85,1197,725000
+Maruti Celerio,Maruti,6,51127,Dealer,Petrol,Automatic,23.1,998,475000
+Hyundai i20,Hyundai,6,80000,Individual,Diesel,Manual,21.19,1396,540000
+Maruti Celerio,Maruti,5,39500,Dealer,Diesel,Manual,27.62,793,430000
+Audi A4,Audi,11,60000,Dealer,Diesel,Automatic,16.55,1968,1250000
+Maruti Ertiga,Maruti,9,120000,Individual,Diesel,Manual,20.77,1248,360000
+Hyundai i20,Hyundai,8,35000,Dealer,Petrol,Manual,18.6,1197,418000
+Tata Hexa,Tata,4,21000,Individual,Diesel,Automatic,17.6,2179,1450000
+Toyota Innova,Toyota,5,60000,Individual,Diesel,Automatic,11.36,2755,1800000
+Audi Q7,Audi,9,98000,Dealer,Diesel,Automatic,12.07,2967,2000000
+Hyundai i10,Hyundai,9,32000,Dealer,Petrol,Manual,19.81,1086,290000
+Renault Duster,Renault,5,55000,Individual,Diesel,Manual,19.87,1461,600000
+Honda Amaze,Honda,5,39993,Dealer,Petrol,Manual,18.6,1199,465000
+Toyota Innova,Toyota,5,72000,Dealer,Diesel,Manual,13.68,2393,1765000
+Toyota Innova,Toyota,6,106000,Dealer,Diesel,Manual,12.99,2494,1175000
+Maruti Alto,Maruti,5,77658,Dealer,CNG,Manual,33.44,796,325000
+BMW 5,BMW,3,10002,Dealer,Diesel,Automatic,22.48,1995,4000000
+Maruti Swift Dzire,Maruti,8,64000,Individual,Petrol,Manual,19.1,1197,350000
+Maruti Celerio,Maruti,5,18540,Dealer,Petrol,Automatic,23.1,998,429000
+Jaguar XF,Jaguar,8,66000,Dealer,Diesel,Automatic,,2179,1750000
+Maruti Alto,Maruti,4,60000,Individual,Petrol,Manual,24.7,796,250000
+Kia Carnival,Kia,1,8800,Dealer,Diesel,Automatic,14.11,2199,3200000
+Honda Amaze,Honda,1,1800,Individual,Petrol,Manual,19.5,1199,720000
+Maruti Baleno,Maruti,6,20000,Individual,Petrol,Manual,,1197,600000
+Maruti Alto,Maruti,6,20000,Individual,Petrol,Manual,23.95,998,300000
+Maruti Vitara,Maruti,5,100000,Individual,Diesel,Manual,24.3,1248,642000
+Renault KWID,Renault,5,50000,Individual,Petrol,Manual,25.17,799,250000
+Skoda Rapid,Skoda,3,35000,Dealer,Diesel,Automatic,21.66,1498,1090000
+Hyundai Verna,Hyundai,13,120000,Individual,Diesel,Manual,16.8,1493,215000
+Mercedes-Benz S-Class,Mercedes-Benz,7,90000,Dealer,Diesel,Automatic,13.5,2987,3000000
+Maruti Swift Dzire,Maruti,9,37809,Dealer,Petrol,Manual,17.5,1298,335000
+Maruti Wagon R,Maruti,12,96547,Dealer,Petrol,Manual,18.9,1061,290000
+Hyundai Verna,Hyundai,9,97000,Dealer,Diesel,Automatic,22.32,1582,480000
+Mahindra XUV500,Mahindra,9,200000,Individual,Diesel,Manual,15.1,2179,600000
+Honda Amaze,Honda,5,56348,Dealer,Petrol,Manual,17.8,1198,400000
+Maruti Alto,Maruti,6,68000,Dealer,Petrol,Manual,22.74,796,270000
+Honda City,Honda,6,70000,Individual,Diesel,Manual,26.0,1498,650000
+Hyundai Verna,Hyundai,3,35512,Dealer,Diesel,Manual,22.32,1582,885000
+Maruti Swift Dzire,Maruti,4,32000,Dealer,Diesel,Automatic,28.4,1248,785000
+Jeep Compass,Jeep,4,46706,Dealer,Diesel,,17.1,1956,1475000
+Maruti Vitara,Maruti,2,15000,Individual,Diesel,Manual,24.3,1248,900000
+Honda City,Honda,12,72555,Dealer,Petrol,,17.0,1497,395000
+Hyundai i20,Hyundai,2,31800,Dealer,Diesel,Manual,22.54,1396,730000
+Maruti Baleno,Maruti,2,50000,Individual,Diesel,Manual,27.39,1248,700000
+Maruti Baleno,Maruti,3,15000,Individual,Petrol,Manual,21.4,1197,710000
+Ford Figo,Ford,10,35000,Individual,Diesel,Manual,20.0,1399,300000
+Tata Hexa,Tata,4,60000,Dealer,Diesel,Manual,17.6,2179,1200000
+Ford Ecosport,Ford,3,5000,Individual,Petrol,Manual,17.0,1497,850000
+Datsun GO,Datsun,2,10000,Individual,Petrol,Manual,19.83,1198,444000
+Hyundai Verna,Hyundai,7,89000,Dealer,Diesel,Automatic,22.32,1582,550000
+Skoda Octavia,Skoda,4,38981,Dealer,Petrol,Automatic,15.1,1798,1780000
+Toyota Innova,Toyota,13,90000,Dealer,Diesel,Manual,12.8,2494,695000
+Honda City,Honda,5,30000,Individual,Petrol,Manual,17.8,1497,950000
+Honda City,Honda,8,47000,Dealer,Petrol,Manual,16.8,1497,445000
+Maruti Wagon R,Maruti,7,76470,Dealer,Petrol,Manual,20.51,998,310000
+Toyota Innova,Toyota,5,70000,Individual,Diesel,Manual,13.68,2393,1600000
+BMW 3,BMW,8,15000,Dealer,Diesel,Automatic,18.88,1995,1900000
+Maruti Celerio,Maruti,5,29000,Dealer,Petrol,Manual,23.1,998,441000
+Volkswagen Polo,Volkswagen,8,55000,Dealer,PETROL,Automatic,17.2,1197,660000
+Honda City,Honda,18,177000,Dealer,Petrol,Manual,11.7,1343,100000
+Volkswagen Polo,Volkswagen,5,76574,Dealer,Diesel,Manual,22.07,1199,650000
+Hyundai Grand,Hyundai,5,36000,Dealer,Petrol,Manual,18.9,1197,379000
+Mercedes-Benz GLS,Mercedes-Benz,4,32000,Dealer,Diesel,Automatic,11.0,2987,7000000
+Toyota Innova,Toyota,4,65000,Dealer,Diesel,Manual,13.68,2393,1670000
+BMW X1,BMW,5,36806,Dealer,Diesel,Automatic,20.68,1995,2700000
+Honda Jazz,Honda,4,41615,Dealer,Petrol,Manual,18.7,1199,611000
+Toyota Fortuner,Toyota,8,82000,Dealer,Diesel,Automatic,12.55,2982,1249000
+Volkswagen Vento,Volkswagen,6,80900,Dealer,Diesel,Automatic,22.15,1498,710000
+Land Rover Rover,Land Rover,6,40000,Individual,Diesel,Automatic,12.97,2179,5000000
+Maruti Swift,Maruti,13,80000,Individual,Petrol,Manual,16.1,1298,220000
+Hyundai Grand,Hyundai,4,15000,Dealer,Petrol,Automatic,18.9,1197,550000
+Hyundai i10,Hyundai,8,44000,Individual,Petrol,Manual,19.81,1086,230000
+Maruti Ciaz,Maruti,5,52000,Dealer,diesel,Manual,28.09,1248,615000
+Maruti Vitara,Maruti,3,60000,Individual,Diesel,Automatic,24.3,1248,1050000
+Mahindra Scorpio,Mahindra,5,56000,Individual,Diesel,Manual,15.4,2523,875000
+Toyota Innova,Toyota,5,56000,Dealer,Diesel,Manual,13.68,2393,1625000
+Maruti Swift Dzire,Maruti,4,25000,Individual,Diesel,Manual,28.4,1248,754000
+Maruti Swift Dzire,Maruti,5,58000,Dealer,Petrol,Manual,20.85,1197,450000
+Hyundai Grand,Hyundai,6,69300,Dealer,Petrol,Automatic,18.9,1197,475000
+Tata Tiago,Tata,3,36840,Dealer,Petrol,Manual,23.84,1199,425000
+Hyundai i10,Hyundai,9,38452,Dealer,Petrol,Manual,20.36,1197,219000
+Mercedes-Benz E-Class,Mercedes-Benz,10,74024,Dealer,Petrol,Automatic,12.3,1796,1095000
+Toyota Innova,Toyota,6,120000,Dealer,Diesel,Manual,12.99,2494,1450000
+Honda Amaze,Honda,8,73100,Dealer,Diesel,Manual,25.8,1498,324000
+Maruti Ignis,Maruti,4,30000,Dealer,Petrol,Manual,20.89,1197,465000
+Hyundai Creta,Hyundai,5,43000,Dealer,Petrol,Automatic,14.8,1591,1050000
+Maruti Baleno,Maruti,4,100000,Individual,Petrol,Manual,21.4,1197,600000
+Maruti Ciaz,Maruti,6,40000,Individual,Diesel,Manual,26.21,1248,549000
+Toyota Innova,Toyota,10,133000,Dealer,Diesel,Manual,12.99,2494,545000
+Hyundai Grand,Hyundai,5,21689,Dealer,Petrol,Automatic,18.9,1197,600000
+Maruti Baleno,Maruti,5,32000,Dealer,Petrol,Manual,21.4,1197,620000
+Toyota Camry,Toyota,5,85000,Dealer,Petrol,Automatic,19.16,2494,1850000
+Hyundai Venue,Hyundai,1,10000,Individual,Diesel,Manual,23.7,1493,1000000
+Maruti Celerio,Maruti,6,40000,Dealer,Petrol,Manual,21.63,998,335000
+Maruti Wagon R,Maruti,6,92537,Individual,petrol,Manual,20.51,998,272000
+Toyota Innova,Toyota,11,120000,Dealer,Diesel,Manual,12.8,2494,511000
+Hyundai Creta,Hyundai,4,36000,Dealer,Petrol,Automatic,13.0,1591,1125000
+Honda City,Honda,12,65000,Dealer,Petrol,Manual,17.0,1497,299000
+Honda Amaze,Honda,8,75000,Dealer,Diesel,Manual,25.8,1498,390000
+Maruti Swift Dzire,Maruti,9,56200,Dealer,Diesel,Manual,23.4,1248,485000
+Maruti Celerio,Maruti,4,17210,Dealer,Petrol,Automatic,23.1,998,468000
+Hyundai i10,Hyundai,13,60000,Individual,Petrol,Manual,20.36,1197,200000
+Audi A6,Audi,5,58000,Dealer,Diesel,Automatic,18.53,1968,2675000
+Maruti Vitara,Maruti,4,61000,Dealer,Diesel,Manual,24.3,1248,945000
+MG Hector,MG,2,28000,Dealer,Diesel,Manual,17.41,1956,1650000
+Ford Endeavour,Ford,9,60000,Individual,Diesel,Manual,13.1,2499,1000000
+Maruti Swift,Maruti,4,19000,Dealer,Petrol,Manual,20.4,1197,625000
+Kia Seltos,Kia,2,20999,Dealer,Petrol,Manual,16.1,1353,1840000
+Maruti Baleno,Maruti,4,20000,Dealer,Petrol,Automatic,19.56,1197,700000
+Tata Safari,Tata,7,75875,Dealer,Diesel,,14.0,2179,525000
+Honda Amaze,Honda,8,58000,Dealer,Diesel,Manual,25.8,1498,325000
+Hyundai Verna,Hyundai,8,66000,Individual,Diesel,Manual,22.32,1582,500000
+Maruti Alto,Maruti,4,35000,Individual,Petrol,Manual,24.7,796,290000
+Honda Amaze,Honda,5,49000,Dealer,Petrol,Manual,17.8,1198,495000
+Maruti Swift Dzire,Maruti,6,43290,Trustmark Dealer,Petrol,Manual,20.85,1197,585000
+Ford Ecosport,Ford,3,74000,Dealer,Diesel,Manual,23.0,1498,795000
+Hyundai i20,Hyundai,10,17728,Individual,Petrol,Manual,18.5,1197,215000
+Toyota Innova,Toyota,7,82000,Dealer,Diesel,Manual,12.99,2494,879000
+Mahindra Bolero,Mahindra,15,120000,Individual,Diesel,Manual,13.6,2523,240000
+Maruti Wagon R,Maruti,6,25000,Individual,Petrol,Manual,20.51,998,375000
+Maruti Ciaz,Maruti,4,45166,Dealer,Petrol,Manual,20.65,1462,825000
+Maruti Baleno,Maruti,3,23000,Dealer,Petrol,Manual,21.01,1197,600000
+BMW 3,BMW,5,49000,Dealer,Diesel,Automatic,21.76,1995,2700000
+Honda City,Honda,13,100000,Individual,Petrol,Manual,17.7,1497,225000
+Hyundai Grand,Hyundai,4,20000,Individual,Petrol,Manual,,1197,615000
+Maruti Swift Dzire,Maruti,3,35000,Individual,Petrol,Manual,21.21,1197,550000
+Maruti Swift,Maruti,5,90000,Individual,Diesel,Manual,25.2,1248,450000
+Hyundai i10,Hyundai,5,28300,Dealer,Petrol,Manual,20.36,1197,468000
+ISUZU MUX,ISUZU,4,47000,Dealer,Diesel,Automatic,13.8,2999,1900000
+Maruti Ertiga,Maruti,3,74000,Individual,Diesel,Manual,24.2,1498,964000
+Hyundai Verna,Hyundai,8,50000,Individual,Petrol,Manual,17.01,1591,510000
+Maruti Wagon R,Maruti,12,50000,Individual,Petrol,Manual,18.9,1061,200000
+Maruti Wagon R,Maruti,4,56000,Dealer,CNG,Manual,26.6,998,365000
+Hyundai i10,Hyundai,9,26099,Dealer,Petrol,Manual,19.81,1086,239000
+Honda Amaze,Honda,2,13000,Dealer,Diesel,Automatic,21.0,1498,930000
+Skoda Octavia,Skoda,3,63500,Dealer,Diesel,Automatic,19.5,1968,1950000
+Renault KWID,Renault,3,29000,Dealer,Petrol,Manual,23.01,999,370000
+Renault Duster,Renault,8,110000,Individual,Diesel,Manual,19.87,1461,415000
+Maruti Swift Dzire,Maruti,9,50000,Individual,Petrol,Manual,20.85,1197,400000
+Mercedes-Benz C-Class,Mercedes-Benz,7,60004,Dealer,Diesel,Automatic,19.27,2143,1349000
+Maruti Swift,Maruti,3,32099,Dealer,Diesel,Manual,17.8,1248,500000
+Mahindra KUV,Mahindra,5,36000,Individual,Petrol,Manual,18.15,1198,400000
+Renault KWID,Renault,4,20914,Dealer,Petrol,Manual,23.01,999,340000
+Maruti Wagon R,Maruti,6,18650,Dealer,Petrol,Manual,21.5,1197,299000
+Honda Jazz,Honda,2,12000,Dealer,Petrol,Manual,18.7,1199,825000
+Hyundai Creta,Hyundai,1,1500,Individual,Petrol,Manual,15.8,1591,955000
+Honda Civic,Honda,2,21500,Dealer,Petrol,Automatic,16.5,1799,1625000
+Hyundai i10,Hyundai,7,63000,Individual,Petrol,Manual,19.81,1086,250000
+Maruti Swift,Maruti,3,39000,Dealer,Petrol,Automatic,21.21,1197,625000
+BMW X1,BMW,10,70000,Individual,Diesel,Automatic,17.05,1995,1000000
+Maruti Wagon R,Maruti,4,41000,Dealer,Petrol,Automatic,20.51,998,435000
+Maruti Alto,Maruti,15,30000,Individual,Petrol,Manual,19.7,796,135000
+Hyundai i10,Hyundai,9,35000,Dealer,Petrol,Automatic,19.2,1197,350000
+Renault KWID,Renault,3,15300,Dealer,Petrol,Manual,23.01,999,411000
+Mahindra Scorpio,Mahindra,3,57000,Dealer,Diesel,Manual,15.4,1997,1035000
+Toyota Innova,Toyota,4,45000,Dealer,Diesel,Manual,13.68,2393,1575000
+Maruti Celerio,Maruti,4,25000,Individual,Petrol,Manual,23.1,998,345000
+Maruti Alto,Maruti,8,90000,Individual,Petrol,Manual,22.74,796,200000
+Maruti Wagon R,Maruti,3,23000,Dealer,Petrol,Automatic,20.51,998,465000
+Volkswagen Vento,Volkswagen,8,15000,Dealer,Petrol,Manual,16.09,1598,560000
+Hyundai Santro,Hyundai,12,66500,Individual,Petrol ,Manual,17.92,1086,135000
+Renault Duster,Renault,8,51235,Dealer,Diesel,Manual,19.01,1461,415000
+Maruti Alto,Maruti,6,52000,Dealer,Petrol,Manual,22.74,796,320000
+Maruti Wagon R,Maruti,3,60000,Individual,CNG,Manual,26.6,998,355000
+Maruti Wagon R,Maruti,14,53000,Dealer,Petrol,Manual,21.79,998,175000
+Maruti Wagon R,Maruti,3,52000,Dealer,CNG,Manual,26.6,998,435000
+Hyundai i10,Hyundai,13,20000,Individual,Petrol,Manual,19.81,1086,230000
+Maruti Celerio,Maruti,6,17000,Individual,Petrol,Automatic,23.1,998,425000
+Toyota Innova,Toyota,7,69000,Dealer,Diesel,Manual,12.8,2494,1120000
+Volkswagen Polo,Volkswagen,5,20000,Dealer,Petrol,Manual,16.2,1199,550000
+Maruti Alto,Maruti,10,115000,Dealer,Petrol,Manual,19.7,796,125000
+Hyundai i20,Hyundai,10,75000,Dealer,Petrol,Manual,17.0,1197,on request
+Maruti Celerio,Maruti,5,69000,Dealer,CNG,Manual,31.79,998,375000
+Toyota Innova,Toyota,13,120000,Individual,Diesel,Manual,12.8,2494,600000
+Maruti Swift Dzire,Maruti,9,52000,Dealer,Diesel,Manual,19.3,1248,510000
+Maruti Wagon R,Maruti,16,33650,Individual,Petrol,Manual,18.9,998,110000
+Maruti Ertiga,Maruti,3,36352,Dealer,Petrol,Manual,19.34,1462,855000
+Hyundai Creta,Hyundai,5,10000,Individual,Petrol,Manual,15.29,1591,1000000
+Maruti Wagon R,Maruti,14,110000,Individual,LPG,Manual,17.3,1061,102000
+Tata Safari,Tata,8,110000,Individual,Diesel,Manual,14.0,2179,500000
+Ford Endeavour,Ford,9,58000,Dealer,Diesel,Automatic,11.4,2953,750000
+Maruti Swift,Maruti,6,68202,Dealer,Diesel,Manual,28.4,1248,575000
+Mahindra Thar,Mahindra,2,5000,Dealer,Diesel,Manual,16.55,2498,975000
+Maruti Alto,Maruti,9,57000,Individual,Petrol,Manual,19.7,796,180000
+Honda CR-V,Honda,7,59000,Dealer,Petrol,Manual,13.7,1997,1525000
+Hyundai i20,Hyundai,7,80000,Individual,Diesel,Manual,21.9,1396,350000
+Maruti Ciaz,Maruti,6,57000,Dealer,Petrol,Manual,20.73,1373,490000
+Hyundai Grand,Hyundai,6,61062,Dealer,Diesel,Manual,24.0,1120,337000
+Tata Nexon,Tata,3,21000,Individual,Diesel,Manual,21.5,1497,900000
+Toyota Fortuner,Toyota,10,91000,Dealer,Diesel,Manual,11.5,2982,1175000
+Tata Harrier,Tata,1,5125,Dealer,Diesel,Manual,17.0,1956,1650000
+Renault Duster,Renault,8,72396,Dealer,Diesel,Manual,19.01,1461,528000
+Maruti Alto,Maruti,7,44000,Dealer,CNG,Manual,30.46,796,275000
+Mercedes-Benz C-Class,Mercedes-Benz,4,24323,Dealer,Diesel,Automatic,14.84,2143,3375000
+Maruti Swift Dzire,Maruti,4,20000,Individual,Diesel,Manual,28.4,1248,700000
+Volkswagen Polo,Volkswagen,8,60000,Individual,PETROL,Manual,16.47,1198,350000
+Maruti Wagon R,Maruti,9,61000,Dealer,CNG,Manual,26.6,998,240000
+Honda City,Honda,7,45000,Dealer,Petrol,,17.8,1497,525000
+Honda Amaze,Honda,6,56000,Dealer,Diesel,Manual,25.8,1498,474000
+Maruti Wagon R,Maruti,7,60000,Individual,LPG,Manual,14.6,998,350000
+Maruti Alto,Maruti,10,68203,Dealer,Petrol,Manual,23.95,998,210000
+Hyundai i20,Hyundai,4,11577,Dealer,Petrol,Manual,18.6,1197,685000
+Ford Figo,Ford,4,44000,Dealer, Petrol,Manual,18.16,1196,580000
+Maruti Swift Dzire,Maruti,9,120000,Individual,Diesel,Manual,19.3,1248,450000
+Mercedes-Benz GL-Class,Mercedes-Benz,8,70000,Dealer,Diesel,Automatic,11.3,2987,3275000
+Volkswagen Polo,Volkswagen,9,30000,Dealer,Petrol,Manual,16.47,1198,300000
+Maruti Celerio,Maruti,6,28951,Dealer,Petrol,Automatic,23.1,998,448000
+Maruti Swift,Maruti,5,40000,Individual,Petrol,Manual,20.4,1197,350000
+Maruti Ciaz,Maruti,3,15700,Dealer,Petrol,Automatic,20.28,1462,920000
+Ford Figo,Ford,8,54000,Dealer,Diesel,Manual,18.5,1399,195000
+Hyundai i10,Hyundai,12,38564,Dealer,Petrol,Manual,19.81,1086,240000
+Maruti Swift,Maruti,3,31000,Dealer,Petrol,Manual,22.0,1197,565000
+Hyundai Creta,Hyundai,5,52000,Dealer,Petrol,Manual,13.0,1591,925000
+Maruti Swift Dzire,Maruti,3,65000,Individual,Petrol,Manual,22.0,1197,610000
+Maruti Swift Dzire,Maruti,5,15000,Dealer,Petrol,Manual,22.0,1197,657000
+BMW 3,BMW,25,50000,Individual,Petrol,Automatic,11.9,1995,1000000
+Maruti Alto,Maruti,4,25884,Dealer,Petrol,Manual,23.95,998,385000
+Skoda Rapid,Skoda,6,85000,Dealer,Diesel,Manual,20.5,1598,575000
+Honda Amaze,Honda,8,164000,Dealer,Diesel,Manual,25.8,1498,435000
+Tata Tiago,Tata,3,70000,Individual,Diesel,Manual,27.28,1047,410000
+Maruti Celerio,Maruti,5,14286,Dealer,Petrol,Manual,23.1,998,395000
+Toyota Innova,Toyota,3,38000,Dealer,Diesel,Manual,13.68,2393,1497000
+Mahindra Thar,Mahindra,3,30000,Dealer,Diesel,Manual,16.55,2498,850000
+Maruti Alto,Maruti,3,20000,Individual,Petrol,Manual,24.7,796,310000
+Hyundai Creta,Hyundai,4,24000,Dealer,Petrol,Manual,15.8,1591,1055000
+Maruti Alto,Maruti,6,40000,Individual,Petrol,Manual,,998,260000
+Renault Duster,Renault,3,32440,Dealer,Diesel,Manual,19.87,1461,850000
+Toyota Fortuner,Toyota,9,51000,Dealer,Diesel,Automatic,12.55,2982,1265000
+BMW X1,BMW,3,18000,Dealer,Diesel,Automatic,19.62,1998,3350000
+Maruti Baleno,Maruti,4,14000,Dealer,Petrol,Manual,21.4,1197,637000
+Hyundai Verna,Hyundai,6,52000,Dealer,Diesel,Manual,23.9,1582,695000
+Maruti Baleno,Maruti,3,20000,Individual,Petrol,Manual,21.4,1197,580000
+Hyundai i20,Hyundai,11,36704,Dealer,Petrol,Manual,18.6,1197,280000
+Maruti Swift Dzire,Maruti,9,112000,Individual,Diesel,Manual,23.4,1248,550000
+Hyundai i20,Hyundai,6,37924,Dealer,Petrol,Manual,17.0,1197,550000
+BMW 3,BMW,6,37000,Dealer,Diesel,Automatic,22.69,1995,1950000
+BMW X3,BMW,9,60000,Individual,Diesel,Automatic,16.09,1995,1350000
+Hyundai Creta,Hyundai,6,45000,Dealer,Petrol,Manual,15.29,1591,875000
+Maruti Baleno,Maruti,3,16348,Dealer,Petrol,Manual,21.4,1197,700000
+Maruti Swift Dzire,Maruti,8,56194,Dealer,Petrol,Manual,19.0,1197,430000
+Skoda Superb,Skoda,5,37000,Dealer,Petrol,Automatic,14.67,1798,1545000
+Maruti Wagon R,Maruti,8,63000,Dealer,Petrol,Manual,21.79,998,330000
+Maruti Swift Dzire,Maruti,7,66251,Dealer,Petrol,Manual,19.1,1197,430000
+Honda Jazz,Honda,6,15000,Dealer,Petrol,Manual,18.7,1199,561000
+Mahindra Scorpio,Mahindra,11,127000,Individual,diesel,Manual,12.05,2179,400000
+Volkswagen Polo,Volkswagen,9,67000,Dealer,Diesel,Manual,22.07,1199,465000
+Maruti Ciaz,Maruti,4,21000,Dealer,Petrol,Manual,20.73,1373,725000
+Hyundai i20,Hyundai,11,78000,Individual,Diesel,Manual,23.0,1396,215000
+Maruti Alto,Maruti,2,6944,Dealer,Petrol,Manual,23.95,998,465000
+Maruti Ertiga,Maruti,8,72000,Dealer,Diesel,Manual,25.47,1248,475000
+Maruti Wagon R,Maruti,8,40000,Dealer,Petrol,Manual,20.51,998,385000
+Ford Figo,Ford,11,80000,Individual,Petrol,Manual,15.6,1196,150000
+Renault KWID,Renault,4,15000,Individual,Petrol,Manual,23.01,999,350000
+Honda City,Honda,6,78000,Dealer,Diesel,Manual,26.0,1498,650000
+Maruti Eeco,Maruti,2,25000,Individual,CNG,Manual,21.94,1196,370000
+Renault KWID,Renault,2,8500,Dealer,Petrol,Automatic,24.04,999,425000
+Maruti Swift,Maruti,7,103000,Individual,Diesel,Manual,25.2,1248,500000
+Hyundai Verna,Hyundai,8,70000,Individual,Petrol,Manual,17.01,1591,430000
+Toyota Innova,Toyota,2,21000,Dealer,Diesel,Manual,13.68,2393,1685000
+Volkswagen Polo,Volkswagen,6,80000,Dealer,Diesel,Manual,20.14,1498,499000
+Hyundai Grand,Hyundai,3,24200,Individual,Petrol,Manual,18.9,1197,600000
+Honda Amaze,Honda,8,75000,Dealer,Diesel,Manual,25.8,1498,390000
+BMW 5,BMW,2,6000,Dealer,Diesel,Automatic,18.59,2993,5700000
+Kia Seltos,Kia,2,6000,Individual,Petrol,Manual,16.1,1353,1635000
+Mahindra Scorpio,Mahindra,4,45023,Dealer,Diesel,Manual,15.4,2179,1249000
+Volkswagen Vento,Volkswagen,6,74000,Dealer,Diesel,Automatic,21.5,1498,690000
+Maruti Swift Dzire,Maruti,9,61000,Dealer,Diesel,Manual,23.4,1248,455000
+Maruti Alto,Maruti,9,32103,Dealer,Petrol,Manual,20.92,998,245000
+Maruti Swift Dzire,Maruti,2,10000,Individual,Petrol,Automatic,21.21,1197,710000
+Maruti Swift,Maruti,5,80000,Individual,Petrol,Manual,21.21,1197,390000
+Mercedes-Benz E-Class,Mercedes-Benz,7,42005,Dealer,Diesel,Automatic,13.0,2143,1575000
+Maruti Ciaz,Maruti,3,70000,Individual,Diesel,Manual,28.09,1248,725000
+Toyota Innova,Toyota,3,37000,Dealer,Diesel,Automatic,11.36,2755,1950000
+Tata Nexon,Tata,3,30000,Individual,Petrol,Manual,17.0,1198,600000
+Mahindra Scorpio,Mahindra,12,120000,Individual,Diesel,Manual,12.05,2179,400000
+Mercedes-Benz C-Class,Mercedes-Benz,8,39000,Dealer,Diesel,Automatic,14.84,2143,1375000
+Hyundai i20,Hyundai,3,50000,Individual,Petrol,Manual,18.6,1197,660000
+Lexus NX,Lexus,3,7622,Dealer,Petrol,Automatic,18.32,2499,6400000
+Hyundai Grand,Hyundai,5,34000,Individual,Petrol,Manual,18.9,1197,550000
+Hyundai Verna,Hyundai,4,40000,Individual,Diesel,Manual,23.9,1582,950000
+Maruti Swift,Maruti,6,61000,Dealer,Diesel,Manual,28.4,1248,450000
+Toyota Innova,Toyota,9,35000,Individual,Diesel,Manual,12.8,2494,1175000
+Honda City,Honda,9,47000,Dealer,Petrol,Manual,17.0,1497,425000
+Hyundai Creta,Hyundai,6,76000,Dealer,Diesel,Manual,19.67,1582,800000
+Maruti Alto,Maruti,4,42691,Dealer,Petrol,Manual,24.7,796,300000
+Ferrari GTC4Lusso,Ferrari,2,3800,Dealer,Petrol,Automatic,4.0,3855,39500000
+Renault Duster,Renault,6,145953,Dealer,Diesel,Manual,20.45,1461,650000
+Mahindra Bolero,Mahindra,9,100000,Individual,Diesel,Manual,15.96,2523,400000
+Maruti Ciaz,Maruti,5,66000,Dealer,Diesel,Manual,28.09,1248,725000
+Maruti Swift Dzire,Maruti,9,55236,Dealer,Petrol,Manual,17.5,1298,350000
+Honda Amaze,Honda,4,42000,Dealer,Petrol,Manual,18.0,1198,455000
+Maruti Baleno,Maruti,4,55000,Dealer,Diesel,Manual,27.39,1248,675000
+Maruti Baleno,Maruti,3,35000,Individual,Petrol,Manual,21.4,1197,540000
+Hyundai i20,Hyundai,8,35000,Dealer,Petrol,Manual,17.0,1197,325000
+Maruti Ignis,Maruti,1,10000,Individual,Petrol,Manual,20.89,1197,535000
+Maruti Vitara,Maruti,4,68000,Dealer,Diesel,Manual,24.3,1248,785000
+Honda Jazz,Honda,4,525000,Dealer,Petrol,Manual,18.7,1199,525000
+Hyundai Santro,Hyundai,9,47000,Individual,Petrol,Manual,17.92,1086,260000
+Ford Aspire,Ford,5,80000,Individual,Diesel,Manual,26.1,1498,600000
+Maruti Wagon R,Maruti,12,55812,Dealer,Petrol,Manual,18.9,1061,240000
+Volkswagen Vento,Volkswagen,7,70462,Dealer,Diesel,Automatic,21.21,1498,540000
+Honda Amaze,Honda,8,48080,Dealer,Diesel,Manual,25.8,1498,305000
+Maruti Wagon R,Maruti,14,35986,Dealer,Petrol,Manual,18.9,998,150000
+Volkswagen Polo,Volkswagen,6,117089,Dealer,Diesel,Manual,20.14,1498,450000
+Audi A6,Audi,5,54945,Dealer,Diesel,Automatic,17.68,1968,3200000
+Tata Safari,Tata,8,158000,Dealer,Diesel,Manual,14.0,2179,470000
+BMW 6,BMW,6,25000,Dealer,Diesel,Automatic,9.52,2993,4490000
+Honda Jazz,Honda,3,14609,Dealer,Petrol,Automatic,18.2,1199,850000
+Maruti Swift Dzire,Maruti,4,25000,Individual,Petrol,Automatic,21.21,1197,630000
+Maruti Ertiga,Maruti,9,140000,Individual,Diesel,Manual,20.77,1248,500000
+Maruti Wagon R,Maruti,7,71000,Dealer,CNG,Manual,26.2,998,370000
+Audi A6,Audi,5,25000,Dealer,Petrol,Automatic,15.26,1798,2950000
+Honda City,Honda,5,56210,Dealer,Petrol,Manual,17.8,1497,715000
+Mahindra Thar,Mahindra,5,5000,Dealer,Diesel,Manual,16.55,2498,825000
+Hyundai Santro,Hyundai,8,29000,Dealer,Petrol,Manual,,1086,250000
+Hyundai Grand,Hyundai,5,19000,Dealer,Petrol,Manual,18.9,1197,465000
+BMW X1,BMW,3,28000,Dealer,Diesel,Automatic,20.68,1995,3300000
+Hyundai i20,Hyundai,9,68000,Dealer,Diesel,Manual,21.9,1396,370000
+Jeep Compass,Jeep,4,29000,Dealer,Diesel,Manual,17.1,1956,1550000
+Ford Figo,Ford,5,49392,Dealer,Petrol,Manual,18.16,1196,575000
+Volkswagen Polo,Volkswagen,7,62000,Dealer,Petrol,Automatic,17.21,1197,525000
+Ford Ecosport,Ford,2,11000,Dealer,Diesel,Manual,22.77,1498,945000
+Volkswagen Vento,Volkswagen,5,73172,Dealer,Diesel,Automatic,22.15,1498,725000
+Volvo XC90,Volvo,2,25500,Dealer,Diesel,Automatic,17.2,1969,6975000
+Hyundai i20,Hyundai,6,35000,Individual,Petrol,Manual,18.6,1197,550000
+Maruti Swift,Maruti,7,112795,Dealer,Diesel,Manual,25.2,1248,334000
+Maruti Wagon R,Maruti,10,66000,Dealer,Petrol,Manual,18.9,998,245000
+Hyundai i20,Hyundai,7,69500,Dealer,Diesel,Manual,21.9,1396,500000
+Toyota Yaris,Toyota,3,30000,Individual,Petrol,Automatic,,1496,1300000
+Maruti Swift Dzire,Maruti,3,20000,Individual,Petrol,Manual,21.21,1197,635000
+Honda City,Honda,3,15000,Individual,Diesel,Manual,25.6,1498,975000
+Hyundai Creta,Hyundai,6,81000,Dealer,Diesel,Manual,19.67,1582,975000
+Hyundai Grand,Hyundai,5,70000,Dealer,Diesel,Manual,24.0,1186,500000
+Maruti Swift Dzire,Maruti,9,20699,Dealer,Diesel,Manual,23.4,1248,475000
+Honda Amaze,Honda,8,-70000,Individual,Diesel,Manual,25.8,1498,400000
+Honda City,Honda,5,5730,Dealer,Petrol,Manual,17.4,1497,745000
+Renault Duster,Renault,7,61251,Dealer,Diesel,Manual,20.45,1461,430000
+Honda Civic,Honda,12,101689,Dealer,Petrol,Manual,13.5,1799,465000
+Skoda Rapid,Skoda,5,51321,Dealer,Diesel,Automatic,21.66,1498,795000
+Ford Figo,Ford,8,95000,Individual,Diesel,Manual,20.0,1399,220000
+Maruti Eeco,Maruti,5,29000,Dealer,CNG,Manual,15.1,1196,295000
+Toyota Camry,Toyota,6,60000,Dealer,Petrol,Automatic,19.16,2487,2350000
+Maruti Swift Dzire,Maruti,5,84000,Individual,Diesel,Manual,26.59,1248,500000
+Maruti Alto,Maruti,9,70000,Individual,Petrol,Manual,22.74,796,150000
+Toyota Innova,Toyota,5,120000,Individual,Diesel,Automatic,11.36,2755,1500000
+Maruti Alto,Maruti,5,35286,Dealer,Petrol,Automatic,23.95,998,331000
+Hyundai Verna,Hyundai,8,79345,Dealer,Diesel,Manual,22.32,1582,550000
+Hyundai Verna,Hyundai,8,52000,Dealer,Diesel,Automatic,21.3,1493,445000
+Hyundai i20,Hyundai,8,76000,Dealer,Diesel,Manual,21.9,1396,375000
+BMW 5,BMW,4,36000,Dealer,Petrol,Automatic,14.04,1997,3100000
+BMW 5,BMW,4,55000,Dealer,Diesel,Automatic,22.48,1995,3600000
+Maruti Ertiga,Maruti,9,65000,Dealer,Diesel,Manual,20.77,1248,430000
+Renault KWID,Renault,2,1100,Dealer,Petrol,Manual,23.01,999,450000
+Hyundai Grand,Hyundai,6,46497,Dealer,Petrol,Manual,18.9,1197,385000
+Hyundai i20,Hyundai,5,23000,Dealer,Petrol,Manual,18.6,1197,575000
+Maruti Swift Dzire,Maruti,6,28375,Dealer,Diesel,Manual,26.59,1248,475000
+Maruti Wagon R,Maruti,5,50000,Individual,Petrol,Manual,20.51,998,350000
+Mini Cooper,Mini,9,24000,Dealer,Petrol,Automatic,17.33,1998,1750000
+BMW 5,BMW,10,63000,Dealer,Diesel,Automatic,18.48,1995,1590000
+Volkswagen Polo,Volkswagen,10,61000,Dealer,Petrol,Manual,16.47,1198,320000
+Maruti Wagon R,Maruti,12,102558,Individual,Petrol,Manual,18.9,1061,120000
+Renault KWID,Renault,3,34000,Individual,Petrol,Manual,25.17,799,285000
+Maruti Ciaz,Maruti,5,71000,Dealer,Petrol,Manual,20.73,1373,600000
+Maruti Swift Dzire,Maruti,5,110000,Individual,Diesel,Manual,26.59,1248,535000
+Skoda Rapid,Skoda,7,36000,Dealer,Diesel,Manual,20.5,1598,530000
+Hyundai Grand,Hyundai,6,16560,Individual,Petrol,Manual,18.9,1197,340000
+Maruti Vitara,Maruti,4,31343,Dealer,Diesel,Manual,24.3,1248,925000
+Maruti Alto,Maruti,5,30265,Dealer,CNG,Manual,30.46,796,295000
+Maruti Swift Dzire,Maruti,4,70000,Individual,Diesel,Manual,28.4,1248,648000
+BMW X3,BMW,2,8620,Dealer,Diesel,Automatic,18.56,1995,6100000
+Maruti Swift Dzire,Maruti,3,21500,Individual,Petrol,Manual,21.21,1197,650000
+Renault Duster,Renault,6,159000,Individual,Diesel,Manual,19.01,1461,625000
+Maruti Ertiga,Maruti,1,5000,Individual,Petrol,Automatic,17.99,1462,900000
+Hyundai i20,Hyundai,7,50000,Individual,Petrol,Manual,18.6,1197,530000
+Skoda Rapid,Skoda,8,60000,Dealer,Diesel,Manual,20.5,1598,280000
+Maruti Wagon R,Maruti,11,80000,Individual,Petrol,Manual,,1061,150000
+Datsun RediGO,Datsun,4,49000,Dealer,Petrol,Manual,22.7,799,220000
+Mahindra Bolero,Mahindra,11,350000,Individual,Diesel,Manual,13.6,2523,325000
+Honda Amaze,Honda,6,70000,Individual,Diesel,Manual,25.8,1498,480000
+Maruti Vitara,Maruti,4,80000,Individual,Diesel,Manual,24.3,1248,815000
+Hyundai i20,Hyundai,5,64000,Dealer,Diesel,,21.19,1396,695000
+Hyundai Creta,Hyundai,3,19800,Individual,Diesel,Manual,22.1,1396,1050000
+Hyundai i20,Hyundai,4,16334,Dealer,Petrol,Manual,18.6,1197,725000
+Ford Figo,Ford,5,35000,Dealer,Petrol,Manual,18.16,1196,360000
+BMW 5,BMW,8,55000,Dealer,Diesel,Automatic,18.48,1995,1500000
+Mahindra Bolero,Mahindra,3,35000,Individual,Diesel,Manual,16.5,1493,800000
+Honda Amaze,Honda,8,66000,Individual,Diesel,Manual,25.8,1498,360000
+Maruti Swift,Maruti,6,50000,Individual,Diesel,Manual,25.2,1248,550000
+Toyota Camry,Toyota,5,119851,Dealer,Petrol,Automatic,12.98,2494,1250000
+Maruti Swift Dzire,Maruti,12,58000,Dealer,Petrol,Manual,17.5,1298,220000
+Hyundai i20,Hyundai,6,75000,Dealer,Diesel,Manual,23.0,1396,520000
