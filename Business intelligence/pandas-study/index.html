@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PW1 · Pandas ETL — Test Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d12;--bg-rgb:11,13,18;--card:#141822;--line:#252b3a;--text:#e8ebf3;--mute:#8d96ad;--acc:#7cf0b5;--acc-rgb:124,240,181;--acc2:#7aa2ff;--bad:#ff7a8a;--code:#0f1219;
+--f-head:'Space Grotesk',system-ui,sans-serif;--f-body:'Inter',system-ui,sans-serif;--f-mono:'JetBrains Mono',ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 var(--f-body);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 15% 0%,rgba(var(--acc-rgb),.14),transparent),radial-gradient(700px 500px at 90% 10%,rgba(122,162,255,.14),transparent);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(0,40px,0) scale(1.08)}}
+a{color:var(--acc)}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;padding:12px 5vw;background:rgba(var(--bg-rgb),.8);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s;overflow-x:auto;white-space:nowrap}
+nav.s{border-color:var(--line)}
+nav b{font-family:var(--f-head);margin-right:auto;color:var(--acc)}
+nav a{color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{color:var(--text);background:var(--card);outline:none}
+section{padding:90px 5vw;max-width:1100px;margin:auto}
+.eyebrow{font:500 13px var(--f-mono);color:var(--acc);letter-spacing:.12em;text-transform:uppercase}
+h1{font:700 clamp(40px,9vw,92px)/1.02 var(--f-head);letter-spacing:-.03em;margin:14px 0 20px}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200%}}
+h2{font:700 clamp(28px,5vw,44px)/1.1 var(--f-head);margin:10px 0 28px;letter-spacing:-.02em}
+.lead{color:var(--mute);max-width:620px;font-size:18px}
+.hero{padding-top:110px;min-height:86vh}
+.type{font:500 18px var(--f-mono);color:var(--acc);margin-top:26px;min-height:28px}
+.type::after{content:"▍";animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:12px;background:var(--acc);color:var(--bg);font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(var(--acc-rgb),.3)}
+.btn:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.btn.g{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:rgba(var(--bg-rgb),.6)}
+.marq div{display:flex;gap:48px;width:max-content;animation:mq 28s linear infinite;font:700 clamp(26px,5vw,48px) var(--f-head);color:var(--mute)}
+.marq em{color:var(--acc);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(var(--acc-rgb),.14),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:var(--acc);transform:translateY(-3px)}.card:hover::before{opacity:1}
+.card h3{font:700 20px var(--f-head);margin-bottom:8px}.card p{color:var(--mute);font-size:15px}
+.c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}
+.big{font:700 54px var(--f-head);color:var(--acc);line-height:1}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;font:500 14px var(--f-body)}
+.tab:hover,.tab:focus-visible{color:var(--text);border-color:var(--acc2);outline:none}
+.tab[aria-selected=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+pre{background:var(--code);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font:400 13.5px/1.7 var(--f-mono);color:var(--text)}
+.out{border-left:3px solid var(--acc);color:var(--acc)}
+table.ref{width:100%;border-collapse:collapse;font-size:14.5px}
+.ref td,.ref th{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ref th{color:var(--mute);font-weight:500}.ref code{font-family:var(--f-mono);color:var(--acc2);font-size:13px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;transition:border-color .2s}
+details[open]{border-color:var(--acc)}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;min-height:48px;list-style:none;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}summary:focus-visible{outline:2px solid var(--acc);border-radius:14px}
+summary i{font:500 12px var(--f-mono);color:var(--acc);font-style:normal;flex:none}
+.body{padding:0 20px 20px;display:grid;gap:12px}
+.ans{color:var(--acc);font-size:15px}
+.hint{color:var(--mute);font-size:14px}
+.check{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.check input{width:22px;height:22px;accent-color:var(--acc)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:14px}.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .5s}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--text);padding:14px 16px;border-radius:12px;margin-top:10px;cursor:pointer;min-height:48px;font:15px var(--f-body)}
+.opt:hover,.opt:focus-visible{border-color:var(--acc2);outline:none}
+.opt.ok{border-color:var(--acc);background:rgba(var(--acc-rgb),.12)}.opt.no{border-color:var(--bad)}
+.q{font:700 22px/1.3 var(--f-head)}
+.warn{border-left:3px solid var(--bad);padding:4px 16px;color:var(--text)}.warn b{color:var(--bad)}
+footer{text-align:center;color:var(--mute);padding:60px 5vw;font-size:14px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:var(--acc);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:600;transition:transform .4s;z-index:30}
+#toast.on{transform:translate(-50%,0)}
+@media(max-width:700px){section{padding:64px 5vw}.bento{grid-template-columns:1fr}.c2,.c3,.c4{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><b>PW1·ETL</b><a href="#plan">Plan</a><a href="#cheat">Cheat sheet</a><a href="#ex">Exercises</a><a href="#traps">Traps</a><a href="#quiz">Quiz</a></nav>
+
+<section class="hero">
+  <div class="eyebrow">Business Intelligence · PW 1 · Test prep</div>
+  <h1>Pandas &amp; ETL.<br><span>Ready by tomorrow.</span></h1>
+  <p class="lead">Everything from your 3 exercises and 2 guides: cheat sheet, solved answers computed on your real files, common traps, and a quiz.</p>
+  <div class="type" id="type"></div>
+  <p style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#plan">Start revising</a><a class="btn g" href="#quiz">Jump to quiz</a></p>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>read_csv</span><em>●</em><span>groupby</span><em>●</em><span>merge</span><em>●</em><span>pivot_table</span><em>●</em><span>to_numeric</span><em>●</em><span>drop_duplicates</span><em>●</em><span>fillna</span><em>●</em><span>to_sql</span><em>●</em>
+<span>read_csv</span><em>●</em><span>groupby</span><em>●</em><span>merge</span><em>●</em><span>pivot_table</span><em>●</em><span>to_numeric</span><em>●</em><span>drop_duplicates</span><em>●</em><span>fillna</span><em>●</em><span>to_sql</span><em>●</em></div></div>
+
+<section id="plan">
+  <div class="eyebrow">01 · Game plan</div><h2>Your revision path</h2>
+  <div class="bento rv">
+    <div class="card c2"><div class="big" id="pct">0%</div><p>exercises done</p><div class="bar"><i id="barfill"></i></div></div>
+    <div class="card c4"><h3>Order to follow</h3><p>1) Skim the cheat sheet (15 min) → 2) Cover each solution, write it yourself, then reveal and tick it (the bulk) → 3) Read the traps → 4) Quiz until you score 10/10. Redo what you ticked wrong.</p></div>
+    <div class="card c3"><h3>Extract</h3><p>read_csv / read_excel, shape, dtypes, info, head, sample.</p></div>
+    <div class="card c3"><h3>Transform</h3><p>Filter, new columns, groupby, merge, pivot, clean types / NaN / duplicates / text.</p></div>
+    <div class="card c2"><h3>Load</h3><p>to_sql into SQLite, check with read_sql.</p></div>
+    <div class="card c4"><h3>Test mindset</h3><p>Know the exact function AND the logic: why median, why a left join keeps rows, why Tesla is missing.</p></div>
+  </div>
+</section>
+
+<section id="cheat">
+  <div class="eyebrow">02 · Cheat sheet</div><h2>The functions you need</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="card" id="cheatbox" style="padding:12px 18px"></div>
+</section>
+
+<section id="ex">
+  <div class="eyebrow">03 · Solved exercises</div><h2>Try first, then reveal</h2>
+  <p class="lead" style="margin-bottom:24px">Results are real, computed on your uploaded files. Tick the box once you can write it without looking.</p>
+  <div id="exlist"></div>
+</section>
+
+<section id="traps">
+  <div class="eyebrow">04 · Easy points lost</div><h2>Common traps</h2>
+  <div class="bento rv" id="traplist"></div>
+</section>
+
+<section id="quiz">
+  <div class="eyebrow">05 · Self-test</div><h2>Quick quiz</h2>
+  <div class="card" id="qbox"></div>
+</section>
+
+<footer>Good luck tomorrow. You've got this. · Built from PW1 exercises &amp; guides.</footer>
+<div id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+/* ---------- content ---------- */
+const CHEAT={
+"Load & explore":[["pd.read_csv('f.csv', index_col=0)","Read CSV; index_col=0 removes 'Unnamed: 0'"],["pd.read_excel('f.xlsx')","Read Excel"],["df.shape / df.dtypes / df.info()","Dimensions / types / types + non-null"],["df.head(n) / df.sample(5)","First rows / random rows"],["df['c'].nunique()","Number of distinct values"],["df['c'].value_counts(normalize=True)*100","Percentages per value"],["df.isna().sum()","Missing values per column"]],
+"Select & filter":[["df[(df.a=='x') & (df.b<5)]","Combine conditions with & | ~ and PARENTHESES"],["df[df.c.isin(['A','B'])]","Value in a list"],["df[['a','b']]","Select columns"],["df.nlargest(5,'c') / nsmallest","Top / bottom N"],["df.sort_values('c', ascending=False)","Sort"],["len(sub) or sub.shape[0]","Count matching rows"]],
+"Group & join":[["df.groupby('k')['v'].agg(['mean','max','count'])","Several stats at once"],["df.groupby('k').v.mean()","Mean per group"],["pd.DataFrame({'brand':[..],'country':[..]})","Build a small table"],["df.merge(o, on='brand', how='left')","Left join: keeps ALL rows of df"],["df.pivot_table(index='r',columns='c',values='v',aggfunc='sum')","Pivot table"]],
+"Dates":[["pd.to_datetime(df.date, format='mixed')","Convert (use format='mixed' for mixed formats)"],["df.date.dt.year","Year"],["df.date.dt.day_name()","Weekday name"]],
+"Clean (Transform)":[["pd.to_numeric(s, errors='coerce')","Bad values become NaN"],["df.duplicated().sum()","Count duplicates"],["df.drop_duplicates()","Remove duplicates"],["s.str.strip().str.lower()","Fix spaces and case"],["df.loc[df.km<=0,'km']=np.nan","Replace invalid values with NaN"],["df.col.fillna(df.col.median())","Fill NaN with median"],["df.col.fillna(df.col.mode()[0])","Fill with most frequent value"]],
+"Load (SQLite)":[["import sqlite3; con=sqlite3.connect('cars_dw.db')","Open or create the DB"],["df.to_sql('cars', con, if_exists='replace', index=False)","Save the table"],["pd.read_sql('SELECT ... FROM cars', con)","Query with SQL"],["con.close()","Close the connection"]]};
+const EX=[
+["Ex1 · Q1","Load cars.csv, dimensions, column types","df = pd.read_csv('cars.csv', index_col=0)\nprint(df.shape)\nprint(df.dtypes)","(15411, 13) — with index_col=0. Without it you get 14 columns."],
+["Ex1 · Q2","Number of brands + % per fuel_type","print(df['brand'].nunique())\nprint((df['fuel_type'].value_counts(normalize=True)*100).round(2))","32 brands. Petrol 49.59 · Diesel 48.14 · CNG 1.95 · LPG 0.29 · Electric 0.03"],
+["Ex1 · Q3","Petrol + Automatic + < 20 000 km","m = df[(df.fuel_type=='Petrol') & (df.transmission_type=='Automatic') & (df.km_driven<20000)]\nprint(m[['car_name','vehicle_age','km_driven','price']])\nprint(len(m))","428 cars match."],
+["Ex1 · Q4","price_per_cc and top 5","df['price_per_cc'] = df['price'] / df['engine']\nprint(df.nlargest(5,'price_per_cc')[['car_name','engine','price','price_per_cc']])","#1 Ferrari GTC4Lusso ≈ 10 246 per cc, then Volvo XC, Volvo XC, Mercedes CLS, Mercedes S-Class."],
+["Ex1 · Q5","Per seller_type: mean, max, count","r = df.groupby('seller_type')['price'].agg(['mean','max','count'])\nprint(r.sort_values('mean', ascending=False))","Dealer ≈ 872 506 (9539) · Individual ≈ 617 880 (5699) · Trustmark Dealer ≈ 571 960 (173)."],
+["Ex1 · Q6","Brands with mileage above the global average","b = df.groupby('brand')['mileage'].mean()\nres = b[b > df['mileage'].mean()].sort_values(ascending=False)\nprint(res)","8 brands. Top: Maruti 22.43, Renault 22.10, Datsun 21.22, Lexus 20.85, Ford 19.92."],
+["Ex1 · Q7a","df_origin + left join: cars without a country","df_origin = pd.DataFrame({'brand':['Maruti','Hyundai','Honda','Toyota','BMW','Tesla'],\n 'country':['India','South Korea','Japan','Japan','Germany','USA']})\nj = df.merge(df_origin, on='brand', how='left')\nprint(j['country'].isna().sum())","4720 cars have no country (their brand is not in df_origin)."],
+["Ex1 · Q7b","Mean price per country. Why no USA?","print(j.groupby('country')['price'].mean().sort_values(ascending=False))","Germany ≈ 2.69M · Japan ≈ 880k · South Korea ≈ 576k · India ≈ 487k.\nUSA missing because there is no Tesla in cars.csv: a left join keeps rows from the LEFT table only, so a country with no matching car never appears."],
+["Ex2 · Q1","Load sales_data.xlsx, find the wrong type","s = pd.read_excel('sales_data.xlsx')\nprint(s.sample(5))\ns.info()","'date' is object (mixed text and datetime values) but should be datetime."],
+["Ex2 · Q2","Datetime, year, day_name, orders per weekday","s['date'] = pd.to_datetime(s['date'], format='mixed')\ns['year'] = s['date'].dt.year\ns['day_name'] = s['date'].dt.day_name()\nprint(s['day_name'].value_counts())","Fewest orders: Saturday (132). Tuesday and Wednesday have 153."],
+["Ex2 · Q3","profit and 5 lowest","s['profit'] = s['order_value_EUR'] - s['cost']\nprint(s.nsmallest(5,'profit')[['order_id','country','category','profit']])","Lowest: 26-9787272 (Sweden, Clothing, 2073.61) then 22-8551804, 73-4726386, 21-3278349, 30-9690927."],
+["Ex2 · Q4","Spain/Italy/Germany AND Mobile/Tablet","n = s[s.country.isin(['Spain','Italy','Germany']) & s.device_type.isin(['Mobile','Tablet'])].shape[0]\nprint(n)","19 orders."],
+["Ex2 · Q5","Pivot revenue per category × year + growth","p = s.pivot_table(index='category', columns='year', values='order_value_EUR', aggfunc='sum')\np['growth'] = p[2020] - p[2019]\nprint(p.sort_values('growth', ascending=False))","Biggest growth: Books (+2.35M). Decreased: Smartphones, Games, Beauty, Clothing (−2.98M, the worst)."],
+["Ex3 · Q1","Load cars_raw.csv, missing values, text-typed numeric column","r = pd.read_csv('cars_raw.csv')\nprint(r.isna().sum())\nprint(r.dtypes)","Missing: transmission_type 6, mileage 15. 'price' is stored as text."],
+["Ex3 · Q2","to_numeric on price, show failures","r['price_num'] = pd.to_numeric(r['price'], errors='coerce')\nbad = r[r['price_num'].isna() & r['price'].notna()]\nprint(len(bad), bad['price'].unique())\nr['price'] = r['price_num']; r = r.drop(columns='price_num')","8 values failed: '-' and 'on request'. They become NaN."],
+["Ex3 · Q3","Duplicates","print(r.duplicated().sum())\nr = r.drop_duplicates()","12 duplicate rows."],
+["Ex3 · Q4","Inconsistent fuel_type","print(r['fuel_type'].unique())\nr['fuel_type'] = r['fuel_type'].str.strip().str.lower()\nprint(r['fuel_type'].nunique())","Problem: case and spaces ('PETROL', 'diesel ', ' Petrol'). After cleaning: 4 types (petrol, diesel, cng, lpg)."],
+["Ex3 · Q5a","km_driven must be positive","bad = r['km_driven'] <= 0\nprint(bad.sum())\nr.loc[bad, 'km_driven'] = np.nan","6 rows (after removing duplicates)."],
+["Ex3 · Q5b","Fill missing values","for c in ['price','km_driven','mileage']:\n    r[c] = r[c].fillna(r[c].median())\nr['transmission_type'] = r['transmission_type'].fillna(r['transmission_type'].mode()[0])\nprint(r.isna().sum().sum())","Result 0. Median beats mean for price because prices are skewed: a few luxury cars (Ferrari 39.5M) pull the mean up, the median is robust to outliers."],
+["Ex3 · Q6","Save to SQLite + SQL query","import sqlite3\ncon = sqlite3.connect('cars_dw.db')\nr.to_sql('cars', con, if_exists='replace', index=False)\nq = '''SELECT fuel_type, COUNT(*) AS nb_cars, AVG(price) AS avg_price\n       FROM cars GROUP BY fuel_type ORDER BY avg_price DESC'''\nprint(pd.read_sql(q, con))\ncon.close()","One row per fuel type (4), with count and average price, sorted from the highest."]];
+const TRAPS=[["Parentheses","(a==1) & (b==2). Without parentheses → error. Use &, |, not and/or."],["index_col=0","Forgetting it adds an 'Unnamed: 0' column and shape becomes 14 cols."],["errors='coerce'","Without it, to_numeric raises an error on '-' or 'on request'."],["Mixed dates","Use format='mixed' when the date column has text and datetime values."],["Order matters","Clean in order: types → missing → duplicates → text → business rules → save."],["Mean vs median","Skewed data (prices) → median. Say WHY: outliers."],["Left join","Keeps all LEFT rows. Unmatched → NaN. Missing key on the right = missing group."],["Fill after the rule","Replace invalid km with NaN FIRST, then fillna, otherwise bad values stay."]];
+const QUIZ=[["Which code counts distinct brands?",["df.brand.count()","df.brand.nunique()","df.brand.unique()","len(df.brand)"],1],
+["What does errors='coerce' do in to_numeric?",["Raises an error","Drops bad rows","Turns invalid values into NaN","Fills with 0"],2],
+["Which keeps all rows of the left table?",["how='inner'","how='left'","how='right'","how='cross'"],1],
+["Right filter for Petrol AND Automatic?",["df[df.f=='Petrol' and df.t=='Automatic']","df[(df.f=='Petrol') & (df.t=='Automatic')]","df[df.f=='Petrol' & df.t=='Automatic']","df.filter(...)"],1],
+["Why use the median to fill price?",["It is faster","It is robust to outliers","It is always bigger","It creates no NaN"],1],
+["Which method gives the weekday name?",["df.date.dt.day","df.date.dt.weekday_name","df.date.dt.day_name()","df.date.day_name()"],2],
+["Which removes duplicate rows?",["df.unique()","df.drop_duplicates()","df.dropna()","df.duplicated()"],1],
+["Which saves a DataFrame to SQLite?",["df.to_sqlite()","df.to_sql('t', con)","pd.save_sql(df)","con.write(df)"],1],
+["fillna with the most frequent value?",["df.c.mean()","df.c.mode()[0]","df.c.median()","df.c.max()"],1],
+["How do you get % per category?",["value_counts()","value_counts(normalize=True)*100","groupby().sum()","describe()"],1]];
+
+/* ---------- render ---------- */
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)};
+// cheat sheet
+const tabs=$('#tabs');Object.keys(CHEAT).forEach((k,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=k;b.setAttribute('aria-selected',i==0);b.onclick=()=>show(k);tabs.append(b)});
+function show(k){[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.textContent==k));
+ const t=document.createElement('table');t.className='ref';t.innerHTML='<tr><th>Code (click to copy)</th><th>What it does</th></tr>';
+ CHEAT[k].forEach(([c,d])=>{const r=t.insertRow();const a=r.insertCell(),b=r.insertCell();const code=document.createElement('code');code.textContent=c;code.style.cursor='pointer';code.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(c);toast('Copied ✓')};a.append(code);b.textContent=d});
+ $('#cheatbox').replaceChildren(t)}
+show(Object.keys(CHEAT)[0]);
+// exercises
+const done=store.get('done',{});
+function upd(){const n=EX.filter((_,i)=>done[i]).length,p=Math.round(n/EX.length*100);$('#pct').textContent=p+'%';$('#barfill').style.width=p+'%'}
+EX.forEach(([tag,q,code,ans],i)=>{const d=document.createElement('details');
+ const s=document.createElement('summary');s.innerHTML='<i></i><span></span><label class="check"><input type="checkbox" aria-label="done"> done</label>';
+ s.querySelector('i').textContent=tag;s.querySelector('span').textContent=q;
+ const cb=s.querySelector('input');cb.checked=!!done[i];cb.onclick=e=>{e.stopPropagation();done[i]=cb.checked;store.set('done',done);upd()};
+ const b=document.createElement('div');b.className='body';
+ const h=document.createElement('div');h.className='hint';h.textContent='Write it yourself first, then compare:';
+ const pre=document.createElement('pre');pre.textContent=code;
+ const a=document.createElement('div');a.className='ans';a.textContent='→ '+ans;a.style.whiteSpace='pre-line';
+ b.append(h,pre,a);d.append(s,b);$('#exlist').append(d)});upd();
+// traps
+TRAPS.forEach(([t,x],i)=>{const c=document.createElement('div');c.className='card '+(i%4==0?'c3':i%4==3?'c3':'c2');const h=document.createElement('h3'),p=document.createElement('p');h.textContent=t;p.textContent=x;c.append(h,p);$('#traplist').append(c)});
+// quiz
+let qi=0,score=0;
+function ask(){const box=$('#qbox');box.replaceChildren();
+ if(qi>=QUIZ.length){const h=document.createElement('div');h.className='q';h.textContent='Score: '+score+' / '+QUIZ.length+(score==QUIZ.length?' — perfect!':' — redo the ones you missed.');const b=document.createElement('button');b.className='btn';b.style.marginTop='18px';b.textContent='Restart';b.onclick=()=>{qi=0;score=0;ask()};box.append(h,b);return}
+ const [q,o,ok]=QUIZ[qi];const m=document.createElement('div');m.className='hint';m.textContent='Question '+(qi+1)+' / '+QUIZ.length;const h=document.createElement('div');h.className='q';h.textContent=q;box.append(m,h);
+ o.forEach((t,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{[...box.querySelectorAll('.opt')].forEach((x,k)=>{x.disabled=true;if(k==ok)x.classList.add('ok')});if(j==ok)score++;else b.classList.add('no');const n=document.createElement('button');n.className='btn';n.style.marginTop='16px';n.textContent='Next';n.onclick=()=>{qi++;ask()};box.append(n);n.focus()};box.append(b)})}
+ask();
+/* ---------- effects ---------- */
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,section h2').forEach(e=>{e.classList.add('rv');io.observe(e)});
+let raf=0;document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c||raf)return;raf=requestAnimationFrame(()=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');raf=0})},{passive:true});
+const words=['df = pd.read_csv("cars.csv", index_col=0)','df.groupby("brand")["price"].mean()','df.merge(o, on="brand", how="left")','df.to_sql("cars", con)'];
+let wi=0,ci=0,del=false;const T=$('#type');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){T.textContent=words[0]}else(function tick(){const w=words[wi];ci+=del?-1:1;T.textContent=w.slice(0,ci);let t=del?25:55;if(!del&&ci==w.length){del=true;t=1400}else if(del&&ci==0){del=false;wi=(wi+1)%words.length;t=300}setTimeout(tick,t)})();
+</script>
+</body>
+</html>

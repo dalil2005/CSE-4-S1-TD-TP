@@ -1,0 +1,2 @@
+# DESIGN.md — PW1 Pandas ETL Test Prep
+Theme: dark editorial terminal; mint accent (--acc) + blue (--acc2) on near-black. Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code). Level L2: scroll reveal, spotlight cards, marquee, typing hero, drifting gradient background. All colors are CSS variables in :root. Mobile breakpoint 700px, touch targets >= 44px, prefers-reduced-motion respected.
