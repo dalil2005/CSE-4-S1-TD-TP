@@ -1,0 +1,32 @@
+house_id,city,district,area_m2,rooms,floor,year_built,condition,heating_type,price,seller_type
+H1000,Paris,Rue de Rivoli,85,3,2,1995,Good,Gas,510000,Agency
+H1001,Lyon,Avenue Jean Jaurès,120,4,1,2005,New,Electric,720000,Individual
+H1002,Marseille,Boulevard Longchamp,65,2,3,1980,To renovate,Oil,195000,Individual
+H1003,Toulouse,Rue Alsace Lorraine,150,5,0,2010,Excellent,Gas,890000,Agency
+H1004,Bordeaux,Cours de l'Intendance,95,3,2,2000,Good,Gas,620000,Developer
+H1005,Nice,Promenade des Anglais,110,4,5,2015,New,Electric,1050000,Agency
+H1006,Nantes,Rue Crébillon,70,2,1,1975,To renovate,Wood,210000,Individual
+H1007,Strasbourg,Place Kléber,130,4,3,2008,Good,Gas,750000,Agency
+H1008,Montpellier,Rue de la Loge,88,3,2,1998,Good,Gas,480000,Individual
+H1009,Lille,Rue de Béthune,105,4,1,2002,Good,Gas,530000,Agency
+H1010,Paris,Avenue des Champs-Élysées,200,6,4,1950,Excellent,Gas,2450000,Developer
+H1011,Lyon,Rue de la République,78,2,3,1990,To renovate,Electric,340000,Individual
+H1012,Marseille,Rue Paradis,140,5,2,2012,New,Gas,980000,Agency
+H1013,Toulouse,Rue Saint-Rome,60,2,1,1968,To renovate,Oil,160000,Individual
+H1014,Bordeaux,Rue Sainte-Catherine,100,3,2,1999,Good,Gas,600000,Agency
+H1015,Nice,Avenue Jean Médecin,125,4,3,2018,New,Electric,1300000,Developer
+H1016,Nantes,Rue des Carmes,82,3,1,1985,Good,Wood,290000,Individual
+H1017,Strasbourg,Rue des Grandes Arcades,115,4,2,2004,Good,Gas,680000,Agency
+H1018,Montpellier,Place de la Comédie,72,2,4,1993,To renovate,Electric,380000,Individual
+H1019,Lille,Grand Place,135,5,3,2010,Excellent,Gas,850000,Agency
+H1020,Paris,Rue de Vaugirard,90,3,5,1970,Good,Gas,590000,Individual
+H1021,Lyon,Cours Vitton,160,5,2,2015,New,Gas,1150000,Developer
+H1022,Marseille,Rue de Rome,68,2,0,1988,To renovate,Oil,205000,Individual
+H1023,Toulouse,Boulevard de Strasbourg,145,5,1,2013,New,Electric,1020000,Agency
+H1024,Bordeaux,Rue Notre-Dame,55,1,2,1960,To renovate,Wood,145000,Individual
+H1025,Nice,Rue Masséna,118,4,4,2007,Good,Gas,780000,Agency
+H1026,Nantes,Rue de la Marne,92,3,1,1997,Good,Gas,495000,Individual
+H1027,Strasbourg,Avenue de la Forêt Noire,128,4,2,2006,Good,Electric,730000,Agency
+H1028,Montpellier,Rue du Bras de Fer,75,2,3,1994,To renovate,Oil,360000,Individual
+H1029,Lille,Rue Faidherbe,142,5,0,2011,Excellent,Gas,920000,Developer
+H1030,Paris,Boulevard Saint-Germain,155,5,3,1955,Excellent,Gas,1850000,Agency

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PW — Practice Test: ETL with Pandas</title>
+<style>
+  :root {
+    --accent:#1976d2; --border:#d0d0d0; --bg-soft:#f7f9fc;
+    --text:#1f1f1f; --muted:#666;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);line-height:1.65;background:#fff;}
+  .page{max-width:900px;margin:0 auto;padding:45px 50px 80px;}
+  header{border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:30px;}
+  header h1{margin:0 0 6px;font-size:26px;color:#0d47a1;}
+  header p{margin:0;color:var(--muted);font-size:14px;}
+  .meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:14px;font-size:13.5px;color:var(--muted);}
+  .meta span strong{color:var(--text);}
+  h2{font-size:20px;color:#0d47a1;margin:38px 0 10px;padding:8px 14px;background:var(--bg-soft);border-left:5px solid var(--accent);border-radius:4px;}
+  h3{font-size:15.5px;margin:24px 0 8px;color:#333;}
+  .objective{font-style:italic;color:var(--muted);font-size:14px;margin-bottom:16px;}
+  .file{display:inline-block;background:#e3f2fd;color:#0d47a1;font-family:Consolas,monospace;font-size:13px;padding:2px 10px;border-radius:4px;margin-bottom:18px;}
+  ol.q{padding-left:24px;}
+  ol.q > li{margin-bottom:18px;padding-left:6px;}
+  ol.q > li::marker{font-weight:700;color:var(--accent);}
+  ul.sub{margin:6px 0 0;padding-left:22px;}
+  ul.sub li{margin:4px 0;}
+  code{font-family:Consolas,monospace;background:#f2f2f2;border:1px solid #e0e0e0;border-radius:3px;padding:1px 5px;font-size:13px;color:#c7254e;}
+  .answer-box{border:1px dashed var(--border);border-radius:6px;height:60px;margin-top:8px;background:#fcfcfc;}
+  table.answers{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px;}
+  table.answers th,table.answers td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top;}
+  table.answers th{background:#eef4fb;color:#0d47a1;font-weight:600;}
+  table.answers td:last-child{width:55%;color:#aaa;}
+  .section-title{margin-top:50px;font-size:22px;text-align:center;border-top:2px solid var(--accent);padding-top:20px;color:#0d47a1;}
+  footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:12.5px;}
+  @media print{
+    body{font-size:12px;}
+    .page{padding:15px 25px;max-width:100%;}
+    h2{page-break-after:avoid;}
+    ol.q > li{page-break-inside:avoid;}
+    .answer-box{background:#fff;}
+    table.answers{page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>PW — Practice Test: ETL Process with Pandas</h1>
+  <p>Parts 1 &amp; 2 — Complete Test (Exercises 1, 2, 3)</p>
+  <div class="meta">
+    <span><strong>Module:</strong> Business Intelligence</span>
+    <span><strong>Duration:</strong> 120 minutes</span>
+    <span><strong>Total:</strong> 60 points</span>
+  </div>
+</header>
+
+<!-- ================= EXERCISE 1 ================= -->
+<h2>Exercise 1: Exploring the Real Estate Market</h2>
+<p class="objective">
+  Objective: Practice loading, filtering, grouping and joining house data with Pandas.
+</p>
+<span class="file">📎 File needed: houses.csv</span>
+
+<ol class="q">
+  <li>
+    Load the file <code>houses.csv</code>. Display the dimensions of the dataset
+    and the type of each column.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    How many different cities are there in the dataset? Then display the
+    percentage of houses for each <code>heating_type</code>, rounded to 2 decimals.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Display the <code>house_id</code>, <code>area_m2</code>, <code>rooms</code> and <code>price</code>
+    of the houses with:
+    <ul class="sub">
+      <li><code>condition = 'New'</code></li>
+      <li><code>heating_type = 'Gas'</code></li>
+      <li><code>area_m2 &gt; 120</code></li>
+    </ul>
+    How many houses match these conditions?
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Create a new column <code>price_per_m2 = price / area_m2</code>.
+    Display the 5 houses with the highest <code>price_per_m2</code>, showing only
+    <code>house_id</code>, <code>area_m2</code>, <code>price</code> and <code>price_per_m2</code>.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    For each <code>seller_type</code>, compute the average price, the
+    maximum price and the number of houses. Sort the result
+    from the highest to the lowest average price.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Display the cities whose average <code>area_m2</code> is higher than the average
+    <code>area_m2</code> of all the houses, sorted from the highest to the lowest.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Create a small DataFrame <code>df_region</code> with the region of the following cities:
+    <ul class="sub">
+      <li>Paris → Île-de-France</li>
+      <li>Lyon → Auvergne-Rhône-Alpes</li>
+      <li>Marseille → Provence-Alpes-Côte d'Azur</li>
+      <li>Toulouse → Occitanie</li>
+      <li>Bordeaux → Nouvelle-Aquitaine</li>
+      <li>Nice → Provence-Alpes-Côte d'Azur</li>
+    </ul>
+    <strong>a.</strong> Join it with the main dataset using a left join on
+    <code>city</code>. How many houses have no region?
+    <div class="answer-box" style="height:45px;"></div>
+    <strong>b.</strong> Compute the average price per region, sorted in descending
+    order. Why do some regions appear with a very small number of houses?
+    <div class="answer-box" style="height:70px;"></div>
+  </li>
+</ol>
+
+<!-- ================= EXERCISE 2 ================= -->
+<h2>Exercise 2: Analyzing E-Commerce Orders</h2>
+<p class="objective">
+  Objective: Practice working with dates, creating new indicators, and summarizing
+  real-world sales data with Pandas.
+</p>
+<span class="file">📎 File needed: orders.csv</span>
+
+<ol class="q">
+  <li>
+    Load the file <code>orders.csv</code> and display 5 random rows.
+    Using <code>info()</code>, find the column that does not have the correct type.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Convert the column <code>order_date</code> to a datetime type, then create
+    two new columns: <code>year</code> and <code>month_name</code> (the name of the month).
+    Display the number of orders per month: which month has the fewest orders?
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Create a column
+    <code>revenue = quantity * unit_price * (1 - discount_pct/100) - shipping_cost</code>.
+    Display the 5 orders with the lowest revenue, showing only
+    <code>order_id</code>, <code>country</code>, <code>category</code> and <code>revenue</code>.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    How many orders come from France, Spain or Italy and were made on a
+    Mobile or a Tablet?
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Create a pivot table with the total revenue (<code>revenue</code>) per
+    category (rows) and year (columns). Add a column
+    <code>growth = revenue of 2021 − revenue of 2020</code>, then sort the table by growth:
+    which category grew the most, and which categories decreased?
+    <div class="answer-box"></div>
+  </li>
+</ol>
+
+<!-- ================= EXERCISE 3 ================= -->
+<h2>Exercise 3: Cleaning and Loading E-Commerce Data</h2>
+<p class="objective">
+  Objective: Practice the Transform and Load steps of ETL: cleaning dirty data, then
+  saving it into a database.
+</p>
+<span class="file">📎 File needed: orders_raw.csv</span>
+
+<ol class="q">
+  <li>
+    Load the file <code>orders_raw.csv</code>. Display the number of missing values
+    in each column. Which column should be numeric but is stored as text?
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Convert <code>unit_price</code> to numbers with <code>pd.to_numeric()</code>.
+    Display the values that could not be converted: how many are there?
+    Keep them as NaN (do not remove these rows).
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    How many duplicate rows are there in the dataset? Remove them.
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Display the different values of <code>device_type</code>: what is the problem?
+    Clean the column so that each device type is written in one single way
+    (for example, all in lowercase). How many device types remain?
+    <div class="answer-box"></div>
+  </li>
+  <li>
+    Wrong values and missing values:
+    <ul class="sub">
+      <li>
+        <strong>a.</strong> Business rule: <code>quantity</code> must be positive.
+        How many rows break this rule? Replace these values with NaN.
+        <div class="answer-box" style="height:45px;"></div>
+      </li>
+      <li>
+        <strong>b.</strong> Fill the missing values: use the median for
+        <code>unit_price</code>, <code>quantity</code> and <code>shipping_cost</code>, and
+        the most frequent value for <code>device_type</code>.
+        Check that no missing value remains.
+        Why is the median a better choice than the mean for <code>unit_price</code>?
+        <div class="answer-box" style="height:70px;"></div>
+      </li>
+    </ul>
+  </li>
+  <li>
+    Save the clean data into a SQLite database <code>orders_dw.db</code>, in a table named
+    <code>orders</code>. Then, with a SQL query and <code>pd.read_sql()</code>, display
+    the number of orders and the average revenue for each <code>device_type</code>,
+    sorted from the highest to the lowest average revenue.
+    <div class="answer-box" style="height:80px;"></div>
+  </li>
+</ol>
+
+<!-- ================= ANSWER SHEET ================= -->
+<h2 class="section-title">✏️ Answer Sheet</h2>
+<p style="text-align:center;color:#666;font-size:13.5px;">
+  Fill in your answers below.
+</p>
+
+<h3>Exercise 1 — Real Estate Market</h3>
+<table class="answers">
+  <thead><tr><th>Question</th><th>Your answer</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Q1</strong> — Dimensions (rows, cols)</td><td></td></tr>
+    <tr><td><strong>Q2</strong> — Number of different cities</td><td></td></tr>
+    <tr><td><strong>Q2</strong> — Percentage per <code>heating_type</code></td><td></td></tr>
+    <tr><td><strong>Q3</strong> — Number of matching houses</td><td></td></tr>
+    <tr><td><strong>Q4</strong> — 5 highest <code>price_per_m2</code> (house_ids)</td><td></td></tr>
+    <tr><td><strong>Q5</strong> — <code>seller_type</code> ranking by avg price</td><td></td></tr>
+    <tr><td><strong>Q6</strong> — Cities above global avg area</td><td></td></tr>
+    <tr><td><strong>Q7a</strong> — Houses with no region</td><td></td></tr>
+    <tr><td><strong>Q7b</strong> — Avg price per region + explanation</td><td></td></tr>
+  </tbody>
+</table>
+
+<h3>Exercise 2 — E-Commerce Orders</h3>
+<table class="answers">
+  <thead><tr><th>Question</th><th>Your answer</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Q1</strong> — Column with wrong type</td><td></td></tr>
+    <tr><td><strong>Q2</strong> — Month with fewest orders</td><td></td></tr>
+    <tr><td><strong>Q3</strong> — 5 lowest revenue orders</td><td></td></tr>
+    <tr><td><strong>Q4</strong> — Number of matching orders</td><td></td></tr>
+    <tr><td><strong>Q5</strong> — Pivot table + growth analysis</td><td></td></tr>
+  </tbody>
+</table>
+
+<h3>Exercise 3 — Cleaning and Loading</h3>
+<table class="answers">
+  <thead><tr><th>Question</th><th>Your answer</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Q1</strong> — Missing values per column + wrong-type column</td><td></td></tr>
+    <tr><td><strong>Q2</strong> — Invalid <code>unit_price</code> values count</td><td></td></tr>
+    <tr><td><strong>Q3</strong> — Number of duplicate rows</td><td></td></tr>
+    <tr><td><strong>Q4</strong> — Distinct device types after cleaning</td><td></td></tr>
+    <tr><td><strong>Q5a</strong> — Rows breaking the quantity rule</td><td></td></tr>
+    <tr><td><strong>Q5b</strong> — Remaining missing values + median vs mean</td><td></td></tr>
+    <tr><td><strong>Q6</strong> — SQL query result (device_type, count, avg revenue)</td><td></td></tr>
+  </tbody>
+</table>
+
+<footer>
+  PW — Practice Test · ETL Process with Pandas · Business Intelligence
+</footer>
+
+</div>
+</body>
+</html>

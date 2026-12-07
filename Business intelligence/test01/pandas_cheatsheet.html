@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pandas Cheat Sheet — ETL</title>
+<style>
+  :root {
+    --jp-bg:#fff; --jp-text:#1f1f1f; --jp-border:#e0e0e0;
+    --jp-code-bg:#f7f7f7; --jp-code-border:#d0d0d0;
+    --jp-accent:#1976d2; --jp-header-bg:#f5f5f5;
+    --jp-table-head:#eee; --jp-table-alt:#fafafa;
+    --jp-warn-bg:#fff8e1; --jp-warn-border:#ffcc80;
+    --jp-tip-bg:#e8f5e9; --jp-tip-border:#a5d6a7;
+    --jp-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --jp-mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;padding:0;background:var(--jp-bg);color:var(--jp-text);font-family:var(--jp-font);font-size:15px;line-height:1.7;}
+  .jp-Notebook{max-width:980px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:32px;font-weight:700;margin:0 0 6px;padding-bottom:12px;border-bottom:3px solid var(--jp-accent);color:#0d47a1;}
+  h2{font-size:22px;font-weight:700;margin:38px 0 12px;padding:8px 12px;background:var(--jp-header-bg);border-right:5px solid var(--jp-accent);border-radius:4px;color:#0d47a1;}
+  h3{font-size:17px;font-weight:600;margin:22px 0 8px;color:#333;}
+  .subtitle{color:#666;font-size:14px;margin-bottom:30px;}
+  p{margin:8px 0;}
+  ul,ol{margin:8px 0;padding-right:26px;}
+  li{margin:4px 0;}
+  code.inline{font-family:var(--jp-mono);background:var(--jp-code-bg);border:1px solid var(--jp-code-border);border-radius:3px;padding:1px 5px;font-size:13px;color:#c7254e;}
+  table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-size:14px;border:1px solid var(--jp-border);border-radius:4px;overflow:hidden;}
+  thead th{background:var(--jp-table-head);font-weight:700;text-align:right;padding:9px 12px;border-bottom:2px solid var(--jp-border);}
+  tbody td{padding:8px 12px;border-bottom:1px solid var(--jp-border);text-align:right;vertical-align:top;}
+  tbody tr:nth-child(even) td{background:var(--jp-table-alt);}
+  tbody tr:hover td{background:#e3f2fd;}
+  td code{font-family:var(--jp-mono);background:var(--jp-code-bg);border:1px solid var(--jp-code-border);border-radius:3px;padding:1px 5px;font-size:12.5px;color:#c7254e;white-space:nowrap;}
+  pre{background:var(--jp-code-bg);border:1px solid var(--jp-code-border);border-right:4px solid var(--jp-accent);border-radius:4px;padding:14px 18px;overflow-x:auto;font-family:var(--jp-mono);font-size:13.5px;line-height:1.55;direction:ltr;text-align:left;margin:10px 0 18px;}
+  pre code{background:none;border:none;padding:0;color:#1f1f1f;}
+  .box{border-radius:6px;padding:12px 16px;margin:14px 0;font-size:14.5px;}
+  .box-warn{background:var(--jp-warn-bg);border:1px solid var(--jp-warn-border);border-right:5px solid #fb8c00;}
+  .box-tip{background:var(--jp-tip-bg);border:1px solid var(--jp-tip-border);border-right:5px solid #43a047;}
+  .box-title{font-weight:700;margin-bottom:4px;display:block;}
+  .badge{display:inline-block;background:var(--jp-accent);color:#fff;font-size:12px;font-weight:600;padding:2px 10px;border-radius:12px;margin-left:8px;vertical-align:middle;}
+  .etl-flow{display:flex;gap:10px;margin:16px 0 24px;flex-wrap:wrap;}
+  .etl-step{flex:1;min-width:200px;background:#f5f9ff;border:2px solid #bbdefb;border-radius:8px;padding:14px;text-align:center;}
+  .etl-step h4{margin:0 0 6px;color:#0d47a1;font-size:16px;}
+  .etl-step p{font-size:13px;color:#444;margin:0;}
+  .toc{background:#f8f9fa;border:1px solid var(--jp-border);border-radius:6px;padding:16px 22px;margin:20px 0 30px;}
+  .toc h3{margin:0 0 10px;}
+  .toc ol{margin:0;padding-right:22px;column-count:2;column-gap:40px;}
+  .toc a{color:var(--jp-accent);text-decoration:none;font-size:14px;}
+  .toc a:hover{text-decoration:underline;}
+  .checklist{list-style:none;padding-right:0;}
+  .checklist li::before{content:"☐";margin-left:8px;color:var(--jp-accent);font-weight:700;}
+  footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--jp-border);text-align:center;color:#888;font-size:13px;}
+  @media print{body{font-size:12px;}.jp-Notebook{padding:0;max-width:100%;}h2{page-break-after:avoid;}pre,table{page-break-inside:avoid;}}
+  @media(max-width:640px){.jp-Notebook{padding:20px 12px 60px;}h1{font-size:24px;}h2{font-size:18px;}.toc ol{column-count:1;}table{font-size:12.5px;}}
+</style>
+</head>
+<body>
+<div class="jp-Notebook">
+
+<h1>🐼 Pandas Cheat Sheet — ETL</h1>
+<p class="subtitle">ملخص شامل لقوانين Pandas مع شرح مبسط — بأسلوب Jupyter Notebook</p>
+
+<div class="box box-tip">
+<span class="box-title">📌 القاعدتان الذهبيتان</span>
+<strong>1.</strong> بدون إسناد = لا تغيير: معظم الدوال ترجع جدولاً جديداً. لحفظ التغيير اكتب <code class="inline">df = df.drop(...)</code> أو <code class="inline">df['c'] = df['c'].fillna(...)</code>.<br>
+<strong>2.</strong> افحص قبل أن تحذف أو تقسم: تحقق من الأصفار و NaN والقيم السالبة قبل العمليات الحساسة.
+</div>
+
+<div class="toc">
+<h3>📑 الفهرس</h3>
+<ol>
+<li><a href="#s1">تحميل البيانات</a></li>
+<li><a href="#s2">نظرة أولى</a></li>
+<li><a href="#s3">الإحصاءات</a></li>
+<li><a href="#s4">اختيار الأعمدة والصفوف</a></li>
+<li><a href="#s5">الفلترة بشروط</a></li>
+<li><a href="#s6">إنشاء/تعديل الأعمدة</a></li>
+<li><a href="#s7">الترتيب</a></li>
+<li><a href="#s8">التجميع groupby</a></li>
+<li><a href="#s9">جدول Pivot</a></li>
+<li><a href="#s10">الربط والتكديس</a></li>
+<li><a href="#s11">التواريخ</a></li>
+<li><a href="#s12">تنظيف الأنواع</a></li>
+<li><a href="#s13">القيم المفقودة</a></li>
+<li><a href="#s14">التكرارات</a></li>
+<li><a href="#s15">تنظيف النصوص</a></li>
+<li><a href="#s16">قواعد العمل</a></li>
+<li><a href="#s17">التطبيع</a></li>
+<li><a href="#s18">الحفظ Load</a></li>
+</ol>
+</div>
+
+<h2 id="s1"><span class="badge">1</span>تحميل البيانات (Extract)</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>pd.read_csv('file.csv')</code></td><td>قراءة ملف CSV</td></tr>
+<tr><td><code>pd.read_excel('file.xlsx')</code></td><td>قراءة ملف Excel</td></tr>
+<tr><td><code>pd.read_json('file.json')</code></td><td>قراءة ملف JSON</td></tr>
+<tr><td><code>index_col=0</code></td><td>استخدام العمود الأول كفهرس</td></tr>
+<tr><td><code>usecols=['a','b']</code></td><td>قراءة أعمدة محددة فقط</td></tr>
+</tbody>
+</table>
+<pre><code>import pandas as pd
+df = pd.read_csv('cars.csv', index_col=0)
+df.head(3)</code></pre>
+
+<h2 id="s2"><span class="badge">2</span>نظرة أولى على البيانات</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.shape</code></td><td>(عدد الصفوف، عدد الأعمدة) — بدون أقواس</td></tr>
+<tr><td><code>df.head(n)</code></td><td>أول n صفوف (افتراضي 5)</td></tr>
+<tr><td><code>df.tail(n)</code></td><td>آخر n صفوف</td></tr>
+<tr><td><code>df.sample(n)</code></td><td>n صفوف عشوائية</td></tr>
+<tr><td><code>df.columns</code></td><td>أسماء الأعمدة</td></tr>
+<tr><td><code>df.dtypes</code></td><td>نوع كل عمود</td></tr>
+<tr><td><code>df.info()</code></td><td>نظرة شاملة: أعمدة، أنواع، قيم غير فارغة</td></tr>
+</tbody>
+</table>
+<p><strong>الأنواع الشائعة:</strong> <code class="inline">int64</code> (صحيح)، <code class="inline">float64</code> (عشري)، <code class="inline">object/str</code> (نص)، <code class="inline">datetime64</code> (تاريخ)، <code class="inline">bool</code> (منطقي).</p>
+
+<h2 id="s3"><span class="badge">3</span>الإحصاءات</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.describe()</code></td><td>ملخص إحصائي (count, mean, std, min, max, quartiles)</td></tr>
+<tr><td><code>df['c'].mean()</code></td><td>المتوسط</td></tr>
+<tr><td><code>df['c'].median()</code></td><td>الوسيط</td></tr>
+<tr><td><code>df['c'].min() / .max()</code></td><td>الأدنى / الأعلى</td></tr>
+<tr><td><code>df['c'].sum()</code></td><td>المجموع</td></tr>
+<tr><td><code>df['c'].std()</code></td><td>الانحراف المعياري</td></tr>
+<tr><td><code>df['c'].value_counts()</code></td><td>تكرار كل قيمة</td></tr>
+<tr><td><code>df['c'].value_counts(normalize=True)</code></td><td>النسب (0-1)</td></tr>
+<tr><td><code>df['c'].unique()</code></td><td>القيم المختلفة</td></tr>
+<tr><td><code>df['c'].nunique()</code></td><td>عدد القيم المختلفة</td></tr>
+</tbody>
+</table>
+
+<h2 id="s4"><span class="badge">4</span>اختيار الأعمدة والصفوف</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df['c']</code></td><td>عمود واحد → Series</td></tr>
+<tr><td><code>df[['c1','c2']]</code></td><td>عدة أعمدة → DataFrame</td></tr>
+<tr><td><code>df.iloc[i]</code></td><td>الصف رقم i (بالموقع)</td></tr>
+<tr><td><code>df.iloc[a:b]</code></td><td>الصفوف a إلى b-1</td></tr>
+<tr><td><code>df.loc[condition]</code></td><td>الصفوف التي الشرط فيها True</td></tr>
+<tr><td><code>df.loc[condition, ['c1','c2']]</code></td><td>صفوف الشرط + أعمدة محددة</td></tr>
+</tbody>
+</table>
+
+<h2 id="s5"><span class="badge">5</span>الفلترة بشروط</h2>
+<table>
+<thead><tr><th>المعامل</th><th>المعنى</th></tr></thead>
+<tbody>
+<tr><td><code>== != &gt; &gt;= &lt; &lt;=</code></td><td>مقارنة</td></tr>
+<tr><td><code>&amp;</code></td><td>AND (و) — ضع كل شرط بين قوسين</td></tr>
+<tr><td><code>|</code></td><td>OR (أو)</td></tr>
+<tr><td><code>~</code></td><td>NOT (ليس)</td></tr>
+<tr><td><code>.isin([...])</code></td><td>القيمة موجودة في قائمة</td></tr>
+</tbody>
+</table>
+<pre><code>df.loc[(df['fuel']=='Diesel') &amp; (df['trans']=='Automatic')]
+df.loc[df['brand'].isin(['BMW','Audi'])]
+(df['price'] &gt; 1000000).sum()   # عدد الصفوف المحققة للشرط</code></pre>
+
+<h2 id="s6"><span class="badge">6</span>إنشاء / تعديل الأعمدة</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df['new'] = ...</code></td><td>إنشاء عمود جديد</td></tr>
+<tr><td><code>df.rename(columns={'old':'new'})</code></td><td>إعادة تسمية</td></tr>
+<tr><td><code>df.drop(columns=['c'])</code></td><td>حذف عمود</td></tr>
+<tr><td><code>df.loc[cond, 'c'] = value</code></td><td>تعديل قيمة في صفوف الشرط فقط</td></tr>
+</tbody>
+</table>
+<div class="box box-warn"><span class="box-title">⚠️ تنبيه</span>بدون إسناد لا يُحفظ التغيير! اكتب <code class="inline">df = df.drop(...)</code>.</div>
+
+<h2 id="s7"><span class="badge">7</span>الترتيب</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.sort_values(by='c')</code></td><td>ترتيب تصاعدي</td></tr>
+<tr><td><code>ascending=False</code></td><td>ترتيب تنازلي</td></tr>
+<tr><td><code>df.sort_values(by=['a','b'], ascending=[True,False])</code></td><td>ترتيب متعدد</td></tr>
+<tr><td><code>df.nlargest(n, 'c')</code></td><td>أكبر n قيمة</td></tr>
+</tbody>
+</table>
+
+<h2 id="s8"><span class="badge">8</span>التجميع (groupby)</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.groupby('g')['c'].mean()</code></td><td>متوسط c لكل مجموعة g</td></tr>
+<tr><td><code>.sum() / .min() / .max() / .median()</code></td><td>مجموع / أدنى / أعلى / وسيط</td></tr>
+<tr><td><code>.size()</code></td><td>عدد الصفوف (بما فيها الفارغة)</td></tr>
+<tr><td><code>.count()</code></td><td>عدد القيم غير الفارغة</td></tr>
+<tr><td><code>df.groupby(['a','b'])</code></td><td>تجميع بأكثر من عمود</td></tr>
+<tr><td><code>.agg({'c':['mean','max']})</code></td><td>عدة ملخصات دفعة واحدة</td></tr>
+<tr><td><code>numeric_only=True</code></td><td>تجاهل الأعمدة النصية</td></tr>
+<tr><td><code>.reset_index()</code></td><td>تحويل النتيجة إلى DataFrame</td></tr>
+</tbody>
+</table>
+<pre><code>avg = df.groupby('brand')['price'].mean()
+avg.sort_values(ascending=False).head(5)</code></pre>
+
+<h2 id="s9"><span class="badge">9</span>جدول Pivot</h2>
+<table>
+<thead><tr><th>المعامل</th><th>المعنى</th></tr></thead>
+<tbody>
+<tr><td><code>values</code></td><td>العمود المراد تلخيصه</td></tr>
+<tr><td><code>index</code></td><td>قيمه تصبح الصفوف</td></tr>
+<tr><td><code>columns</code></td><td>قيمه تصبح الأعمدة</td></tr>
+<tr><td><code>aggfunc</code></td><td>'mean', 'sum', 'count', 'max'...</td></tr>
+<tr><td><code>fill_value</code></td><td>قيمة للخلايا الفارغة</td></tr>
+</tbody>
+</table>
+<pre><code>pd.pivot_table(df, values='price', index='brand',
+               columns='fuel_type', aggfunc='mean')</code></pre>
+<h2 id="s10"><span class="badge">10</span>الربط والتكديس</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>pd.merge(a, b, on='key', how='inner')</code></td><td>ربط بمفتاح مشترك (JOIN)</td></tr>
+<tr><td><code>how='left'</code></td><td>كل صفوف الأيسر (+NaN)</td></tr>
+<tr><td><code>how='right'</code></td><td>كل صفوف الأيمن</td></tr>
+<tr><td><code>how='outer'</code></td><td>كل الصفوف من الجدولين</td></tr>
+<tr><td><code>left_on / right_on</code></td><td>عندما يختلف اسم المفتاح</td></tr>
+<tr><td><code>pd.concat([a,b], axis=0)</code></td><td>واحد تحت الآخر (صفوف)</td></tr>
+<tr><td><code>pd.concat([a,b], axis=1)</code></td><td>جنباً إلى جنب (أعمدة)</td></tr>
+<tr><td><code>ignore_index=True</code></td><td>إعادة ترقيم الصفوف</td></tr>
+</tbody>
+</table>
+
+<h2 id="s11"><span class="badge">11</span>التواريخ</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>pd.to_datetime(col)</code></td><td>تحويل النص إلى تاريخ</td></tr>
+<tr><td><code>errors='coerce'</code></td><td>القيم غير الصالحة → NaT</td></tr>
+<tr><td><code>col.dt.year / .month / .day</code></td><td>السنة / الشهر / اليوم</td></tr>
+<tr><td><code>col.dt.day_name()</code></td><td>اسم اليوم</td></tr>
+</tbody>
+</table>
+<pre><code>sales['date'] = pd.to_datetime(sales['date'])
+sales['year'] = sales['date'].dt.year</code></pre>
+
+<h2 id="s12"><span class="badge">12</span>تنظيف الأنواع</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>pd.to_numeric(col, errors='coerce')</code></td><td>تحويل إلى رقم، غير الصالح → NaN</td></tr>
+<tr><td><code>col.astype(float)</code></td><td>تغيير النوع (float يقبل NaN، int لا)</td></tr>
+<tr><td><code>col.notna()</code></td><td>True للقيم غير الفارغة</td></tr>
+<tr><td><code>col.isna()</code></td><td>True للقيم الفارغة</td></tr>
+</tbody>
+</table>
+<div class="box box-warn"><span class="box-title">⚠️ تنبيه</span>لا تستخدم <code class="inline">str.isnumeric()</code> لأن <code class="inline">'12.5'.isnumeric()</code> = False، فالأرقام العشرية الصحيحة ستُعتبر غير صالحة.</div>
+
+<h2 id="s13"><span class="badge">13</span>القيم المفقودة</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.isna().sum()</code></td><td>عدد NaN في كل عمود</td></tr>
+<tr><td><code>df.dropna()</code></td><td>حذف الصفوف التي فيها NaN</td></tr>
+<tr><td><code>df.dropna(subset=['c'])</code></td><td>حذف حسب عمود معين</td></tr>
+<tr><td><code>how='all'</code></td><td>حذف فقط إذا كل القيم NaN</td></tr>
+<tr><td><code>df.fillna(value)</code></td><td>تعبئة NaN بقيمة</td></tr>
+<tr><td><code>df['c'].median()</code> → fillna</td><td>تعبئة بالوسيط</td></tr>
+<tr><td><code>df['c'].mode()[0]</code></td><td>المنوال (الأكثر تكراراً)</td></tr>
+<tr><td><code>ffill()</code></td><td>نسخ القيمة السابقة للأسفل</td></tr>
+<tr><td><code>bfill()</code></td><td>نسخ القيمة التالية للأعلى</td></tr>
+</tbody>
+</table>
+<h3>اختيار قيمة التعبئة</h3>
+<ul>
+<li>رقمي بدون قيم متطرفة → <strong>المتوسط</strong></li>
+<li>رقمي مع قيم متطرفة → <strong>الوسيط</strong></li>
+<li>نص / فئة → <strong>المنوال</strong> أو <code class="inline">'Unknown'</code></li>
+<li>مرتب زمنياً → <strong>ffill / bfill</strong></li>
+</ul>
+
+<h2 id="s14"><span class="badge">14</span>التكرارات</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.duplicated().sum()</code></td><td>عدد الصفوف المكررة</td></tr>
+<tr><td><code>df.duplicated(subset=['id'])</code></td><td>فحص التكرار حسب أعمدة</td></tr>
+<tr><td><code>df.drop_duplicates()</code></td><td>حذف التكرارات</td></tr>
+<tr><td><code>keep=False</code></td><td>عرض كل النسخ</td></tr>
+<tr><td><code>keep='last'</code></td><td>الاحتفاظ بآخر نسخة</td></tr>
+</tbody>
+</table>
+
+<h2 id="s15"><span class="badge">15</span>تنظيف النصوص</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>col.str.strip()</code></td><td>إزالة المسافات من الطرفين</td></tr>
+<tr><td><code>col.str.lower()</code></td><td>حروف صغيرة</td></tr>
+<tr><td><code>col.str.upper()</code></td><td>حروف كبيرة</td></tr>
+<tr><td><code>col.str.title()</code></td><td>أول حرف كبير لكل كلمة</td></tr>
+<tr><td><code>col.str.replace('a','b')</code></td><td>استبدال نص</td></tr>
+<tr><td><code>col.str.contains('x')</code></td><td>هل يحتوي على نص (True/False)</td></tr>
+<tr><td><code>col.replace({'old':'new'})</code></td><td>استبدال قيم كاملة بقاموس</td></tr>
+</tbody>
+</table>
+<pre><code>df['city'] = df['city'].str.strip().str.lower()</code></pre>
+<div class="box box-warn"><span class="box-title">⚠️ تنبيه</span><code class="inline">'unknown'</code> و <code class="inline">'?'</code> و <code class="inline">'N/A'</code> و <code class="inline">0</code> هي قيم مفقودة خفية لا يحسبها <code class="inline">isna()</code>.</div>
+
+<h2 id="s16"><span class="badge">16</span>قواعد العمل والأعمدة المشتقة</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df['c'] = df['a'] / df['b']</code></td><td>عمود مشتق</td></tr>
+<tr><td><code>df[df['c'] &lt;= 0]</code></td><td>إيجاد الصفوف المخالفة</td></tr>
+<tr><td><code>df = df[~bad]</code></td><td>حذف الصفوف المخالفة</td></tr>
+<tr><td><code>df.loc[cond, 'c'] = np.nan</code></td><td>تصحيح المخالف إلى مفقود</td></tr>
+</tbody>
+</table>
+
+<h2 id="s17"><span class="badge">17</span>التطبيع (اختياري)</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>MinMaxScaler().fit_transform(df[['c']])</code></td><td>قيم بين 0 و1</td></tr>
+<tr><td><code>StandardScaler().fit_transform(df[['c']])</code></td><td>متوسط 0، انحراف 1</td></tr>
+<tr><td><code>.ravel()</code></td><td>تحويل 2D → 1D</td></tr>
+</tbody>
+</table>
+<pre><code>from sklearn.preprocessing import MinMaxScaler
+df['c_scaled'] = MinMaxScaler().fit_transform(df[['c']]).ravel()</code></pre>
+
+<h2 id="s18"><span class="badge">18</span>الحفظ (Load)</h2>
+<table>
+<thead><tr><th>الأمر</th><th>الشرح</th></tr></thead>
+<tbody>
+<tr><td><code>df.to_csv('f.csv', index=False)</code></td><td>حفظ CSV بدون أرقام الصفوف</td></tr>
+<tr><td><code>df.to_excel('f.xlsx', index=False)</code></td><td>حفظ Excel</td></tr>
+<tr><td><code>df.to_sql('t', conn, if_exists='replace', index=False)</code></td><td>حفظ في SQL</td></tr>
+<tr><td><code>pd.read_sql('SELECT ...', conn)</code></td><td>قراءة من SQL</td></tr>
+<tr><td><code>sqlite3.connect('db.db')</code></td><td>فتح/إنشاء قاعدة SQLite</td></tr>
+</tbody>
+</table>
+<pre><code>import sqlite3
+conn = sqlite3.connect('sales_dw.db')
+df.to_sql('sales', conn, if_exists='replace', index=False)
+conn.close()</code></pre>
+
+<h2><span class="badge">🔄</span>دورة ETL الكاملة</h2>
+<div class="etl-flow">
+<div class="etl-step"><h4>EXTRACT</h4><p>read_csv / read_excel</p></div>
+<div class="etl-step"><h4>TRANSFORM</h4><p>أنواع → مفقودة → تكرارات → نصوص → قواعد → أعمدة مشتقة</p></div>
+<div class="etl-step"><h4>LOAD</h4><p>to_csv / to_excel / to_sql</p></div>
+</div>
+
+<h2><span class="badge">⚡</span>أوامر سريعة</h2>
+<pre><code># تحميل
+df = pd.read_csv('f.csv', index_col=0)
+
+# فحص
+df.shape; df.info(); df.head(); df.isna().sum()
+
+# فلترة
+df.loc[(df['a']&gt;0) &amp; (df['b']=='x'), ['a','b']]
+
+# تجميع
+df.groupby('g')['c'].mean().sort_values(ascending=False)
+
+# تنظيف
+df['c'] = pd.to_numeric(df['c'], errors='coerce')
+df['c'] = df['c'].fillna(df['c'].median())
+df = df.drop_duplicates()
+df['city'] = df['city'].str.strip().str.lower()
+
+# حفظ
+df.to_csv('clean.csv', index=False)</code></pre>
+
+<h2><span class="badge">✅</span>قائمة تحقق ETL</h2>
+<ul class="checklist">
+<li>حمّلت البيانات وفحصت <code class="inline">shape</code> و <code class="inline">info</code></li>
+<li>أصلحت الأنواع (<code class="inline">to_numeric</code>, <code class="inline">astype</code>, <code class="inline">to_datetime</code>)</li>
+<li>عالجت القيم المفقودة (<code class="inline">fillna</code> / <code class="inline">dropna</code>)</li>
+<li>حذفت التكرارات (<code class="inline">drop_duplicates</code>)</li>
+<li>نظفت النصوص (<code class="inline">str.strip().str.lower()</code>)</li>
+<li>طبقت قواعد العمل (مبالغ موجبة، تواريخ صحيحة)</li>
+<li>أنشأت الأعمدة المشتقة</li>
+<li>حفظت النتيجة (<code class="inline">to_csv</code> / <code class="inline">to_excel</code> / <code class="inline">to_sql</code>)</li>
+</ul>
+
+<footer>
+Pandas Cheat Sheet — ETL · ملخص شامل · بأسلوب Jupyter Notebook
+</footer>
+
+</div>
+</body>
+</html>
